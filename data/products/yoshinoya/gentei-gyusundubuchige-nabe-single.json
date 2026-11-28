@@ -39,7 +39,7 @@
  "in_limited_list": true,
  "official_url": "https://www.yoshinoya.com/menu/gentei/gyusundubuchige-nabe-single/",
  "first_seen_at": "2026-11-24T16:16:23+09:00",
- "last_seen_at": "2026-11-28",
+ "last_seen_at": "2026-11-29",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -70,5 +70,6 @@
    ]
   }
  ],
- "launch_date_note": "公式のお知らせの見出しには単品の名前が無いため、同時発売の「牛スンドゥブチゲ鍋膳」の発売日から手で補った。"
+ "launch_date_note": "公式のお知らせの見出しには単品の名前が無いため、同時発売の「牛スンドゥブチゲ鍋膳」の発売日から手で補った。",
+ "pdf_tried": "265|2026-11-26"
 }
