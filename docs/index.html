@@ -206,7 +206,7 @@ footer { max-width: 980px; margin: 0 auto; padding: 16px; color: var(--muted); f
 <body>
 <header>
 <h1><a data-google-vignette="false" href="/"><img src="/assets/logo.png" alt="" width="44" height="44">ファストフードポチ</a></h1>
-<p>マクドナルド・モスバーガー・松屋・松のや・吉野家・すき家・かつや・からやま・丸亀製麺・バーガーキング・幸楽苑・日高屋・ゼッテリア・ケンタッキー・やよい軒・CoCo壱番屋・はなまるうどん・大戸屋・フレッシュネスバーガーの期間限定・新登場メニューを毎日記録し、販売が終わって公式サイトから消えても、価格・栄養成分・販売期間を後から引けるアーカイブにしています ｜ 最終更新: 2026年11月29日 07:42</p>
+<p>マクドナルド・モスバーガー・松屋・松のや・吉野家・すき家・かつや・からやま・丸亀製麺・バーガーキング・幸楽苑・日高屋・ゼッテリア・ケンタッキー・やよい軒・CoCo壱番屋・はなまるうどん・大戸屋・フレッシュネスバーガーの期間限定・新登場メニューを毎日記録し、販売が終わって公式サイトから消えても、価格・栄養成分・販売期間を後から引けるアーカイブにしています ｜ 最終更新: 2026年11月29日 14:02</p>
 </header>
 <div class="ad-slot">
 <ins class="adsbygoogle"
@@ -249,6 +249,14 @@ placeholder="メニュー名で検索（例: 月見、てりやき、フォカ�
   var results = document.getElementById('search-results');
   if (!box || !results) return;
   var index = null;
+  function esc(v) {
+    return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function safeUrl(u) {
+    u = String(u == null ? '' : u);
+    return (/^(https?:\/\/|\/)/.test(u) && u.indexOf('//') !== 0) ? u : '#';
+  }
   box.addEventListener('input', function () {
     var q = box.value.trim();
     if (!q) { results.innerHTML = ''; return; }
@@ -258,9 +266,9 @@ placeholder="メニュー名で検索（例: 月見、てりやき、フォカ�
         return it.n.toLowerCase().indexOf(lower) !== -1;
       }).slice(0, 50);
       results.innerHTML = hits.map(function (it) {
-        return '<a data-google-vignette="false" class="item" data-chain="' + it.c + '" href="' + it.u + '">' +
-          '<div class="badge">' + it.cn + '</div><div class="t">' + it.n +
-          '</div><div class="meta">' + (it.d || '') + (it.s === 'ended' ? '　終了' : '') + '</div></a>';
+        return '<a data-google-vignette="false" class="item" data-chain="' + esc(it.c) + '" href="' + esc(safeUrl(it.u)) + '">' +
+          '<div class="badge">' + esc(it.cn) + '</div><div class="t">' + esc(it.n) +
+          '</div><div class="meta">' + esc(it.d || '') + (it.s === 'ended' ? '　終了' : '') + '</div></a>';
       }).join('');
     }
     if (index) { render(); return; }
