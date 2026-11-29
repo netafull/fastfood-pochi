@@ -40,10 +40,10 @@
  "limited_kind": "新メニュー",
  "official_url": "https://www.mcdonalds.co.jp/products/1500/",
  "first_seen_at": "2026-10-21T07:30:15+09:00",
- "last_seen_at": "2026-11-12",
- "status": "ended",
- "ended_observed_at": "2026-11-14",
- "missed_runs": 2,
+ "last_seen_at": "2026-11-30",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
  "price_history": [
   {
    "date": "2026-10-21",
@@ -55,5 +55,11 @@
   "/menu/side/"
  ],
  "image": null,
- "last_miss_date": "2026-11-14"
+ "last_miss_date": null,
+ "relaunches": [
+  {
+   "ended_observed_at": "2026-11-14",
+   "reappeared_at": "2026-11-30"
+  }
+ ]
 }

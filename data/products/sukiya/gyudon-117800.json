@@ -31,9 +31,9 @@
    "price": 1340
   }
  ],
- "price_checked_at": "2026-11-28",
- "launch_date": "2026-11-25",
- "launch_date_source": "manual",
+ "price_checked_at": "2026-11-30",
+ "launch_date": null,
+ "launch_date_source": "not_found",
  "announced_at": null,
  "planned_end_text": null,
  "news_url": null,
@@ -191,7 +191,7 @@
  ],
  "official_url": "https://www.sukiya.jp/menu/in/gyudon/117800/index.html",
  "first_seen_at": "2026-11-25T17:16:56+09:00",
- "last_seen_at": "2026-11-29",
+ "last_seen_at": "2026-11-30",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
