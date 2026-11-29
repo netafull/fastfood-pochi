@@ -32,8 +32,8 @@
   }
  ],
  "price_checked_at": "2026-11-28",
- "launch_date": null,
- "launch_date_source": "not_found",
+ "launch_date": "2026-11-25",
+ "launch_date_source": "manual",
  "announced_at": null,
  "planned_end_text": null,
  "news_url": null,
@@ -253,5 +253,6 @@
   "version": "2026-11-25",
   "version_text": "2026年11月25日更新",
   "fetched_at": "2026-11-25T17:19:56+09:00"
- }
+ },
+ "launch_date_note": "すき家公式のお知らせ（2026-11-18）では見出しが「白髪ねぎ牛丼」のみで名前の照合が外れたため、公式メニューとネタフルのレビュー記事（2026-11-25）で発売日を確認して手で補った。"
 }
