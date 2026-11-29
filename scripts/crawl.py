@@ -65,7 +65,10 @@ def today_jst() -> str:
 def load_json(path: Path, default):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError):
+    except FileNotFoundError:
+        return default
+    except json.JSONDecodeError as e:
+        print(f"[warn] JSONが壊れています(既定値で続行): {path}: {e}", file=sys.stderr)
         return default
 
 
@@ -74,19 +77,55 @@ def save_json(path: Path, obj, **kw) -> None:
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=1, **kw), encoding="utf-8")
 
 
+_PRODUCT_ID_RE = re.compile(r"[A-Za-z0-9_.-]+")
+
+# 壊れていて読めなかった商品JSON。この回は上書き保存しない(履歴を守る)
+CORRUPT_PRODUCTS: set[Path] = set()
+
+
 def product_path(chain: str, product_id: str) -> Path:
-    return PRODUCTS / chain / f"{product_id}.json"
+    pid = str(product_id)
+    if not _PRODUCT_ID_RE.fullmatch(pid) or ".." in pid:
+        raise ValueError(f"product_id がファイル名として不正です: {product_id!r}")
+    return PRODUCTS / chain / f"{pid}.json"
 
 
 def save_product(chain: str, product: dict) -> None:
+    path = product_path(chain, product["product_id"])
+    if path in CORRUPT_PRODUCTS:
+        print(f"[warn] 壊れた商品JSONは上書きしません(手で直してください): {path}", file=sys.stderr)
+        return
     # 定番として記録した商品が後から限定・新メニューに変わったら(limited_kind が「定番」でなくなったら)、定番の印を外す
     if product.get("is_regular") and product.get("limited_kind") != REGULAR_KIND:
         product["is_regular"] = False
-    save_json(product_path(chain, product["product_id"]), product)
+    save_json(path, product)
+
+
+def _load_product_file(path: Path) -> dict | None:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return None
+    except json.JSONDecodeError as e:
+        CORRUPT_PRODUCTS.add(path)
+        print(f"[warn] 商品JSONが壊れています(この回は読み飛ばし、上書きもしません): {path}: {e}", file=sys.stderr)
+        return None
 
 
 def load_product(chain: str, product_id: str) -> dict | None:
-    return load_json(product_path(chain, product_id), None)
+    return _load_product_file(product_path(chain, product_id))
+
+
+def rename_clears_pdf_data(existing: dict, new_name: str) -> None:
+    """同じIDで名前が変わったら、PDFから入れた旧名の栄養・アレルゲンを外す(新名で照合し直させる)。
+    名前の比較は各チェーン既存の「e.get(name) and existing.get(name) != e[name]」と同じ。"""
+    if not new_name or existing.get("name") == new_name:
+        return
+    for k in ("nutrition", "nutrition_variants", "nutrition_note", "allergens"):
+        if k in existing:
+            existing[k] = None
+    for k in ("nutrition_source", "allergens_conditional", "pdf_tried"):
+        existing.pop(k, None)
 
 
 def load_chain_products(chain: str) -> list[dict]:
@@ -94,7 +133,7 @@ def load_chain_products(chain: str) -> list[dict]:
     d = PRODUCTS / chain
     if d.is_dir():
         for f in sorted(d.glob("*.json")):
-            p = load_json(f, None)
+            p = _load_product_file(f)
             if p:
                 out.append(p)
     return out
@@ -2896,6 +2935,7 @@ def crawl_zetteria(getter, pending: dict, stats: dict, today: str | None = None)
                     upgrade_regular(existing, "期間限定")
                 existing["in_fair"] = True
             if e.get("name") and existing.get("name") != e["name"]:
+                rename_clears_pdf_data(existing, e["name"])
                 existing["name"] = e["name"]
             save_product(chain, existing)
             pending[chain].pop(pid, None)
@@ -3909,6 +3949,7 @@ def crawl_cocoichi(getter, pending: dict, stats: dict, today: str | None = None)
         if existing is not None:
             touch_seen(existing, list_price_for_history(st, e.get("price")), today, now, st)
             if e.get("name") and existing.get("name") != e["name"]:
+                rename_clears_pdf_data(existing, e["name"])
                 existing["name"] = e["name"]
             if e.get("is_limited") and existing.get("limited_kind") == REGULAR_KIND:
                 upgrade_regular(existing, "期間限定")   # 定番が期間限定一覧に載ったら格上げ
@@ -5042,6 +5083,7 @@ def crawl_freshness(getter, pending: dict, stats: dict, today: str | None = None
                 record_variants(existing, [{"label": p["label"], "price": p["price"]}
                                            for p in e.get("prices") or []], today, st)
             if e.get("name") and existing.get("name") != e["name"]:
+                rename_clears_pdf_data(existing, e["name"])
                 existing["name"] = e["name"]
             freshness_apply_release(existing, infos)
             save_product(chain, existing)
@@ -5073,7 +5115,8 @@ def crawl_freshness(getter, pending: dict, stats: dict, today: str | None = None
         save_baseline(chain, set(entries))
     if all_pages_ok:
         apply_missing(chain, set(entries), today, st)
-    state["menu_count"] = len(entries)
+    if all_pages_ok:
+        state["menu_count"] = len(entries)   # 一覧が一部しか取れない回は、歯止めの基準(前回の件数)を下げない
     state["checked_at"] = today
     state["releases"] = stored
     state["release_checked"] = sorted(checked)
@@ -5873,7 +5916,10 @@ def main(argv: list[str] | None = None) -> int:
                 stats.setdefault(err_chain, new_stats())["error"] = f"{type(e).__name__}: {e}"
         chain = {v: k for k, v in CRAWLERS.items()}.get(fn)
         if chain in ("yoshinoya", "sukiya", "freshness", "zetteria", "cocoichi", "burgerking"):
-            run_pdf_step(chain, getter, pending, stats)
+            try:
+                run_pdf_step(chain, getter, pending, stats)
+            except Exception as e:  # noqa: BLE001  保存時のOSErrorなどでも、巡回結果の保存・通知は続ける
+                print(f"[warn] {chain} のPDF取り込みの後処理で例外: {type(e).__name__}: {e}", file=sys.stderr)
 
     streaks = update_health(pending, stats, today_jst())
     save_json(PENDING_PATH, pending, sort_keys=True)

@@ -1069,6 +1069,9 @@ def validate_source(kind: str, parsed: dict, min_rows: int = 80, min_rate: float
         done = sum(1 for r in rows if r["complete"]) / len(rows)
         if done < min_rate or len(parsed["allergen_names"]) != 28:
             return f"アレルゲンの表を読み取れた割合が低すぎます({done:.0%}・品目{len(parsed['allergen_names'])})"
+    if kind == "zetteria_nutrition" and parsed.get("problems"):
+        # 名前と行の対応が崩れた疑い(商品名に結びつかない行・行を持たない名前・サイズの重なり)。誤った栄養を出さないため止める
+        return f"名前と行の対応に異常があります({len(parsed['problems'])}件: {parsed['problems'][0]})"
     if kind in ("sukiya_nutrition", "freshness_nutrition", "zetteria_nutrition",
                 "cocoichi_nutrition", "burgerking_nutrition") and not parsed.get("updated"):
         return "更新日が見つかりません"
