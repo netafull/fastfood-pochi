@@ -177,7 +177,7 @@ def _apply_nutrition(products: list[dict], rows: list[dict], meta: dict, note: s
         built.append((p, rs, nut, variants))
     report["matched"] = len(matched)
     # 照合できた商品の半分以上が検算で落ちるなら、読み取り全体を疑ってこの回は何も更新しない
-    if matched and bad * 2 >= len(matched):
+    if matched and bad >= 2 and bad * 2 >= len(matched):
         report["aborted"] = f"照合した{len(matched)}件のうち{bad}件が検算で落ちたため、更新しません"
         return
     for p, rs, nut, variants in built:
@@ -382,7 +382,7 @@ def update_chain(chain: str, products: list[dict], fetcher, state: dict, pending
             meta = _source_meta(spec, ver, text, now)
             _apply_sukiya_allergen(products, parsed, meta, changed)
             _source_entry(state, chain, spec["key"]).update(signature=sig, version=ver, fetched_at=now)
-    else:
+    elif chain == "yoshinoya":
         if "menu" in parsed_by:
             spec, sig, parsed = parsed_by["menu"]
             ver = f"{parsed['issue']}|{parsed['date']}"
@@ -397,6 +397,10 @@ def update_chain(chain: str, products: list[dict], fetcher, state: dict, pending
                 parsed_by.pop("menu")
             else:
                 _source_entry(state, chain, spec["key"]).update(signature=sig, version=ver, fetched_at=now)
+    else:
+        # _specs が先に弾くので通常は届かない。分岐の追加漏れで知らないチェーンが吉野家扱いにならないための保険
+        _warn(f"{chain}: 反映処理が未対応のチェーンです。何も更新しません")
+        return report
 
     # 4) この版で試したことを商品に覚えさせる(同じ版での再試行を避ける)。更新に成功した回だけ
     if parsed_by:

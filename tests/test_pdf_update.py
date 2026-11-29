@@ -212,24 +212,30 @@ class TestSukiyaUpdate(Base):
         self.assertEqual(p["nutrition"]["protein_g"], 15.0)
         self.assertIsNone(p["nutrition_variants"])                           # ミニは検算に合わず採用されない
 
-    def test_gate_aborts_when_half_of_matched_products_fail(self):
-        pages = {SK_URLS["nutrition"]: sk_nutrition_pages(kcal_override=1), SK_URLS["allergen"]: sk_allergen_pages()}
-        fetcher = FakePdfFetcher(pages)
-        # 先にあった値は変わらない
-        old = product("ひだまり牛丼", nutrition={"kcal": 111}, nutrition_source={"version": "2026-08-01"}, allergens=None)
-        new = product("はるかぜ丼")
-        self.run_sukiya([old, new], fetcher)
-        self.assertEqual(old["nutrition"], {"kcal": 111})
-        self.assertIsNone(new["nutrition"])
-        self.assertIn("pdf:nutrition", self.pending["sukiya"])
-        self.assertIn("validation", self.pending["sukiya"]["pdf:nutrition"]["reason"])
-        # 同じ壊れたファイルは、翌日に取り直さない
-        again = FakePdfFetcher(pages)
-        self.run_sukiya([old, new], again)
-        self.assertNotIn(SK_URLS["nutrition"], again.gets)
-
     def test_gate_aborts_when_half_of_matched_products_fail_even_if_pdf_looks_fine(self):
-        # PDF全体の検算通過率は80%(基準ぎりぎり)でも、記録している商品の半分が落ちるなら、この回は更新しない
+        # PDF全体の検算通過率は80%(基準ぎりぎり)でも、記録している商品の半分以上(かつ2件以上)が落ちるなら、この回は更新しない
+        pages = [fx.sukiya_nutrition_page([
+            ("ひだまり牛丼", [("並盛", 15.0, 18.0, 90.0, 3.0, 999)]),
+            ("こもれびカレー", [("並盛", 20.0, 25.0, 100.0, 5.0, 999)]),
+            ("ほか丼A", [("並盛", 22.0, 14.0, 100.0, 3.5, None)]),
+            ("ほか丼B", [("並盛", 22.0, 14.0, 100.0, 3.5, None)]),
+            ("ほか丼C", [("並盛", 22.0, 14.0, 100.0, 3.5, None)]),
+            ("ほか丼D", [("並盛", 22.0, 14.0, 100.0, 3.5, None)]),
+            ("ほか丼E", [("並盛", 22.0, 14.0, 100.0, 3.5, None)]),
+            ("ほか丼F", [("並盛", 22.0, 14.0, 100.0, 3.5, None)]),
+            ("ほか丼G", [("並盛", 22.0, 14.0, 100.0, 3.5, None)]),
+            ("ほか丼H", [("並盛", 22.0, 14.0, 100.0, 3.5, None)]),
+        ])]
+        fetcher = FakePdfFetcher({SK_URLS["nutrition"]: pages, SK_URLS["allergen"]: sk_allergen_pages()})
+        a, b, c = product("ひだまり牛丼"), product("こもれびカレー"), product("ほか丼A")
+        rep = self.run_sukiya([a, b, c], fetcher)
+        self.assertIn("検算で落ちた", rep["aborted"])
+        self.assertIsNone(a["nutrition"])
+        self.assertIsNone(c["nutrition"])                                   # 検算に通った商品も、この回は入れない
+        self.assertIn("validation", self.pending["sukiya"]["pdf:nutrition"]["reason"])
+
+    def test_gate_does_not_abort_on_single_bad_among_few_matched(self):
+        # 照合が2件しかなく1件だけ検算で落ちても、版ごとは止めない(落ちた商品だけ採用しない)
         pages = [fx.sukiya_nutrition_page([
             ("ひだまり牛丼", [("並盛", 15.0, 18.0, 90.0, 3.0, 999)]),
             ("こもれびカレー", [("並盛", 20.0, 25.0, 100.0, 5.0, None)]),
@@ -240,10 +246,9 @@ class TestSukiyaUpdate(Base):
         fetcher = FakePdfFetcher({SK_URLS["nutrition"]: pages, SK_URLS["allergen"]: sk_allergen_pages()})
         a, b = product("ひだまり牛丼"), product("こもれびカレー")
         rep = self.run_sukiya([a, b], fetcher)
-        self.assertIn("検算で落ちた", rep["aborted"])
+        self.assertIsNone(rep["aborted"])
         self.assertIsNone(a["nutrition"])
-        self.assertIsNone(b["nutrition"])                                   # 検算に通った商品も、この回は入れない
-        self.assertIn("validation", self.pending["sukiya"]["pdf:nutrition"]["reason"])
+        self.assertIsNotNone(b["nutrition"])
 
     def test_structure_change_updates_nothing_and_continues(self):
         broken = [fx.sukiya_nutrition_page([("ひだまり牛丼", [("並盛", 15.0, 18.0, 90.0, 3.0, None)])], header=False)]
