@@ -1,5 +1,6 @@
 {
  "article_checked": [
+  "https://www.yayoiken.com/contents/news/261020_suwa.html",
   "https://www.yayoiken.com/contents/news/261027_snscp.html",
   "https://www.yayoiken.com/contents/news/261028_snscp.html",
   "https://www.yayoiken.com/contents/news/261029_music.html",
@@ -12,7 +13,9 @@
   "https://www.yayoiken.com/contents/news/261116_snscp.html",
   "https://www.yayoiken.com/contents/news/261124_nagahama.html",
   "https://www.yayoiken.com/contents/news/261126_playlist.html",
-  "https://www.yayoiken.com/contents/news/261127_snscp.html"
+  "https://www.yayoiken.com/contents/news/261127_snscp.html",
+  "https://www.yayoiken.com/contents/news/261130_snscp.html",
+  "https://www.yayoiken.com/contents/news/261130_utsunomiya.html"
  ],
  "articles": {
   "https://www.yayoiken.com/contents/news/261030_sukiyaki.html": {
@@ -173,7 +176,7 @@
    "title": "「やよい軒」４種の小鉢発売のお知らせ"
   }
  },
- "checked_at": "2026-11-30",
+ "checked_at": "2026-12-01",
  "menu_count": 142,
  "nutrition_count": 137
 }
