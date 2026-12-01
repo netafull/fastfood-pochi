@@ -1,0 +1,110 @@
+{
+ "chain": "yayoiken",
+ "product_id": "932",
+ "name": "【から揚げ付】有頭エビフライのミックスフライ定食",
+ "category": "定食",
+ "price": 1390,
+ "price_note": "税込。公式サイトの一覧に表示された価格。",
+ "price_variants": null,
+ "launch_date": "2026-12-02",
+ "launch_date_source": "news_article",
+ "announced_at": "2026-11-25",
+ "planned_end_text": null,
+ "news_url": "https://www.yayoiken.com/contents/news/261125_butterbeef.html",
+ "news_title": "「やよい軒」コク旨バタービーフ定食発売のお知らせ",
+ "news_date": "2026-11-25",
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": {
+  "kcal": 1136.0,
+  "protein_g": 37.2,
+  "fat_g": 58.1,
+  "carbs_g": 120.3,
+  "sugar_g": null,
+  "fiber_g": 9.3,
+  "salt_g": 7.1,
+  "other": {
+   "糖質": "111.0 g",
+   "カリウム": "809 mg",
+   "リン": "431 mg"
+  }
+ },
+ "nutrition_variants": [
+  {
+   "label": "白米",
+   "nutrition": {
+    "kcal": 1136.0,
+    "protein_g": 37.2,
+    "fat_g": 58.1,
+    "carbs_g": 120.3,
+    "sugar_g": null,
+    "fiber_g": 9.3,
+    "salt_g": 7.1,
+    "other": {
+     "糖質": "111.0 g",
+     "カリウム": "809 mg",
+     "リン": "431 mg"
+    }
+   }
+  },
+  {
+   "label": "もち⻨ごはん普通盛",
+   "nutrition": {
+    "kcal": 1152.0,
+    "protein_g": 37.7,
+    "fat_g": 58.1,
+    "carbs_g": 124.4,
+    "sugar_g": null,
+    "fiber_g": 10.5,
+    "salt_g": 7.1,
+    "other": {
+     "糖質": "113.9 g",
+     "カリウム": "836 mg",
+     "リン": "446 mg"
+    }
+   }
+  },
+  {
+   "label": "もち⻨ごはん大盛",
+   "nutrition": {
+    "kcal": 1290.0,
+    "protein_g": 40.2,
+    "fat_g": 58.4,
+    "carbs_g": 156.8,
+    "sugar_g": null,
+    "fiber_g": 12.6,
+    "salt_g": 7.1,
+    "other": {
+     "糖質": "144.2 g",
+     "カリウム": "867 mg",
+     "リン": "474 mg"
+    }
+   }
+  }
+ ],
+ "nutrition_note": null,
+ "nutrition_pdf_url": null,
+ "nutrition_pdf_label": null,
+ "allergen_pdf_url": null,
+ "allergen_pdf_label": null,
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "新メニュー",
+ "badges": [],
+ "official_url": "https://www.yayoiken.com/menu_list/view/13/932",
+ "first_seen_at": "2026-12-02T07:39:41+09:00",
+ "last_seen_at": "2026-12-02",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-02",
+   "price": 1390
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null
+}

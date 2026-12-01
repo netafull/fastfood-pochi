@@ -9,18 +9,18 @@
  },
  "cocoichi": {
   "nutrition": {
-   "fetched_at": "2026-12-01T07:40:30+09:00",
-   "last_get": "2026-12-01",
-   "signature": "\"33078-66178f56a5561\"|Mon, 30 Nov 2026 07:00:01 GMT|209016",
-   "version": "2026-11-27"
+   "fetched_at": "2026-12-02T07:40:42+09:00",
+   "last_get": "2026-12-02",
+   "signature": "\"30f12-66199a5e8d0e2\"|Tue, 01 Dec 2026 22:00:01 GMT|200466",
+   "version": "2026-12-01"
   }
  },
  "freshness": {
   "nutrition": {
-   "fetched_at": "2026-11-28T18:48:29+09:00",
-   "last_get": "2026-11-28",
-   "signature": "\"9a8fb-65fce215556b2;66125df7891f9|Mon, 09 Nov 2026 01:46:27 GMT|633083",
-   "version": "2026-11-09|2026-10-21"
+   "fetched_at": "2026-12-02T07:42:04+09:00",
+   "last_get": "2026-12-02",
+   "signature": "\"99d19-6618bbab7c7d0;6618717752561|Tue, 01 Dec 2026 05:23:41 GMT|630041",
+   "version": "2026-12-02|2026-12-02"
   }
  },
  "sukiya": {

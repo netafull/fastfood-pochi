@@ -40,7 +40,7 @@
  "last_seen_at": "2026-12-01",
  "status": "on_sale",
  "ended_observed_at": null,
- "missed_runs": 0,
+ "missed_runs": 1,
  "price_history": [
   {
    "date": "2026-11-27",
@@ -55,9 +55,10 @@
  "nutrition_source": {
   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
   "label": "栄養成分情報",
-  "version": "2026-11-27",
-  "version_text": "2026年11月27日現在",
-  "fetched_at": "2026-11-28T12:37:13+09:00"
+  "version": "2026-12-01",
+  "version_text": "2026年12月1日現在",
+  "fetched_at": "2026-12-02T07:40:42+09:00"
  },
- "pdf_tried": "2026-11-27"
+ "pdf_tried": "2026-12-01",
+ "last_miss_date": "2026-12-02"
 }

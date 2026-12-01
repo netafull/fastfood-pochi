@@ -1112,6 +1112,18 @@
   ],
   "katsuya": [
    {
+    "date": "2026-12-01T12:05:00",
+    "id": 216633,
+    "link": "https://netaful.jp/fast-food/0216633.html",
+    "product_name": "ねぎチャーシュービビンカツ丼",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-chashudon-011-485x364.jpg",
+     "width": 485
+    },
+    "title": "【かつや】「ねぎチャーシュービビンカツ丼」は重さ534g！ロースカツとピリ辛ねぎチャーシューをどっさり盛ったビビンバ風の丼"
+   },
+   {
     "date": "2026-11-20T12:30:00",
     "id": 213014,
     "link": "https://netaful.jp/fast-food/0213014.html",
@@ -10680,7 +10692,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-01T07:42:33+09:00",
+ "fetched_at": "2026-12-02T07:42:43+09:00",
  "matches": {
   "hidakaya-801": [
    216449

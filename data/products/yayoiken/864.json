@@ -131,6 +131,40 @@
      "リン": "404 mg"
     }
    }
+  },
+  {
+   "label": "ごはん普通盛",
+   "nutrition": {
+    "kcal": 737.0,
+    "protein_g": 33.6,
+    "fat_g": 35.5,
+    "carbs_g": 74.6,
+    "sugar_g": null,
+    "fiber_g": 6.0,
+    "salt_g": 5.4,
+    "other": {
+     "糖質": "68.6 g",
+     "カリウム": "587 mg",
+     "リン": "305 mg"
+    }
+   }
+  },
+  {
+   "label": "もち⻨ごはん普通盛",
+   "nutrition": {
+    "kcal": 753.0,
+    "protein_g": 34.1,
+    "fat_g": 35.5,
+    "carbs_g": 78.7,
+    "sugar_g": null,
+    "fiber_g": 7.2,
+    "salt_g": 5.4,
+    "other": {
+     "糖質": "71.5 g",
+     "カリウム": "614 mg",
+     "リン": "320 mg"
+    }
+   }
   }
  ],
  "nutrition_note": null,
@@ -144,7 +178,7 @@
  "badges": [],
  "official_url": "https://www.yayoiken.com/menu_list/view/13/864",
  "first_seen_at": "2026-11-27T15:57:36+09:00",
- "last_seen_at": "2026-12-01",
+ "last_seen_at": "2026-12-02",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,

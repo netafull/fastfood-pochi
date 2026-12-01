@@ -1,0 +1,110 @@
+{
+ "chain": "yayoiken",
+ "product_id": "937",
+ "name": "チーズハンバーグ定食",
+ "category": "定食",
+ "price": 1120,
+ "price_note": "税込。公式サイトの一覧に表示された価格。",
+ "price_variants": null,
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": null,
+ "planned_end_text": null,
+ "news_url": null,
+ "news_title": null,
+ "news_date": null,
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": {
+  "kcal": 834.0,
+  "protein_g": 37.8,
+  "fat_g": 34.0,
+  "carbs_g": 98.9,
+  "sugar_g": null,
+  "fiber_g": 9.8,
+  "salt_g": 5.8,
+  "other": {
+   "糖質": "89.1 g",
+   "カリウム": "869 mg",
+   "リン": "438 mg"
+  }
+ },
+ "nutrition_variants": [
+  {
+   "label": "白米",
+   "nutrition": {
+    "kcal": 834.0,
+    "protein_g": 37.8,
+    "fat_g": 34.0,
+    "carbs_g": 98.9,
+    "sugar_g": null,
+    "fiber_g": 9.8,
+    "salt_g": 5.8,
+    "other": {
+     "糖質": "89.1 g",
+     "カリウム": "869 mg",
+     "リン": "438 mg"
+    }
+   }
+  },
+  {
+   "label": "もち⻨ごはん普通盛",
+   "nutrition": {
+    "kcal": 850.0,
+    "protein_g": 38.3,
+    "fat_g": 34.0,
+    "carbs_g": 103.0,
+    "sugar_g": null,
+    "fiber_g": 11.0,
+    "salt_g": 5.8,
+    "other": {
+     "糖質": "92.0 g",
+     "カリウム": "896 mg",
+     "リン": "453 mg"
+    }
+   }
+  },
+  {
+   "label": "もち⻨ごはん大盛",
+   "nutrition": {
+    "kcal": 988.0,
+    "protein_g": 40.8,
+    "fat_g": 34.3,
+    "carbs_g": 135.4,
+    "sugar_g": null,
+    "fiber_g": 13.1,
+    "salt_g": 5.8,
+    "other": {
+     "糖質": "122.3 g",
+     "カリウム": "927 mg",
+     "リン": "481 mg"
+    }
+   }
+  }
+ ],
+ "nutrition_note": null,
+ "nutrition_pdf_url": null,
+ "nutrition_pdf_label": null,
+ "allergen_pdf_url": null,
+ "allergen_pdf_label": null,
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "新規掲載",
+ "badges": [],
+ "official_url": "https://www.yayoiken.com/menu_list/view/13/937",
+ "first_seen_at": "2026-12-02T07:39:41+09:00",
+ "last_seen_at": "2026-12-02",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-02",
+   "price": 1120
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null
+}

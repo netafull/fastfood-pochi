@@ -37,7 +37,7 @@
  "badges": [],
  "official_url": "https://www.ichibanya.co.jp/menu/detail.html?id=1837",
  "first_seen_at": "2026-11-27T18:45:31+09:00",
- "last_seen_at": "2026-12-01",
+ "last_seen_at": "2026-12-02",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -55,9 +55,9 @@
  "nutrition_source": {
   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
   "label": "栄養成分情報",
-  "version": "2026-11-27",
-  "version_text": "2026年11月27日現在",
-  "fetched_at": "2026-11-28T12:37:13+09:00"
+  "version": "2026-12-01",
+  "version_text": "2026年12月1日現在",
+  "fetched_at": "2026-12-02T07:40:42+09:00"
  },
- "pdf_tried": "2026-11-27"
+ "pdf_tried": "2026-12-01"
 }

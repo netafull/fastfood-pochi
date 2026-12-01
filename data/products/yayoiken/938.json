@@ -1,0 +1,110 @@
+{
+ "chain": "yayoiken",
+ "product_id": "938",
+ "name": "やよい御膳",
+ "category": "定食",
+ "price": 1190,
+ "price_note": "税込。公式サイトの一覧に表示された価格。",
+ "price_variants": null,
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": null,
+ "planned_end_text": null,
+ "news_url": null,
+ "news_title": null,
+ "news_date": null,
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": {
+  "kcal": 690.0,
+  "protein_g": 28.4,
+  "fat_g": 25.9,
+  "carbs_g": 89.7,
+  "sugar_g": null,
+  "fiber_g": 9.1,
+  "salt_g": 6.1,
+  "other": {
+   "糖質": "80.6 g",
+   "カリウム": "698 mg",
+   "リン": "364 mg"
+  }
+ },
+ "nutrition_variants": [
+  {
+   "label": "白米",
+   "nutrition": {
+    "kcal": 690.0,
+    "protein_g": 28.4,
+    "fat_g": 25.9,
+    "carbs_g": 89.7,
+    "sugar_g": null,
+    "fiber_g": 9.1,
+    "salt_g": 6.1,
+    "other": {
+     "糖質": "80.6 g",
+     "カリウム": "698 mg",
+     "リン": "364 mg"
+    }
+   }
+  },
+  {
+   "label": "もち⻨ごはん普通盛",
+   "nutrition": {
+    "kcal": 706.0,
+    "protein_g": 28.9,
+    "fat_g": 25.9,
+    "carbs_g": 93.8,
+    "sugar_g": null,
+    "fiber_g": 10.3,
+    "salt_g": 6.1,
+    "other": {
+     "糖質": "83.5 g",
+     "カリウム": "725 mg",
+     "リン": "379 mg"
+    }
+   }
+  },
+  {
+   "label": "もち⻨ごはん大盛",
+   "nutrition": {
+    "kcal": 844.0,
+    "protein_g": 31.4,
+    "fat_g": 26.2,
+    "carbs_g": 126.2,
+    "sugar_g": null,
+    "fiber_g": 12.4,
+    "salt_g": 6.1,
+    "other": {
+     "糖質": "113.8 g",
+     "カリウム": "756 mg",
+     "リン": "407 mg"
+    }
+   }
+  }
+ ],
+ "nutrition_note": null,
+ "nutrition_pdf_url": null,
+ "nutrition_pdf_label": null,
+ "allergen_pdf_url": null,
+ "allergen_pdf_label": null,
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "新規掲載",
+ "badges": [],
+ "official_url": "https://www.yayoiken.com/menu_list/view/13/938",
+ "first_seen_at": "2026-12-02T07:39:41+09:00",
+ "last_seen_at": "2026-12-02",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-02",
+   "price": 1190
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null
+}

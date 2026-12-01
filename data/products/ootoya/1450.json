@@ -24,8 +24,89 @@
  "news_date": null,
  "description": null,
  "description_full_len": 0,
- "nutrition": null,
- "nutrition_variants": null,
+ "nutrition": {
+  "kcal": 1174.0,
+  "protein_g": 53.0,
+  "fat_g": 56.3,
+  "carbs_g": null,
+  "sugar_g": null,
+  "fiber_g": 2.4,
+  "salt_g": 4.2,
+  "other": {
+   "糖質": "111.6 g",
+   "カルシウム": "60.4 mg",
+   "マグネシウム": "95.2 mg",
+   "ビタミンA": "97.8 μgRAE",
+   "ビタミンC": "11.0 mg",
+   "ビタミンD": "0.5 μg",
+   "ビタミンE": "6.0 mg"
+  }
+ },
+ "nutrition_variants": [
+  {
+   "label": "ご飯",
+   "nutrition": {
+    "kcal": 1174.0,
+    "protein_g": 53.0,
+    "fat_g": 56.3,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 2.4,
+    "salt_g": 4.2,
+    "other": {
+     "糖質": "111.6 g",
+     "カルシウム": "60.4 mg",
+     "マグネシウム": "95.2 mg",
+     "ビタミンA": "97.8 μgRAE",
+     "ビタミンC": "11.0 mg",
+     "ビタミンD": "0.5 μg",
+     "ビタミンE": "6.0 mg"
+    }
+   }
+  },
+  {
+   "label": "五穀ご飯",
+   "nutrition": {
+    "kcal": 1157.0,
+    "protein_g": 54.2,
+    "fat_g": 57.4,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 5.7,
+    "salt_g": 4.2,
+    "other": {
+     "糖質": "103.5 g",
+     "カルシウム": "76.8 mg",
+     "マグネシウム": "108.2 mg",
+     "ビタミンA": "97.9 μgRAE",
+     "ビタミンC": "11.0 mg",
+     "ビタミンD": "0.5 μg",
+     "ビタミンE": "6.1 mg"
+    }
+   }
+  },
+  {
+   "label": "単品",
+   "nutrition": {
+    "kcal": 872.0,
+    "protein_g": 48.5,
+    "fat_g": 55.8,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 1.9,
+    "salt_g": 4.2,
+    "other": {
+     "糖質": "45.4 g",
+     "カルシウム": "55.0 mg",
+     "マグネシウム": "82.6 mg",
+     "ビタミンA": "97.8 μgRAE",
+     "ビタミンC": "11.0 mg",
+     "ビタミンD": "0.5 μg",
+     "ビタミンE": "6.0 mg"
+    }
+   }
+  }
+ ],
  "nutrition_note": null,
  "nutrition_pdf_url": null,
  "nutrition_pdf_label": null,
@@ -37,7 +118,7 @@
  "badges": [],
  "official_url": "https://www.ootoya.com/menu_list/view/27214/1450",
  "first_seen_at": "2026-11-28T13:28:58+09:00",
- "last_seen_at": "2026-12-01",
+ "last_seen_at": "2026-12-02",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,

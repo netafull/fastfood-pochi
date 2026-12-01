@@ -16,68 +16,68 @@
  "description": null,
  "description_full_len": 0,
  "nutrition": {
-  "kcal": 726.0,
-  "protein_g": 28.1,
-  "fat_g": 30.0,
-  "carbs_g": 89.9,
+  "kcal": 690.0,
+  "protein_g": 28.4,
+  "fat_g": 25.9,
+  "carbs_g": 89.7,
   "sugar_g": null,
   "fiber_g": 9.1,
-  "salt_g": 6.2,
+  "salt_g": 6.1,
   "other": {
-   "糖質": "80.8 g",
-   "カリウム": "714 mg",
-   "リン": "351 mg"
+   "糖質": "80.6 g",
+   "カリウム": "698 mg",
+   "リン": "364 mg"
   }
  },
  "nutrition_variants": [
   {
    "label": "白米",
    "nutrition": {
-    "kcal": 726.0,
-    "protein_g": 28.1,
-    "fat_g": 30.0,
-    "carbs_g": 89.9,
+    "kcal": 690.0,
+    "protein_g": 28.4,
+    "fat_g": 25.9,
+    "carbs_g": 89.7,
     "sugar_g": null,
     "fiber_g": 9.1,
-    "salt_g": 6.2,
+    "salt_g": 6.1,
     "other": {
-     "糖質": "80.8 g",
-     "カリウム": "714 mg",
-     "リン": "351 mg"
+     "糖質": "80.6 g",
+     "カリウム": "698 mg",
+     "リン": "364 mg"
     }
    }
   },
   {
    "label": "もち⻨ごはん普通盛",
    "nutrition": {
-    "kcal": 742.0,
-    "protein_g": 28.6,
-    "fat_g": 30.0,
-    "carbs_g": 94.0,
+    "kcal": 706.0,
+    "protein_g": 28.9,
+    "fat_g": 25.9,
+    "carbs_g": 93.8,
     "sugar_g": null,
     "fiber_g": 10.3,
-    "salt_g": 6.2,
+    "salt_g": 6.1,
     "other": {
-     "糖質": "83.7 g",
-     "カリウム": "741 mg",
-     "リン": "366 mg"
+     "糖質": "83.5 g",
+     "カリウム": "725 mg",
+     "リン": "379 mg"
     }
    }
   },
   {
    "label": "もち⻨ごはん大盛",
    "nutrition": {
-    "kcal": 880.0,
-    "protein_g": 31.1,
-    "fat_g": 30.3,
-    "carbs_g": 126.4,
+    "kcal": 844.0,
+    "protein_g": 31.4,
+    "fat_g": 26.2,
+    "carbs_g": 126.2,
     "sugar_g": null,
     "fiber_g": 12.4,
-    "salt_g": 6.2,
+    "salt_g": 6.1,
     "other": {
-     "糖質": "114.0 g",
-     "カリウム": "772 mg",
-     "リン": "394 mg"
+     "糖質": "113.8 g",
+     "カリウム": "756 mg",
+     "リン": "407 mg"
     }
    }
   }
@@ -96,7 +96,7 @@
  "last_seen_at": "2026-12-01",
  "status": "on_sale",
  "ended_observed_at": null,
- "missed_runs": 0,
+ "missed_runs": 1,
  "price_history": [
   {
    "date": "2026-11-26",
@@ -107,5 +107,6 @@
   "menu"
  ],
  "image": null,
- "is_regular": true
+ "is_regular": true,
+ "last_miss_date": "2026-12-02"
 }

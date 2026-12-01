@@ -1,0 +1,58 @@
+{
+ "chain": "yayoiken",
+ "product_id": "837",
+ "name": "[テイクアウト]国産ポークカットステーキ（ねぎ塩だれ）おかずのみ",
+ "category": "おうち定食",
+ "price": 1080,
+ "price_note": "税込。公式サイトの一覧に表示された価格。",
+ "price_variants": null,
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": null,
+ "planned_end_text": null,
+ "news_url": null,
+ "news_title": null,
+ "news_date": null,
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": {
+  "kcal": 422.0,
+  "protein_g": 32.5,
+  "fat_g": 21.1,
+  "carbs_g": 27.7,
+  "sugar_g": null,
+  "fiber_g": 3.4,
+  "salt_g": 4.6,
+  "other": {
+   "糖質": "24.3 g",
+   "カリウム": "624 mg",
+   "リン": "303 mg"
+  }
+ },
+ "nutrition_variants": null,
+ "nutrition_note": null,
+ "nutrition_pdf_url": null,
+ "nutrition_pdf_label": null,
+ "allergen_pdf_url": null,
+ "allergen_pdf_label": null,
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "新メニュー",
+ "badges": [],
+ "official_url": "https://www.yayoiken.com/menu_list/view/13/837",
+ "first_seen_at": "2026-12-02T07:39:41+09:00",
+ "last_seen_at": "2026-12-02",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-02",
+   "price": 1080
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null
+}

@@ -41,7 +41,7 @@
  "badges": [],
  "official_url": "https://www.freshnessburger.co.jp/menu/beverage",
  "first_seen_at": "2026-11-28T14:25:17+09:00",
- "last_seen_at": "2026-11-29",
+ "last_seen_at": "2026-12-02",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -76,5 +76,5 @@
   }
  ],
  "is_regular": true,
- "pdf_tried": "2026-11-09|2026-10-21"
+ "pdf_tried": "2026-12-02|2026-12-02"
 }

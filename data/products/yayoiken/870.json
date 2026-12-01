@@ -1,0 +1,195 @@
+{
+ "chain": "yayoiken",
+ "product_id": "870",
+ "name": "［テイクアウト］から揚げとしょうが焼",
+ "category": "おうち定食",
+ "price": 990,
+ "price_note": "税込。公式サイトの一覧に表示された価格。",
+ "price_variants": null,
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": null,
+ "planned_end_text": null,
+ "news_url": null,
+ "news_title": null,
+ "news_date": null,
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": {
+  "kcal": 737.0,
+  "protein_g": 33.6,
+  "fat_g": 35.5,
+  "carbs_g": 74.6,
+  "sugar_g": null,
+  "fiber_g": 6.0,
+  "salt_g": 5.4,
+  "other": {
+   "糖質": "68.6 g",
+   "カリウム": "587 mg",
+   "リン": "305 mg"
+  }
+ },
+ "nutrition_variants": [
+  {
+   "label": "ごはん普通盛",
+   "nutrition": {
+    "kcal": 737.0,
+    "protein_g": 33.6,
+    "fat_g": 35.5,
+    "carbs_g": 74.6,
+    "sugar_g": null,
+    "fiber_g": 6.0,
+    "salt_g": 5.4,
+    "other": {
+     "糖質": "68.6 g",
+     "カリウム": "587 mg",
+     "リン": "305 mg"
+    }
+   }
+  },
+  {
+   "label": "ごはん大盛",
+   "nutrition": {
+    "kcal": 882.0,
+    "protein_g": 36.1,
+    "fat_g": 35.8,
+    "carbs_g": 108.5,
+    "sugar_g": null,
+    "fiber_g": 7.6,
+    "salt_g": 5.4,
+    "other": {
+     "糖質": "100.9 g",
+     "カリウム": "605 mg",
+     "リン": "327 mg"
+    }
+   }
+  },
+  {
+   "label": "ごはん超特盛",
+   "nutrition": {
+    "kcal": 1172.0,
+    "protein_g": 41.1,
+    "fat_g": 36.4,
+    "carbs_g": 176.3,
+    "sugar_g": null,
+    "fiber_g": 10.8,
+    "salt_g": 5.4,
+    "other": {
+     "糖質": "165.5 g",
+     "カリウム": "641 mg",
+     "リン": "371 mg"
+    }
+   }
+  },
+  {
+   "label": "もち⻨ごはん普通盛",
+   "nutrition": {
+    "kcal": 753.0,
+    "protein_g": 34.1,
+    "fat_g": 35.5,
+    "carbs_g": 78.7,
+    "sugar_g": null,
+    "fiber_g": 7.2,
+    "salt_g": 5.4,
+    "other": {
+     "糖質": "71.5 g",
+     "カリウム": "614 mg",
+     "リン": "320 mg"
+    }
+   }
+  },
+  {
+   "label": "もち⻨ごはん大盛",
+   "nutrition": {
+    "kcal": 891.0,
+    "protein_g": 36.6,
+    "fat_g": 35.8,
+    "carbs_g": 111.1,
+    "sugar_g": null,
+    "fiber_g": 9.3,
+    "salt_g": 5.4,
+    "other": {
+     "糖質": "101.8 g",
+     "カリウム": "645 mg",
+     "リン": "348 mg"
+    }
+   }
+  },
+  {
+   "label": "もち⻨ごはん超特盛",
+   "nutrition": {
+    "kcal": 1167.0,
+    "protein_g": 41.6,
+    "fat_g": 36.4,
+    "carbs_g": 175.9,
+    "sugar_g": null,
+    "fiber_g": 13.5,
+    "salt_g": 5.4,
+    "other": {
+     "糖質": "162.4 g",
+     "カリウム": "707 mg",
+     "リン": "404 mg"
+    }
+   }
+  },
+  {
+   "label": "ごはん普通盛",
+   "nutrition": {
+    "kcal": 737.0,
+    "protein_g": 33.6,
+    "fat_g": 35.5,
+    "carbs_g": 74.6,
+    "sugar_g": null,
+    "fiber_g": 6.0,
+    "salt_g": 5.4,
+    "other": {
+     "糖質": "68.6 g",
+     "カリウム": "587 mg",
+     "リン": "305 mg"
+    }
+   }
+  },
+  {
+   "label": "もち⻨ごはん普通盛",
+   "nutrition": {
+    "kcal": 753.0,
+    "protein_g": 34.1,
+    "fat_g": 35.5,
+    "carbs_g": 78.7,
+    "sugar_g": null,
+    "fiber_g": 7.2,
+    "salt_g": 5.4,
+    "other": {
+     "糖質": "71.5 g",
+     "カリウム": "614 mg",
+     "リン": "320 mg"
+    }
+   }
+  }
+ ],
+ "nutrition_note": null,
+ "nutrition_pdf_url": null,
+ "nutrition_pdf_label": null,
+ "allergen_pdf_url": null,
+ "allergen_pdf_label": null,
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "新規掲載",
+ "badges": [],
+ "official_url": "https://www.yayoiken.com/menu_list/view/13/870",
+ "first_seen_at": "2026-12-02T07:39:41+09:00",
+ "last_seen_at": "2026-12-02",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-02",
+   "price": 990
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null
+}
