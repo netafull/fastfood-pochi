@@ -1,0 +1,97 @@
+{
+ "chain": "matsunoya",
+ "product_id": "moriawase-mori_salmonrare_rosu_hp",
+ "name": "サーモンレアかつ＆ロースかつ定食",
+ "category": "盛合せ",
+ "price": 1190,
+ "price_note": "税込。店舗により価格・取り扱いが異なる場合があります。",
+ "price_variants": null,
+ "launch_date": "2026-12-02",
+ "launch_date_source": "news_article_body",
+ "planned_end_text": null,
+ "news_url": "https://www.matsuyafoods.co.jp/matsunoya/whatsnew/menu/198478.html",
+ "news_title": "数量限定、食感弾ける贅沢サーモン「いくらのせサーモンレアかつ定食」新発売",
+ "news_date": "2026-11-27",
+ "description": "絶妙なレア加減のサーモンかつに、濃厚ないくらをたっぷりトッピング！レモンマヨネーズでさっぱり味変も楽しめる、新感覚の海鮮かつ。",
+ "description_full_len": 63,
+ "nutrition": {
+  "kcal": 1028.0,
+  "protein_g": 37.8,
+  "fat_g": 44.3,
+  "carbs_g": 124.6,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 4.9,
+  "other": {}
+ },
+ "nutrition_variants": null,
+ "nutrition_as_of": "2026-12-02",
+ "nutrition_note": "特定原材料・栄養成分の数値には、みそ汁も含まれております。",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳",
+   "オレンジ",
+   "さけ",
+   "大豆",
+   "豚肉"
+  ],
+  "partial": [
+   {
+    "name": "牛肉",
+    "mark": "△"
+   },
+   {
+    "name": "さば",
+    "mark": "△"
+   },
+   {
+    "name": "鶏肉",
+    "mark": "△"
+   },
+   {
+    "name": "やまいも",
+    "mark": "△"
+   },
+   {
+    "name": "りんご",
+    "mark": "△"
+   },
+   {
+    "name": "ゼラチン",
+    "mark": "△"
+   },
+   {
+    "name": "ごま",
+    "mark": "△"
+   },
+   {
+    "name": "アーモンド",
+    "mark": "△"
+   }
+  ]
+ },
+ "origin": null,
+ "limited_kind": "新メニュー",
+ "in_recommended": true,
+ "official_url": "https://www.matsuyafoods.co.jp/matsunoya/menu/moriawase/mori_salmonrare_rosu_hp_261202.html",
+ "current_slug": "moriawase-mori_salmonrare_rosu_hp_261202",
+ "first_seen_at": "2026-12-03T07:32:28+09:00",
+ "last_seen_at": "2026-12-03",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-03",
+   "price": 1190
+  }
+ ],
+ "source_list": [
+  "moriawase",
+  "osusume"
+ ],
+ "image": null,
+ "price_checked_at": "2026-12-03"
+}

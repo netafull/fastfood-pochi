@@ -5908,6 +5908,18 @@
   ],
   "mcdonalds": [
    {
+    "date": "2026-12-02T12:40:00",
+    "id": 216746,
+    "link": "https://netaful.jp/mcdonalds/0216746.html",
+    "product_name": "グラコロ",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/mcd-gracoro-007-485x364.jpg",
+     "width": 485
+    },
+    "title": "【マクドナルド】「グラコロ」10年ぶりにバンズがリニューアルした冬の定番を食べた"
+   },
+   {
     "date": "2026-11-12T13:00:00",
     "id": 212585,
     "link": "https://netaful.jp/mcdonalds/0212585.html",
@@ -10692,7 +10704,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-02T07:42:43+09:00",
+ "fetched_at": "2026-12-03T07:43:25+09:00",
  "matches": {
   "hidakaya-801": [
    216449
@@ -10756,6 +10768,9 @@
   ],
   "mcdonalds-4830": [
    212585
+  ],
+  "mcdonalds-6500": [
+   216746
   ],
   "sukiya-curry-314800": [
    210077

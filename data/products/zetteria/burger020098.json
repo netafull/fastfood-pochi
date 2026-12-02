@@ -1,0 +1,65 @@
+{
+ "chain": "zetteria",
+ "product_id": "burger020098",
+ "name": "とろタマローストビーフバーガー",
+ "category": "フェア バーガー",
+ "price": 690,
+ "price_note": "税込。公式サイトの一覧に表示された価格。",
+ "price_variants": null,
+ "launch_date": "2026-12-02",
+ "launch_date_source": "press_pdf",
+ "announced_at": "2026-11-25",
+ "planned_end_text": "1月下旬まで販売予定",
+ "news_url": "https://www.zetteria.jp/news/press/roast-beef_burger_202612.pdf",
+ "news_title": "クリスマスや年末を彩るごちそうバーガー ゼッテリア「贅沢ローストビーフフェア 第1弾」開催",
+ "news_date": "2026-11-25",
+ "description": "牛肉の旨みが詰まったしっとり柔らかなローストビーフをパティと重ね、山わさびが効いたてりやきソースやサワークリーム風ソース、レタス、半熟風たまごなどとともに、ふっくらなめらかな食感のバンズで挟んだ商品…",
+ "description_full_len": 102,
+ "nutrition": {
+  "kcal": 500.0,
+  "protein_g": 19.2,
+  "fat_g": 29.1,
+  "carbs_g": 38.1,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 2.8,
+  "other": {}
+ },
+ "nutrition_variants": null,
+ "nutrition_note": "検査機関で分析した数値および「日本食品標準成分表」に基づき算出しております。",
+ "nutrition_pdf_url": "https://images.zensho.co.jp/materials/zetteria/allergen/nutrition.pdf",
+ "nutrition_pdf_label": "栄養成分一覧表",
+ "allergen_pdf_url": null,
+ "allergen_pdf_label": null,
+ "allergen_page_url": "https://www.zetteria.jp/allergen/",
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "期間限定",
+ "badges": [],
+ "official_url": "https://www.zetteria.jp/menu/burger020098.html",
+ "first_seen_at": "2026-12-03T07:38:47+09:00",
+ "last_seen_at": "2026-12-03",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-03",
+   "price": 690
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null,
+ "in_fair": true,
+ "price_checked_at": "2026-12-03",
+ "nutrition_source": {
+  "url": "https://images.zensho.co.jp/materials/zetteria/allergen/nutrition.pdf",
+  "label": "栄養成分一覧表",
+  "version": "2026-12-02",
+  "version_text": "2026年12月2日更新",
+  "fetched_at": "2026-12-03T07:39:52+09:00"
+ },
+ "pdf_tried": "2026-12-02"
+}

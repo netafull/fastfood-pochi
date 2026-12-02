@@ -94,9 +94,9 @@
  "official_url": "https://www.yayoiken.com/menu_list/view/13/821",
  "first_seen_at": "2026-11-25T21:10:58+09:00",
  "last_seen_at": "2026-12-01",
- "status": "on_sale",
- "ended_observed_at": null,
- "missed_runs": 1,
+ "status": "ended",
+ "ended_observed_at": "2026-12-03",
+ "missed_runs": 2,
  "price_history": [
   {
    "date": "2026-11-25",
@@ -108,5 +108,5 @@
  ],
  "image": null,
  "is_regular": true,
- "last_miss_date": "2026-12-02"
+ "last_miss_date": "2026-12-03"
 }

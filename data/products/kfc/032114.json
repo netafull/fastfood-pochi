@@ -29,9 +29,9 @@
  "official_url": "https://www.kfc.co.jp/menu?category=%E3%83%81%E3%82%AD%E3%83%B3",
  "first_seen_at": "2026-11-25T18:32:24+09:00",
  "last_seen_at": "2026-12-01",
- "status": "on_sale",
- "ended_observed_at": null,
- "missed_runs": 1,
+ "status": "ended",
+ "ended_observed_at": "2026-12-03",
+ "missed_runs": 2,
  "price_history": [
   {
    "date": "2026-11-25",
@@ -42,5 +42,5 @@
   "menu"
  ],
  "image": null,
- "last_miss_date": "2026-12-02"
+ "last_miss_date": "2026-12-03"
 }

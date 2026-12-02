@@ -93,9 +93,9 @@
  "current_slug": "teishoku-gyuu_jjigae_hp_261103",
  "first_seen_at": "2026-11-25T17:12:46+09:00",
  "last_seen_at": "2026-12-01",
- "status": "on_sale",
- "ended_observed_at": null,
- "missed_runs": 1,
+ "status": "ended",
+ "ended_observed_at": "2026-12-03",
+ "missed_runs": 2,
  "price_history": [
   {
    "date": "2026-11-25",
@@ -123,5 +123,5 @@
    ]
   }
  ],
- "last_miss_date": "2026-12-02"
+ "last_miss_date": "2026-12-03"
 }

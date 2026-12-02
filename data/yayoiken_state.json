@@ -15,7 +15,8 @@
   "https://www.yayoiken.com/contents/news/261126_playlist.html",
   "https://www.yayoiken.com/contents/news/261127_snscp.html",
   "https://www.yayoiken.com/contents/news/261130_snscp.html",
-  "https://www.yayoiken.com/contents/news/261130_utsunomiya.html"
+  "https://www.yayoiken.com/contents/news/261130_utsunomiya.html",
+  "https://www.yayoiken.com/contents/news/261202_tsuchiura.html"
  ],
  "articles": {
   "https://www.yayoiken.com/contents/news/261030_sukiyaki.html": {
@@ -176,7 +177,7 @@
    "title": "「やよい軒」４種の小鉢発売のお知らせ"
   }
  },
- "checked_at": "2026-12-02",
+ "checked_at": "2026-12-03",
  "menu_count": 157,
  "nutrition_count": 146
 }

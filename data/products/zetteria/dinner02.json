@@ -47,7 +47,7 @@
  "badges": [],
  "official_url": "https://www.zetteria.jp/menu/dinner02.html",
  "first_seen_at": "2026-11-25T21:08:42+09:00",
- "last_seen_at": "2026-12-02",
+ "last_seen_at": "2026-12-03",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -81,9 +81,9 @@
  "nutrition_source": {
   "url": "https://images.zensho.co.jp/materials/zetteria/allergen/nutrition.pdf",
   "label": "栄養成分一覧表",
-  "version": "2026-11-18",
-  "version_text": "2026年11月18日更新",
-  "fetched_at": "2026-11-28T12:35:44+09:00"
+  "version": "2026-12-02",
+  "version_text": "2026年12月2日更新",
+  "fetched_at": "2026-12-03T07:39:52+09:00"
  },
- "pdf_tried": "2026-11-18"
+ "pdf_tried": "2026-12-02"
 }
