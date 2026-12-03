@@ -53,7 +53,9 @@ Cloud Schedulerから起動する前提。**開発中は本番サイトを叩か
 - 商品1件1ファイル `data/products/{mcdonalds|mos|matsuya|matsunoya|yoshinoya|sukiya|katsuya|karayama|marugame|burgerking|kourakuen|hidakaya}/{id}.json`。既存ファイルは丸ごと上書きしない
   （初回取得が正。更新するのは last_seen_at / status / price_history 等の追跡項目だけ）。
 - 画像は保存も表示もしない（`image: null`）。説明文は最初の1文（最大100文字）だけ保存し、
-  引用ブロックで出典つきで表示する。価格・栄養成分・アレルゲン・販売期間・原産地は事実情報として全部出す。
+  引用ブロックで出典つきで表示する。価格・栄養成分・販売期間・原産地は事実情報として全部出す。
+  アレルゲンは収集はするが値は表示しない（2026-12-04のオーナー決定。全ポチ共通の方針。誤りが食べた人の体に直結する情報のため）。
+  商品ページでは公式サイト・公式PDFへの案内だけを出す。
 
 ### 定番メニューの記録と価格の変遷（2026-11-09〜）
 

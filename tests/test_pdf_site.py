@@ -39,8 +39,10 @@ class TestRender(unittest.TestCase):
         self.assertIn("<h2>栄養成分</h2>", h)
         self.assertLess(h.index("<th>並盛</th>"), h.index("<th>大盛</th>"))      # 代表サイズが先頭
         self.assertIn("<td>582kcal</td>", h)
-        self.assertIn("アレルゲン（含む）：</strong>小麦、乳", h)
-        self.assertIn("卵△（△：原材料の製造工場で同じラインを使う）", h)
+        self.assertNotIn("アレルゲン（含む）", h)  # アレルゲンの値は表示しない(2026-12-04のオーナー決定)
+        self.assertNotIn("卵△", h)
+        self.assertIn("アレルギー情報は公式PDF", h)
+        self.assertIn("allergen.pdf", h)
         self.assertIn("公式の注記：表示した数値には", h)
         self.assertIn("出典：公式PDF", h)
         self.assertIn("2026年9月29日更新", h)
@@ -61,7 +63,8 @@ class TestRender(unittest.TestCase):
     def test_allergen_without_nutrition(self):
         h = g.render_item_page(with_nutrition(nutrition=None, nutrition_variants=None, nutrition_source=None))
         self.assertIn("栄養成分は公式PDF", h)
-        self.assertIn("アレルゲン（含む）", h)
+        self.assertNotIn("アレルゲン（含む）", h)  # 値ではなく公式PDFへの案内になる
+        self.assertIn("アレルギー情報は公式PDF", h)
 
     def test_yoshinoya_single_pdf(self):
         it = with_nutrition(chain="yoshinoya", nutrition_source=dict(SRC, url="https://www.yoshinoya.com/pdf/allergy/",
@@ -71,7 +74,8 @@ class TestRender(unittest.TestCase):
                             allergens_conditional={"mark": "▲", "meaning": "原材料「あおのり」には『えび』が混ざる"})
         h = g.render_item_page(it)
         self.assertIn("262号・2026年10月8日現在", h)
-        self.assertIn("えび▲（▲：原材料「あおのり」には『えび』が混ざる）", h)
+        self.assertNotIn("えび▲", h)  # アレルゲンの値は表示しない
+        self.assertIn("アレルゲンは公式サイトをご覧ください", h)
 
     def test_about_text(self):
         about = "".join(g.CONFIG["about"])

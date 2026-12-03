@@ -397,7 +397,8 @@ class TestSite(unittest.TestCase):
         self.assertIn("322kcal", h)  # 単品の栄養
         self.assertIn("みそ汁・福神漬", h)
         self.assertIn("2026年10月6日現在", h)
-        self.assertIn("鶏肉△", h)
+        self.assertNotIn("鶏肉△", h)  # アレルゲンの値(条件つき表示含む)は表示しない(2026-12-04のオーナー決定)
+        self.assertIn("アレルゲンは公式サイトをご覧ください", h)
         # 説明文はニュース記事から引用している
         self.assertIn('cite="https://www.matsuyafoods.co.jp/matsuya/whatsnew/menu/178231.html"', h)
         self.assertIn("松屋公式サイトのニュース", h)

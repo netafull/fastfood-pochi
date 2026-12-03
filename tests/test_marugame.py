@@ -627,8 +627,9 @@ class TestSite(unittest.TestCase):
         self.assertIn("出典：丸亀製麺公式サイト", h)
         self.assertIn(f"{BASE}/menu/udon/genteiudon/", h)
         self.assertIn("温・並", h)
-        self.assertIn("アレルゲン（含む）：</strong>小麦", h)
-        self.assertIn("天ぷら・フライ類は同じフライヤー", h)
+        self.assertNotIn("アレルゲン（含む）", h)  # アレルゲンの値は表示しない(2026-12-04のオーナー決定)
+        self.assertIn("アレルゲンは公式サイトをご覧ください", h)
+        self.assertNotIn("天ぷら・フライ類は同じフライヤー", h)  # 値の表示を前提にした注記も外した
         self.assertIn("1180円（税込）", h)
         self.assertIn("推定値", h)
         self.assertNotIn("microcms-assets", h)  # 公式の画像は載せない
