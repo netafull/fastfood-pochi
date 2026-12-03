@@ -1423,7 +1423,7 @@ def render_allergens(item: dict) -> str:
     """アレルゲンの値は表示しない(2026-12-04のオーナー決定。全ポチ共通の方針)。
 
     収集は続けているが、誤りが食べた人の体に直結する情報なので、表示は公式への案内に統一する。
-    公式PDFのURLがある商品はそのリンクで案内し、それ以外は公式サイトへの案内だけを出す。
+    公式PDFのURLがある商品はそのリンクで案内し、それ以外は公式の商品ページへのリンクつきで案内する。
     """
     if item.get("allergens") is None:
         if item.get("nutrition") and item.get("allergen_pdf_url"):
@@ -1436,6 +1436,10 @@ def render_allergens(item: dict) -> str:
         al = item.get("allergen_pdf_label") or "アレルゲン一覧"
         return (f"<p class='note'>アレルギー情報は公式PDF（<a href=\"{esc(item['allergen_pdf_url'])}\" "
                 f"target=\"_blank\" rel=\"noopener\">{esc(al)}</a>）をご覧ください。</p>")
+    if item.get("official_url"):
+        # モルのレビュー推奨(2026-12-04): 案内文にも公式へのリンクを付ける
+        return ("<p class='note'>アレルゲンは公式サイトをご覧ください："
+                f"<a href=\"{esc(item['official_url'])}\" target=\"_blank\" rel=\"noopener\">公式の商品ページ</a></p>")
     return "<p class='note'>アレルゲンは公式サイトをご覧ください。</p>"
 
 
