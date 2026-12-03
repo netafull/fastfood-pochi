@@ -1,0 +1,153 @@
+{
+ "chain": "ootoya",
+ "product_id": "1694",
+ "name": "マスタード香る チーズミルフィーユかつ 焦がし風味のデミグラスソース",
+ "category": "限定メニュー",
+ "price": 1460,
+ "price_note": "税込。表示は「定食」の価格。新宿センタービル店のメニュー・価格です。店舗により販売メニューや価格が異なる場合があります。",
+ "price_variants": [
+  {
+   "label": "定食",
+   "price": 1460
+  },
+  {
+   "label": "単品",
+   "price": 1370
+  }
+ ],
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": null,
+ "planned_end_text": null,
+ "news_url": null,
+ "news_title": null,
+ "news_date": null,
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": {
+  "kcal": 1067.0,
+  "protein_g": 36.0,
+  "fat_g": 49.2,
+  "carbs_g": null,
+  "sugar_g": null,
+  "fiber_g": 8.8,
+  "salt_g": 4.9,
+  "other": {
+   "糖質": "108.5 g",
+   "カルシウム": "257.7 mg",
+   "マグネシウム": "90.6 mg",
+   "ビタミンA": "120.4 μgRAE",
+   "ビタミンC": "30.8 mg",
+   "ビタミンD": "0.2 μg",
+   "ビタミンE": "4.1 mg"
+  }
+ },
+ "nutrition_variants": [
+  {
+   "label": "ご飯",
+   "nutrition": {
+    "kcal": 1067.0,
+    "protein_g": 36.0,
+    "fat_g": 49.2,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 8.8,
+    "salt_g": 4.9,
+    "other": {
+     "糖質": "108.5 g",
+     "カルシウム": "257.7 mg",
+     "マグネシウム": "90.6 mg",
+     "ビタミンA": "120.4 μgRAE",
+     "ビタミンC": "30.8 mg",
+     "ビタミンD": "0.2 μg",
+     "ビタミンE": "4.1 mg"
+    }
+   }
+  },
+  {
+   "label": "五穀ご飯",
+   "nutrition": {
+    "kcal": 1050.0,
+    "protein_g": 37.2,
+    "fat_g": 50.3,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 12.0,
+    "salt_g": 4.9,
+    "other": {
+     "糖質": "100.3 g",
+     "カルシウム": "274.1 mg",
+     "マグネシウム": "103.6 mg",
+     "ビタミンA": "120.5 μgRAE",
+     "ビタミンC": "30.8 mg",
+     "ビタミンD": "0.2 μg",
+     "ビタミンE": "4.2 mg"
+    }
+   }
+  },
+  {
+   "label": "単品",
+   "nutrition": {
+    "kcal": 737.0,
+    "protein_g": 30.0,
+    "fat_g": 48.1,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 7.4,
+    "salt_g": 3.1,
+    "other": {
+     "糖質": "38.5 g",
+     "カルシウム": "236.8 mg",
+     "マグネシウム": "62.3 mg",
+     "ビタミンA": "115.3 μgRAE",
+     "ビタミンC": "29.9 mg",
+     "ビタミンD": "0.2 μg",
+     "ビタミンE": "4.0 mg"
+    }
+   }
+  }
+ ],
+ "nutrition_note": null,
+ "nutrition_pdf_url": null,
+ "nutrition_pdf_label": null,
+ "allergen_pdf_url": null,
+ "allergen_pdf_label": null,
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "期間限定",
+ "badges": [
+  "期間限定"
+ ],
+ "official_url": "https://www.ootoya.com/menu_list/view/27214/1694",
+ "first_seen_at": "2026-12-04T07:40:30+09:00",
+ "last_seen_at": "2026-12-04",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-04",
+   "price": 1460
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null,
+ "price_checked_at": "2026-12-04",
+ "price_variants_history": [
+  {
+   "date": "2026-12-04",
+   "variants": [
+    {
+     "label": "定食",
+     "price": 1460
+    },
+    {
+     "label": "単品",
+     "price": 1370
+    }
+   ]
+  }
+ ]
+}

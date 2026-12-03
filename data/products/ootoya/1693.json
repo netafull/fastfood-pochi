@@ -1,0 +1,153 @@
+{
+ "chain": "ootoya",
+ "product_id": "1693",
+ "name": "鉄板 四元豚の厚切りポークステーキ",
+ "category": "限定メニュー",
+ "price": 1880,
+ "price_note": "税込。表示は「定食」の価格。新宿センタービル店のメニュー・価格です。店舗により販売メニューや価格が異なる場合があります。",
+ "price_variants": [
+  {
+   "label": "定食",
+   "price": 1880
+  },
+  {
+   "label": "単品",
+   "price": 1790
+  }
+ ],
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": null,
+ "planned_end_text": null,
+ "news_url": null,
+ "news_title": null,
+ "news_date": null,
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": {
+  "kcal": 1032.0,
+  "protein_g": 42.4,
+  "fat_g": 47.3,
+  "carbs_g": null,
+  "sugar_g": null,
+  "fiber_g": 9.3,
+  "salt_g": 8.3,
+  "other": {
+   "糖質": "98.4 g",
+   "カルシウム": "65.3 mg",
+   "マグネシウム": "98.1 mg",
+   "ビタミンA": "95.6 μgRAE",
+   "ビタミンC": "29.2 mg",
+   "ビタミンD": "0.6 μg",
+   "ビタミンE": "2.4 mg"
+  }
+ },
+ "nutrition_variants": [
+  {
+   "label": "ご飯",
+   "nutrition": {
+    "kcal": 1032.0,
+    "protein_g": 42.4,
+    "fat_g": 47.3,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 9.3,
+    "salt_g": 8.3,
+    "other": {
+     "糖質": "98.4 g",
+     "カルシウム": "65.3 mg",
+     "マグネシウム": "98.1 mg",
+     "ビタミンA": "95.6 μgRAE",
+     "ビタミンC": "29.2 mg",
+     "ビタミンD": "0.6 μg",
+     "ビタミンE": "2.4 mg"
+    }
+   }
+  },
+  {
+   "label": "五穀ご飯",
+   "nutrition": {
+    "kcal": 1015.0,
+    "protein_g": 43.6,
+    "fat_g": 48.4,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 12.5,
+    "salt_g": 8.3,
+    "other": {
+     "糖質": "90.2 g",
+     "カルシウム": "81.7 mg",
+     "マグネシウム": "111.1 mg",
+     "ビタミンA": "95.7 μgRAE",
+     "ビタミンC": "29.2 mg",
+     "ビタミンD": "0.6 μg",
+     "ビタミンE": "2.5 mg"
+    }
+   }
+  },
+  {
+   "label": "単品",
+   "nutrition": {
+    "kcal": 702.0,
+    "protein_g": 36.4,
+    "fat_g": 46.2,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 7.9,
+    "salt_g": 6.5,
+    "other": {
+     "糖質": "28.4 g",
+     "カルシウム": "44.4 mg",
+     "マグネシウム": "69.8 mg",
+     "ビタミンA": "90.5 μgRAE",
+     "ビタミンC": "28.3 mg",
+     "ビタミンD": "0.6 μg",
+     "ビタミンE": "2.3 mg"
+    }
+   }
+  }
+ ],
+ "nutrition_note": null,
+ "nutrition_pdf_url": null,
+ "nutrition_pdf_label": null,
+ "allergen_pdf_url": null,
+ "allergen_pdf_label": null,
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "期間限定",
+ "badges": [
+  "期間限定"
+ ],
+ "official_url": "https://www.ootoya.com/menu_list/view/27214/1693",
+ "first_seen_at": "2026-12-04T07:40:30+09:00",
+ "last_seen_at": "2026-12-04",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-04",
+   "price": 1880
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null,
+ "price_checked_at": "2026-12-04",
+ "price_variants_history": [
+  {
+   "date": "2026-12-04",
+   "variants": [
+    {
+     "label": "定食",
+     "price": 1880
+    },
+    {
+     "label": "単品",
+     "price": 1790
+    }
+   ]
+  }
+ ]
+}

@@ -24,8 +24,89 @@
  "news_date": null,
  "description": null,
  "description_full_len": 0,
- "nutrition": null,
- "nutrition_variants": null,
+ "nutrition": {
+  "kcal": 742.0,
+  "protein_g": 36.3,
+  "fat_g": 27.2,
+  "carbs_g": null,
+  "sugar_g": null,
+  "fiber_g": 2.2,
+  "salt_g": 2.8,
+  "other": {
+   "糖質": "83.4 g",
+   "カルシウム": "437.0 mg",
+   "マグネシウム": "87.2 mg",
+   "ビタミンA": "203.8 μgRAE",
+   "ビタミンC": "5.0 mg",
+   "ビタミンD": "9.3 μg",
+   "ビタミンE": "4.2 mg"
+  }
+ },
+ "nutrition_variants": [
+  {
+   "label": "ご飯",
+   "nutrition": {
+    "kcal": 742.0,
+    "protein_g": 36.3,
+    "fat_g": 27.2,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 2.2,
+    "salt_g": 2.8,
+    "other": {
+     "糖質": "83.4 g",
+     "カルシウム": "437.0 mg",
+     "マグネシウム": "87.2 mg",
+     "ビタミンA": "203.8 μgRAE",
+     "ビタミンC": "5.0 mg",
+     "ビタミンD": "9.3 μg",
+     "ビタミンE": "4.2 mg"
+    }
+   }
+  },
+  {
+   "label": "五穀ご飯",
+   "nutrition": {
+    "kcal": 725.0,
+    "protein_g": 37.5,
+    "fat_g": 28.3,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 5.5,
+    "salt_g": 2.8,
+    "other": {
+     "糖質": "75.3 g",
+     "カルシウム": "453.4 mg",
+     "マグネシウム": "100.2 mg",
+     "ビタミンA": "203.9 μgRAE",
+     "ビタミンC": "5.0 mg",
+     "ビタミンD": "9.3 μg",
+     "ビタミンE": "4.3 mg"
+    }
+   }
+  },
+  {
+   "label": "単品",
+   "nutrition": {
+    "kcal": 440.0,
+    "protein_g": 31.8,
+    "fat_g": 26.7,
+    "carbs_g": null,
+    "sugar_g": null,
+    "fiber_g": 1.7,
+    "salt_g": 2.8,
+    "other": {
+     "糖質": "17.2 g",
+     "カルシウム": "431.6 mg",
+     "マグネシウム": "74.6 mg",
+     "ビタミンA": "203.8 μgRAE",
+     "ビタミンC": "5.0 mg",
+     "ビタミンD": "9.3 μg",
+     "ビタミンE": "4.2 mg"
+    }
+   }
+  }
+ ],
  "nutrition_note": null,
  "nutrition_pdf_url": null,
  "nutrition_pdf_label": null,
@@ -37,7 +118,7 @@
  "badges": [],
  "official_url": "https://www.ootoya.com/menu_list/view/27214/1475",
  "first_seen_at": "2026-11-28T14:24:35+09:00",
- "last_seen_at": "2026-12-03",
+ "last_seen_at": "2026-12-04",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
