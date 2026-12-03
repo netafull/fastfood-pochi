@@ -739,7 +739,8 @@ class TestSiteAndConfig(unittest.TestCase):
         h = g.render_item_page(p)
         self.assertIn("幸楽苑", h)
         self.assertIn("639kcal", h)
-        self.assertIn("アレルゲン（含む）：</strong>卵、小麦", h)
+        self.assertNotIn("アレルゲン（含む）", h)  # アレルゲンの値は表示しない(2026-12-04のオーナー決定)
+        self.assertIn("アレルギー情報は公式PDF", h)
         self.assertIn("公式のお知らせに「期間限定」と載ったメニューです", h)
         self.assertIn("発売日は公式のお知らせ（2026-10-28）によります", h)
         self.assertIn("一部店舗では販売していません", h)
@@ -756,7 +757,8 @@ class TestSiteAndConfig(unittest.TestCase):
         self.assertIn("公式の注記：スープを含む", h)
         self.assertIn("店舗により価格・取り扱いが異なる場合があります", h)
         self.assertIn("hits/menu/allergy.html", h)
-        self.assertIn("大豆、卵、鶏肉、小麦粉", h)
+        self.assertNotIn("大豆、卵、鶏肉、小麦粉", h)  # アレルゲンの値は表示しない(2026-12-04のオーナー決定)
+        self.assertIn("アレルギー情報は公式PDF", h)
 
     def test_hidakaya_dated_id_note(self):
         h = g.render_item_page(self.make("hidakaya", "20261009", launch_date="2026-10-09", launch_date_source="dated_id"))

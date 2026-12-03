@@ -1420,29 +1420,27 @@ def render_nutrition(item: dict) -> str:
 
 
 def render_allergens(item: dict) -> str:
-    a = item.get("allergens")
-    if a is None:
+    """アレルゲンの値は表示しない(2026-12-04のオーナー決定。全ポチ共通の方針)。
+
+    収集は続けているが、誤りが食べた人の体に直結する情報なので、表示は公式への案内に統一する。
+    公式PDFのURLがある商品はそのリンクで案内し、それ以外は公式の商品ページへのリンクつきで案内する。
+    """
+    if item.get("allergens") is None:
         if item.get("nutrition") and item.get("allergen_pdf_url"):
             # すき家: 栄養は取れたがアレルゲンの表に見つからなかった商品。PDFへ案内する
             al = item.get("allergen_pdf_label") or "アレルゲン一覧"
             return (f"<p class='note'>アレルギー情報は公式PDF（<a href=\"{esc(item['allergen_pdf_url'])}\" "
                     f"target=\"_blank\" rel=\"noopener\">{esc(al)}</a>）をご覧ください。この商品は当サイトでは取り込めていません。</p>")
         return ""
-    contains = a.get("contains") or []
-    text = "、".join(contains) if contains else "表示対象の品目は含まれていません"
-    html_ = f"<p class='tags'><strong>アレルゲン（含む）：</strong>{esc(text)}</p>"
-    partial = a.get("partial") or []
-    if partial:
-        ptxt = "、".join(f"{p['name']}{p['mark']}" for p in partial)
-        meaning = (item.get("allergens_conditional") or {}).get("meaning")
-        mark = (item.get("allergens_conditional") or {}).get("mark") or partial[0]["mark"]
-        legend = (f"（{esc(mark)}：{esc(meaning.rstrip('。'))}）" if meaning
-                  else "（記号の意味は公式サイトの凡例でご確認ください）")
-        html_ += f"<p class='note'>条件つきの表示：{esc(ptxt)}{legend}</p>"
-    src = pdf_source_html(item.get("allergen_source"))
-    if src:
-        html_ += f"<p class='note'>{src}。</p>"
-    return html_
+    if item.get("allergen_pdf_url"):
+        al = item.get("allergen_pdf_label") or "アレルゲン一覧"
+        return (f"<p class='note'>アレルギー情報は公式PDF（<a href=\"{esc(item['allergen_pdf_url'])}\" "
+                f"target=\"_blank\" rel=\"noopener\">{esc(al)}</a>）をご覧ください。</p>")
+    if item.get("official_url"):
+        # モルのレビュー推奨(2026-12-04): 案内文にも公式へのリンクを付ける
+        return ("<p class='note'>アレルゲンは公式サイトをご覧ください："
+                f"<a href=\"{esc(item['official_url'])}\" target=\"_blank\" rel=\"noopener\">公式の商品ページ</a></p>")
+    return "<p class='note'>アレルゲンは公式サイトをご覧ください。</p>"
 
 
 def render_origin(item: dict) -> str:
@@ -2099,7 +2097,7 @@ def render_burgerking_notes(item: dict) -> str:
 
 
 def render_marugame_notes(item: dict) -> str:
-    """丸亀製麺: 記録の理由、発売日が公式に無いこと(記録開始日で表示)、販売チャネル、アレルゲンの注意、昨季の販売期間。"""
+    """丸亀製麺: 記録の理由、発売日が公式に無いこと(記録開始日で表示)、販売チャネル、昨季の販売期間。"""
     notes = []
     kind = item.get("limited_kind")
     if kind == "期間限定":
@@ -2114,9 +2112,6 @@ def render_marugame_notes(item: dict) -> str:
         notes.append("お持ち帰り専用のメニューです。")
     elif item.get("channels") == ["店内"]:
         notes.append("公式サイトの店内メニューにだけ載っています（お持ち帰りメニューには載っていません）。")
-    if item.get("allergens") is not None:
-        notes.append("アレルゲンの対象は、表示義務の8品目と推奨の19品目です。使っていない原材料でも、店舗の厨房や製造工場で"
-                     "器具が共有されていることがあります。天ぷら・フライ類は同じフライヤーで調理されます。詳しくは公式のアレルギー情報でご確認ください。")
     for s_ in item.get("seasons") or []:
         start = s_.get("launch_date") or (f"{s_['observed_start']}（記録開始日）" if s_.get("observed_start") else "開始日不明")
         notes.append(f"昨季の販売：{esc(start)}〜{esc(s_.get('ended_observed_at') or '')}（終了日は{ENDED_NOTE}）")
