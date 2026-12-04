@@ -551,7 +551,7 @@ KFC型（リリース照合型）の同系で、発売日の正本が自社サ�
 
 ## ブランド
 
-アイコン類は `~/Desktop/Claude/pochi-branding/` で生成（`sites.py` に fastfood の行を追加済み。`make_branding.py` の
+アイコン類は `~/Documents/Claude/Code/pochi-branding/` で生成（`sites.py` に fastfood の行を追加済み。`make_branding.py` の
 `main()` は他サイトのリポジトリを上書きするので実行しない。`build_standard_site` を import して使う）。
 
 ## テストのフィクスチャ（公式ページのコピーはリポジトリに入れない）
