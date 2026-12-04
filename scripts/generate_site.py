@@ -2345,7 +2345,7 @@ border-radius:4px;padding:2px 8px;background:var(--{esc(item['chain'])})">{esc(c
     crumbs_ld = breadcrumb_ld([("トップ", site_url), (chain_name, f"{site_url}chains/{item['chain']}/"),
                                (item["name"], canonical)])
     return page_shell(seo_title(item, variant), seo_description(item, variant), body, canonical,
-                      extra_head=crumbs_ld)
+                      extra_head=crumbs_ld, header_ad=True)
 
 
 # AIの学習データ集め専用のクローラーは断る。商品説明は各社公式サイトからの引用なので、
