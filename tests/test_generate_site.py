@@ -232,7 +232,7 @@ class TestItemPage(unittest.TestCase):
 
 
 class TestAdSlots(unittest.TestCase):
-    """広告(AdSense)。ヘッダー下1枠＋カード一覧の中(JSが差し込む。最大ADS_MAX_PER_GRID枠)、商品ページは1枠。"""
+    """広告(AdSense)。ヘッダー下1枠＋カード一覧の中(JSが差し込む。最大ADS_MAX_PER_GRID枠)、商品ページは2枠(ヘッダー下＋本文中1枠)。"""
 
     def setUp(self):
         from unittest import mock
@@ -278,13 +278,21 @@ class TestAdSlots(unittest.TestCase):
             self.assertEqual(h.split("<body>")[1].count('<ins class="adsbygoogle"'), 2, name)
         self.assertEqual((g.ADS_EVERY, g.ADS_MAX_PER_GRID), (12, 3))
 
-    def test_item_page_has_one_ad(self):
+    def test_item_page_has_two_ads(self):
+        # ヘッダー下(トップと同じ枠)＋本文中1枠(mid/bottom)。パンくずより上がヘッダー広告
         h = self.pages()["item"]
-        self.assertEqual(h.split("<body>")[1].count('<ins class="adsbygoogle"'), 1)
+        body = h.split("<body>")[1]
+        self.assertEqual(body.count('<ins class="adsbygoogle"'), 2)
         self.assertNotIn("<template", h)
         self.assertEqual(h.count("adsbygoogle || []).push"), 1)  # syncAdsの1回だけ(枠ごとのinline pushなし)
+        head_ad = body.split("</header>")[1].split('<nav class="crumbs">')[0]
+        self.assertEqual(head_ad.count('<ins class="adsbygoogle"'), 1)
+        # ヘッダー広告の枠はトップページのヘッダー広告と同一マークアップ
+        top_head = self.pages()["top"].split("</header>")[1].split("<main>")[0]
+        self.assertEqual(re.search(r'<div class="ad-slot">.*?</div>', head_ad, re.S).group(0),
+                         re.search(r'<div class="ad-slot">.*?</div>', top_head, re.S).group(0))
         h2 = g.render_item_page(item(nutrition=None, allergens=None, price_history=[]))
-        self.assertEqual(h2.split("<body>")[1].count('<ins class="adsbygoogle"'), 1)
+        self.assertEqual(h2.split("<body>")[1].count('<ins class="adsbygoogle"'), 2)
 
     def test_nothing_when_unset(self):
         from unittest import mock
