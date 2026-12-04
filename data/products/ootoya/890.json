@@ -15,7 +15,24 @@
  "news_date": null,
  "description": null,
  "description_full_len": 0,
- "nutrition": null,
+ "nutrition": {
+  "kcal": 311.0,
+  "protein_g": 14.0,
+  "fat_g": 16.8,
+  "carbs_g": null,
+  "sugar_g": null,
+  "fiber_g": 0.3,
+  "salt_g": 2.3,
+  "other": {
+   "糖質": "23.5 g",
+   "カルシウム": "20.6 mg",
+   "マグネシウム": "28.1 mg",
+   "ビタミンA": "34.0 μgRAE",
+   "ビタミンC": "3.2 mg",
+   "ビタミンD": "0.3 μg",
+   "ビタミンE": "1.2 mg"
+  }
+ },
  "nutrition_variants": null,
  "nutrition_note": null,
  "nutrition_pdf_url": null,
