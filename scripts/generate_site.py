@@ -214,7 +214,7 @@ TIME_LIMITED_KINDS = ("期間限定", "数量限定", "限定メニュー")
 
 
 def is_time_limited(item: dict) -> bool:
-    """公式の表示から「期間限定」と言える商品か(「いつまで：公式発表が見当たりません」の対象判定)。
+    """公式の表示から「期間限定」と言える商品か(「いつまで」行の対象判定)。
 
     定番は対象外。松屋・松のやは公式に期間限定の表示が無いので対象にしない
     (is_limited_listed と同じ考え方)。新メニュー・新規掲載・おすすめ掲載は
@@ -310,11 +310,25 @@ def period_text(item: dict, detailed: bool = False) -> str:
     elif detailed and item.get("official_end_date"):
         # 終了日はあるが終了予定の文が無いとき(バーガーキングは通常は両方そろって入る)
         s += f"（終了予定：{item['official_end_date']}（公式イベントの終了日））"
-    elif detailed and is_time_limited(item):
-        # 期間限定なのに終了日が公式発表されていない商品は、その旨を明記する
-        # (2026-12-04のオーナー決定。「いつまで」で探す人に、調べた結果を答える)
-        s += "（いつまで：公式発表が見当たりません）"
     return s
+
+
+def end_date_note(item: dict) -> str | None:
+    """商品ページの事実表に立てる「いつまで」行の値。対象でなければ None。
+
+    販売中・期間限定・終了情報なしの商品だけが対象(2026-12-04のオーナー決定。
+    「いつまで」で探す人に、調べた結果を答える)。表示は販売期間の行への付け足し
+    ではなく独立した行にそろえた(回転寿司・カフェと同形式。同日のオーナー判断)。
+    すき家は公式のプレスリリースPDFに販売期間の発表があるが巡回が取得していない
+    ため、「公式発表が見当たりません」とは書かず公式サイトへの確認を案内する
+    (同日のオーナー判断)。"""
+    if is_ended(item) or item.get("planned_end_text") or item.get("official_end_date"):
+        return None
+    if not is_time_limited(item):
+        return None
+    if item.get("chain") == "sukiya":
+        return "公式サイトでご確認ください"
+    return "公式発表が見当たりません"
 
 
 # カテゴリ名 -> アイコン（docs/assets/icons/cat/<slug>.svg）。カテゴリ名はチェーンごとに意味が違うので (チェーン, カテゴリ) で引く。
@@ -2291,6 +2305,9 @@ def render_item_page(item: dict, all_items: list[dict] | None = None) -> str:
     notes_joined = "\n".join(n for n in (mop_note, matsuya_note, backfill_note, yoshinoya_note, relaunch) if n.strip())
     notes_html = f"<h2>補足</h2>\n{notes_joined}" if notes_joined else ""
     fact_rows = [("記録" if is_regular(item) else "販売期間", period_text(item, detailed=True))]
+    itsu_made = end_date_note(item)
+    if itsu_made:
+        fact_rows.append(("いつまで", itsu_made))
     if item.get("category"):
         fact_rows.append(("カテゴリ", item["category"]))
     facts_html = "<table class='facts'>" + "".join(
