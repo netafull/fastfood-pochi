@@ -209,6 +209,25 @@ def is_limited_listed(item: dict) -> bool:
     return True
 
 
+# 「いつまで」の対象にできる種別。数量限定・限定メニューも終わりがある販売形態。
+TIME_LIMITED_KINDS = ("期間限定", "数量限定", "限定メニュー")
+
+
+def is_time_limited(item: dict) -> bool:
+    """公式の表示から「期間限定」と言える商品か(「いつまで：公式発表が見当たりません」の対象判定)。
+
+    定番は対象外。松屋・松のやは公式に期間限定の表示が無いので対象にしない
+    (is_limited_listed と同じ考え方)。新メニュー・新規掲載・おすすめ掲載は
+    定番化しうるので対象にしない。モスのように種別が「・」で複合する場合は
+    いずれかが該当すれば対象にする(店舗限定だけの商品は対象外)。"""
+    if is_regular(item):
+        return False
+    if is_matsuya_family(item.get("chain")):
+        return False
+    kinds = (item.get("limited_kind") or "").split("・")
+    return any(k in TIME_LIMITED_KINDS for k in kinds)
+
+
 def esc(s) -> str:
     return html.escape(s or "", quote=True)
 
@@ -288,6 +307,13 @@ def period_text(item: dict, detailed: bool = False) -> str:
     s = f"{head}〜 販売中"
     if detailed and item.get("planned_end_text"):
         s += f"（終了予定：{item['planned_end_text']}）"
+    elif detailed and item.get("official_end_date"):
+        # 終了日はあるが終了予定の文が無いとき(バーガーキングは通常は両方そろって入る)
+        s += f"（終了予定：{item['official_end_date']}（公式イベントの終了日））"
+    elif detailed and is_time_limited(item):
+        # 期間限定なのに終了日が公式発表されていない商品は、その旨を明記する
+        # (2026-12-04のオーナー決定。「いつまで」で探す人に、調べた結果を答える)
+        s += "（いつまで：公式発表が見当たりません）"
     return s
 
 
