@@ -61,6 +61,76 @@ class TestPeriod(unittest.TestCase):
         self.assertIn("記録開始日", g.period_text(item(launch_date=None)))
 
 
+class TestEndDateNotAnnounced(unittest.TestCase):
+    """「いつまで」行(2026-12-04のオーナー決定)。
+    販売中の期間限定で、終了情報が無い商品の事実表に独立した行として立つ。
+    販売期間の文には付け足さない。"""
+
+    def test_limited_without_end_info(self):
+        it = item(planned_end_text=None)
+        self.assertEqual(g.end_date_note(it), "公式発表が見当たりません")
+        # 販売期間の文には付け足さない(detailed でも従来どおり)
+        self.assertEqual(g.period_text(it, detailed=True), "2026-09-02〜 販売中")
+        self.assertEqual(g.period_text(it), "2026-09-02〜 販売中")
+
+    def test_sukiya_wording(self):
+        # すき家はプレスリリースPDFに販売期間の発表がある(巡回は未取得)ので文言を変える
+        it = item(chain="sukiya", planned_end_text=None)
+        self.assertEqual(g.end_date_note(it), "公式サイトでご確認ください")
+
+    def test_limited_with_planned_end_text(self):
+        self.assertIsNone(g.end_date_note(item()))
+        h = g.period_text(item(), detailed=True)
+        self.assertIn("終了予定", h)
+
+    def test_official_end_date_without_text(self):
+        it = item(chain="burgerking", planned_end_text=None, official_end_date="2027-01-31")
+        self.assertIsNone(g.end_date_note(it))
+        h = g.period_text(it, detailed=True)
+        self.assertIn("終了予定：2027-01-31（公式イベントの終了日）", h)
+
+    def test_new_menu_not_targeted(self):
+        it = item(planned_end_text=None, limited_kind="新メニュー")
+        self.assertIsNone(g.end_date_note(it))
+
+    def test_regular_not_targeted(self):
+        it = item(planned_end_text=None, limited_kind="定番", is_regular=True)
+        self.assertIsNone(g.end_date_note(it))
+
+    def test_matsuya_family_not_targeted(self):
+        # 松屋フーズ系は公式に期間限定の表示が無いので、種別が付いていても対象にしない
+        it = item(chain="matsuya", planned_end_text=None, limited_kind="期間限定")
+        self.assertIsNone(g.end_date_note(it))
+
+    def test_ended_not_targeted(self):
+        it = item(planned_end_text=None, status="ended", ended_observed_at="2026-10-21")
+        self.assertIsNone(g.end_date_note(it))
+
+    def test_mos_composite_kinds(self):
+        self.assertTrue(g.is_time_limited(item(chain="mos", limited_kind="数量限定")))
+        self.assertTrue(g.is_time_limited(item(chain="mos", limited_kind="期間限定・店舗限定")))
+        self.assertTrue(g.is_time_limited(item(chain="mos", limited_kind="限定メニュー")))
+        self.assertFalse(g.is_time_limited(item(chain="mos", limited_kind="店舗限定")))
+        self.assertFalse(g.is_time_limited(item(chain="mos", limited_kind="定番")))
+
+    def test_item_page_shows_row(self):
+        h = g.render_item_page(item(planned_end_text=None))
+        self.assertIn("<tr><th>いつまで</th><td>公式発表が見当たりません</td></tr>", h)
+        # 販売期間の行には付け足されていない
+        self.assertNotIn("（いつまで：", h)
+
+    def test_item_page_sukiya_row(self):
+        h = g.render_item_page(item(chain="sukiya", planned_end_text=None))
+        self.assertIn("<tr><th>いつまで</th><td>公式サイトでご確認ください</td></tr>", h)
+        self.assertNotIn("公式発表が見当たりません", h)
+
+    def test_item_page_no_row_when_not_targeted(self):
+        h = g.render_item_page(item(planned_end_text=None, limited_kind="新メニュー"))
+        self.assertNotIn("<th>いつまで</th>", h)
+        h2 = g.render_item_page(item())
+        self.assertNotIn("<th>いつまで</th>", h2)
+
+
 class TestItemPage(unittest.TestCase):
     def test_quote_block(self):
         h = g.render_item_page(item())
