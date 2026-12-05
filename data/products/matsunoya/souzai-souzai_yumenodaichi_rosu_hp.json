@@ -81,9 +81,9 @@
  "current_slug": "souzai-souzai_yumenodaichi_rosu_hp_261125",
  "first_seen_at": "2026-11-25T20:46:04+09:00",
  "last_seen_at": "2026-12-04",
- "status": "on_sale",
- "ended_observed_at": null,
- "missed_runs": 1,
+ "status": "ended",
+ "ended_observed_at": "2026-12-06",
+ "missed_runs": 2,
  "price_history": [
   {
    "date": "2026-11-25",
@@ -95,5 +95,5 @@
  ],
  "image": null,
  "price_checked_at": "2026-11-25",
- "last_miss_date": "2026-12-05"
+ "last_miss_date": "2026-12-06"
 }
