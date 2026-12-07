@@ -55,10 +55,10 @@
  "nutrition_source": {
   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
   "label": "栄養成分情報",
-  "version": "2026-12-01",
-  "version_text": "2026年12月1日現在",
-  "fetched_at": "2026-12-02T07:40:42+09:00"
+  "version": "2026-12-07",
+  "version_text": "2026年12月7日現在",
+  "fetched_at": "2026-12-08T07:40:17+09:00"
  },
- "pdf_tried": "2026-12-01",
+ "pdf_tried": "2026-12-07",
  "last_miss_date": "2026-12-03"
 }
