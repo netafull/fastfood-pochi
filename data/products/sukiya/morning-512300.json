@@ -30,52 +30,52 @@
  "description": null,
  "description_full_len": 0,
  "nutrition": {
-  "kcal": 685.0,
-  "protein_g": 23.0,
-  "fat_g": 21.5,
-  "carbs_g": 101.1,
+  "kcal": 693.0,
+  "protein_g": 23.1,
+  "fat_g": 22.8,
+  "carbs_g": 99.2,
   "sugar_g": null,
   "fiber_g": null,
-  "salt_g": 3.9,
+  "salt_g": 3.8,
   "other": {}
  },
  "nutrition_variants": [
   {
    "label": "並盛",
    "nutrition": {
-    "kcal": 685.0,
-    "protein_g": 23.0,
-    "fat_g": 21.5,
-    "carbs_g": 101.1,
+    "kcal": 693.0,
+    "protein_g": 23.1,
+    "fat_g": 22.8,
+    "carbs_g": 99.2,
     "sugar_g": null,
     "fiber_g": null,
-    "salt_g": 3.9,
+    "salt_g": 3.8,
     "other": {}
    }
   },
   {
    "label": "ミニ",
    "nutrition": {
-    "kcal": 547.0,
-    "protein_g": 20.7,
-    "fat_g": 21.0,
-    "carbs_g": 69.9,
+    "kcal": 555.0,
+    "protein_g": 20.8,
+    "fat_g": 22.3,
+    "carbs_g": 68.0,
     "sugar_g": null,
     "fiber_g": null,
-    "salt_g": 3.9,
+    "salt_g": 3.8,
     "other": {}
    }
   },
   {
    "label": "大盛",
    "nutrition": {
-    "kcal": 806.0,
-    "protein_g": 25.0,
-    "fat_g": 21.9,
-    "carbs_g": 128.5,
+    "kcal": 814.0,
+    "protein_g": 25.1,
+    "fat_g": 23.2,
+    "carbs_g": 126.6,
     "sugar_g": null,
     "fiber_g": null,
-    "salt_g": 3.9,
+    "salt_g": 3.8,
     "other": {}
    }
   }
@@ -141,7 +141,7 @@
  "badges": [],
  "official_url": "https://www.sukiya.jp/menu/in/morning/512300/index.html",
  "first_seen_at": "2026-11-11T07:35:34+09:00",
- "last_seen_at": "2026-12-08",
+ "last_seen_at": "2026-12-09",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -178,9 +178,9 @@
  "nutrition_source": {
   "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
   "label": "栄養成分一覧",
-  "version": "2026-11-25",
-  "version_text": "2026年11月25日更新",
-  "fetched_at": "2026-11-25T17:19:56+09:00"
+  "version": "2026-12-08",
+  "version_text": "2026年12月8日更新",
+  "fetched_at": "2026-12-09T07:36:48+09:00"
  },
  "nutrition_note": "表示した数値には、お好みでお使いいただく調味料（紅生姜・醤油・ドレッシング・七味・カルビ追いダレなど）は含まれていません。",
  "allergens_conditional": {
@@ -190,8 +190,8 @@
  "allergen_source": {
   "url": "https://images.zensho.co.jp/materials/sukiya/allergen/allergen.pdf",
   "label": "アレルゲン一覧",
-  "version": "2026-11-25",
-  "version_text": "2026年11月25日更新",
-  "fetched_at": "2026-11-25T17:19:56+09:00"
+  "version": "2026-12-08",
+  "version_text": "2026年12月8日更新",
+  "fetched_at": "2026-12-09T07:36:48+09:00"
  }
 }

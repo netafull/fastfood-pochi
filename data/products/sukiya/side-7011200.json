@@ -81,7 +81,7 @@
  "badges": [],
  "official_url": "https://www.sukiya.jp/menu/in/side/7011200/index.html",
  "first_seen_at": "2026-11-25T17:16:56+09:00",
- "last_seen_at": "2026-12-08",
+ "last_seen_at": "2026-12-09",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -102,10 +102,10 @@
  "allergen_source": {
   "url": "https://images.zensho.co.jp/materials/sukiya/allergen/allergen.pdf",
   "label": "アレルゲン一覧",
-  "version": "2026-11-25",
-  "version_text": "2026年11月25日更新",
-  "fetched_at": "2026-11-25T17:19:56+09:00"
+  "version": "2026-12-08",
+  "version_text": "2026年12月8日更新",
+  "fetched_at": "2026-12-09T07:36:48+09:00"
  },
- "pdf_tried": "2026-11-25|2026-11-25",
+ "pdf_tried": "2026-12-08|2026-12-08",
  "launch_date_note": "すき家公式のお知らせ（2026-11-18）では見出しが「白髪ねぎ牛丼」のみで名前の照合が外れたため、公式メニューとネタフルのレビュー記事（2026-11-25）で発売日を確認して手で補った。"
 }

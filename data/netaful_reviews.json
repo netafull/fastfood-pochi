@@ -9024,6 +9024,18 @@
   ],
   "sukiya": [
    {
+    "date": "2026-12-08T12:05:00",
+    "id": 217220,
+    "link": "https://netaful.jp/fast-food/0217220.html",
+    "product_name": "おんたまビビンバ牛丼",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/sukiya-bibinba-gyudon-003-485x364.jpg",
+     "width": 485
+    },
+    "title": "【すき家】「おんたまビビンバ牛丼」混ぜたら本領発揮、野菜たっぷりで侮れない美味しさだった！"
+   },
+   {
     "date": "2026-11-25T11:30:00",
     "id": 214756,
     "link": "https://netaful.jp/fast-food/0214756.html",
@@ -10704,7 +10716,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-08T07:41:28+09:00",
+ "fetched_at": "2026-12-09T07:41:56+09:00",
  "matches": {
   "hidakaya-801": [
    216449
@@ -10808,11 +10820,20 @@
   "sukiya-gyudon-115700": [
    214756
   ],
+  "sukiya-gyudon-117100": [
+   217220
+  ],
+  "sukiya-gyudon-117300": [
+   217220
+  ],
   "sukiya-gyudon-117700": [
    214756
   ],
   "sukiya-gyudon-117800": [
    214756
+  ],
+  "sukiya-gyudon-117900": [
+   217220
   ],
   "sukiya-gyusuki-1006700": [
    211608

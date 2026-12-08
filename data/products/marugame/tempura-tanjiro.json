@@ -1,0 +1,68 @@
+{
+ "chain": "marugame",
+ "product_id": "tempura-tanjiro",
+ "slug": "tanjiro",
+ "category_id": "tempura",
+ "name": "竈門炭治郎の市松羽織かき揚げ",
+ "category": "天ぷら",
+ "price": 320,
+ "price_note": "税込。店舗により販売メニューや価格が異なる場合があります。",
+ "price_variants": null,
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": null,
+ "planned_end_text": null,
+ "description": "炭治郎の羽織の市松模様を、小松菜ナムルと昆布で表現しました。",
+ "description_full_len": 130,
+ "nutrition": {
+  "kcal": 427.0,
+  "protein_g": 5.4,
+  "fat_g": 29.6,
+  "carbs_g": 36.0,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 1.6,
+  "other": {
+   "ナトリウム": "628mg"
+  }
+ },
+ "nutrition_variants": null,
+ "nutrition_note": "栄養成分値は商品のレシピに基づく推定値で、店内の手づくりのため実際の商品と差が出ることがあります",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳",
+   "大豆",
+   "ごま"
+  ],
+  "partial": []
+ },
+ "origin": null,
+ "limited_kind": "期間限定",
+ "badges": [
+  "期間限定"
+ ],
+ "channels": [
+  "店内",
+  "お持ち帰り"
+ ],
+ "takeout_only": false,
+ "official_url": "https://jp.marugame.com/menu/tempura/tanjiro/",
+ "first_seen_at": "2026-12-09T07:37:18+09:00",
+ "last_seen_at": "2026-12-09",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-09",
+   "price": 320
+  }
+ ],
+ "source_list": [
+  "menu/tempura"
+ ],
+ "image": null,
+ "price_checked_at": "2026-12-09"
+}

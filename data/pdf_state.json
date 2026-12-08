@@ -9,9 +9,9 @@
  },
  "cocoichi": {
   "nutrition": {
-   "fetched_at": "2026-12-08T07:40:17+09:00",
-   "last_get": "2026-12-08",
-   "signature": "\"30f20-6621258f99ffc\"|Mon, 07 Dec 2026 22:00:01 GMT|200480",
+   "fetched_at": "2026-12-09T07:40:43+09:00",
+   "last_get": "2026-12-09",
+   "signature": "\"30f20-6622676c4338a\"|Tue, 08 Dec 2026 22:00:01 GMT|200480",
    "version": "2026-12-07"
   }
  },
@@ -25,16 +25,16 @@
  },
  "sukiya": {
   "allergen": {
-   "fetched_at": "2026-11-25T17:19:56+09:00",
-   "last_get": "2026-11-25",
-   "signature": "\"d0431bad6aabb480814a6030c7567505\"|Wed, 25 Nov 2026 00:00:04 GMT|2419282",
-   "version": "2026-11-25"
+   "fetched_at": "2026-12-09T07:36:48+09:00",
+   "last_get": "2026-12-09",
+   "signature": "\"e50a76abe9b9cf889fce4de6e13d35b6\"|Tue, 08 Dec 2026 00:00:04 GMT|1840114",
+   "version": "2026-12-08"
   },
   "nutrition": {
-   "fetched_at": "2026-11-27T07:36:29+09:00",
-   "last_get": "2026-11-27",
-   "signature": "\"4e0bdac4fda4f081cac30a9cf8edf2f2\"|Thu, 26 Nov 2026 09:10:31 GMT|980921",
-   "version": "2026-11-25"
+   "fetched_at": "2026-12-09T07:36:48+09:00",
+   "last_get": "2026-12-09",
+   "signature": "\"51e904a3e070f7789d9c020ef322e9bf\"|Tue, 08 Dec 2026 00:00:05 GMT|983713",
+   "version": "2026-12-08"
   }
  },
  "yoshinoya": {

@@ -1,0 +1,70 @@
+{
+ "chain": "marugame",
+ "product_id": "tempura-zennitsu",
+ "slug": "zennitsu",
+ "category_id": "tempura",
+ "name": "我妻善逸の霹靂一閃かしわ天",
+ "category": "天ぷら",
+ "price": 320,
+ "price_note": "税込。店舗により販売メニューや価格が異なる場合があります。",
+ "price_variants": null,
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": null,
+ "planned_end_text": null,
+ "description": "善逸のイメージカラーの黄色と、善逸の「雷の呼吸 壱ノ型 霹靂一閃」の雷のような迫力をカレー風味で表現しました。",
+ "description_full_len": 104,
+ "nutrition": {
+  "kcal": 232.0,
+  "protein_g": 11.0,
+  "fat_g": 14.7,
+  "carbs_g": 13.0,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 1.2,
+  "other": {
+   "ナトリウム": "460mg"
+  }
+ },
+ "nutrition_variants": null,
+ "nutrition_note": "栄養成分値は商品のレシピに基づく推定値で、店内の手づくりのため実際の商品と差が出ることがあります",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳",
+   "牛肉",
+   "大豆",
+   "鶏肉",
+   "もも"
+  ],
+  "partial": []
+ },
+ "origin": null,
+ "limited_kind": "期間限定",
+ "badges": [
+  "期間限定"
+ ],
+ "channels": [
+  "店内",
+  "お持ち帰り"
+ ],
+ "takeout_only": false,
+ "official_url": "https://jp.marugame.com/menu/tempura/zennitsu/",
+ "first_seen_at": "2026-12-09T07:37:18+09:00",
+ "last_seen_at": "2026-12-09",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-09",
+   "price": 320
+  }
+ ],
+ "source_list": [
+  "menu/tempura"
+ ],
+ "image": null,
+ "price_checked_at": "2026-12-09"
+}

@@ -1,0 +1,135 @@
+{
+ "chain": "sukiya",
+ "product_id": "drink-811000",
+ "name": "コーヒーゼリークリームラテ",
+ "category": "スイーツ＆ドリンク",
+ "price": 290,
+ "price_note": "税込・店内の価格。サイズや組み合わせにより価格が異なります（内訳は下の表）。表示は「M」の価格。店舗により価格・取り扱いが異なる場合があります。",
+ "price_variants": [
+  {
+   "label": "M",
+   "price": 290
+  },
+  {
+   "label": "L",
+   "price": 420
+  }
+ ],
+ "price_checked_at": "2026-12-09",
+ "launch_date": "2026-12-08",
+ "launch_date_source": "news_headline",
+ "announced_at": "2026-12-03",
+ "planned_end_text": null,
+ "news_url": "https://www.sukiya.jp/news/Press_sukiya_20261203_creamycafelatte.pdf",
+ "news_title": "12月8日（火）朝9:00より『コーヒーゼリークリームラテ』販売開始！",
+ "news_date": "2026-12-03",
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": null,
+ "nutrition_variants": null,
+ "nutrition_pdf_url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
+ "nutrition_pdf_label": "栄養成分一覧",
+ "allergen_pdf_url": "https://images.zensho.co.jp/materials/sukiya/allergen/allergen.pdf",
+ "allergen_pdf_label": "アレルゲン一覧",
+ "allergens": {
+  "contains": [
+   "卵",
+   "乳"
+  ],
+  "partial": [
+   {
+    "name": "小麦",
+    "mark": "△"
+   },
+   {
+    "name": "えび",
+    "mark": "△"
+   },
+   {
+    "name": "オレンジ",
+    "mark": "△"
+   },
+   {
+    "name": "牛肉",
+    "mark": "△"
+   },
+   {
+    "name": "さば",
+    "mark": "△"
+   },
+   {
+    "name": "大豆",
+    "mark": "△"
+   },
+   {
+    "name": "鶏肉",
+    "mark": "△"
+   },
+   {
+    "name": "豚肉",
+    "mark": "△"
+   },
+   {
+    "name": "りんご",
+    "mark": "△"
+   },
+   {
+    "name": "ゼラチン",
+    "mark": "△"
+   },
+   {
+    "name": "ごま",
+    "mark": "△"
+   }
+  ]
+ },
+ "origin": null,
+ "limited_kind": "期間限定",
+ "badges": [
+  "NEW",
+  "期間限定"
+ ],
+ "official_url": "https://www.sukiya.jp/menu/in/drink/811000/index.html",
+ "first_seen_at": "2026-12-09T07:34:08+09:00",
+ "last_seen_at": "2026-12-09",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-09",
+   "price": 290
+  }
+ ],
+ "source_list": [
+  "drink"
+ ],
+ "image": null,
+ "price_variants_history": [
+  {
+   "date": "2026-12-09",
+   "variants": [
+    {
+     "label": "M",
+     "price": 290
+    },
+    {
+     "label": "L",
+     "price": 420
+    }
+   ]
+  }
+ ],
+ "allergens_conditional": {
+  "mark": "△",
+  "meaning": "原材料由来および原材料の製造工場において、そのアレルゲン物質を含む製品を同じライン等で製造しております"
+ },
+ "allergen_source": {
+  "url": "https://images.zensho.co.jp/materials/sukiya/allergen/allergen.pdf",
+  "label": "アレルゲン一覧",
+  "version": "2026-12-08",
+  "version_text": "2026年12月8日更新",
+  "fetched_at": "2026-12-09T07:36:48+09:00"
+ },
+ "pdf_tried": "2026-12-08|2026-12-08"
+}

@@ -30,10 +30,10 @@
  "description": null,
  "description_full_len": 0,
  "nutrition": {
-  "kcal": 703.0,
-  "protein_g": 24.8,
-  "fat_g": 23.5,
-  "carbs_g": 100.3,
+  "kcal": 712.0,
+  "protein_g": 25.0,
+  "fat_g": 24.9,
+  "carbs_g": 98.4,
   "sugar_g": null,
   "fiber_g": null,
   "salt_g": 3.5,
@@ -43,10 +43,10 @@
   {
    "label": "並盛",
    "nutrition": {
-    "kcal": 703.0,
-    "protein_g": 24.8,
-    "fat_g": 23.5,
-    "carbs_g": 100.3,
+    "kcal": 712.0,
+    "protein_g": 25.0,
+    "fat_g": 24.9,
+    "carbs_g": 98.4,
     "sugar_g": null,
     "fiber_g": null,
     "salt_g": 3.5,
@@ -56,10 +56,10 @@
   {
    "label": "ミニ",
    "nutrition": {
-    "kcal": 565.0,
-    "protein_g": 22.5,
-    "fat_g": 23.0,
-    "carbs_g": 69.1,
+    "kcal": 574.0,
+    "protein_g": 22.7,
+    "fat_g": 24.4,
+    "carbs_g": 67.2,
     "sugar_g": null,
     "fiber_g": null,
     "salt_g": 3.5,
@@ -69,10 +69,10 @@
   {
    "label": "大盛",
    "nutrition": {
-    "kcal": 824.0,
-    "protein_g": 26.8,
-    "fat_g": 23.9,
-    "carbs_g": 127.7,
+    "kcal": 833.0,
+    "protein_g": 27.0,
+    "fat_g": 25.3,
+    "carbs_g": 125.8,
     "sugar_g": null,
     "fiber_g": null,
     "salt_g": 3.5,
@@ -145,7 +145,7 @@
  "badges": [],
  "official_url": "https://www.sukiya.jp/menu/in/morning/515400/index.html",
  "first_seen_at": "2026-11-11T07:35:34+09:00",
- "last_seen_at": "2026-12-08",
+ "last_seen_at": "2026-12-09",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -182,9 +182,9 @@
  "nutrition_source": {
   "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
   "label": "栄養成分一覧",
-  "version": "2026-11-25",
-  "version_text": "2026年11月25日更新",
-  "fetched_at": "2026-11-25T17:19:56+09:00"
+  "version": "2026-12-08",
+  "version_text": "2026年12月8日更新",
+  "fetched_at": "2026-12-09T07:36:48+09:00"
  },
  "nutrition_note": "表示した数値には、お好みでお使いいただく調味料（紅生姜・醤油・ドレッシング・七味・カルビ追いダレなど）は含まれていません。",
  "allergens_conditional": {
@@ -194,8 +194,8 @@
  "allergen_source": {
   "url": "https://images.zensho.co.jp/materials/sukiya/allergen/allergen.pdf",
   "label": "アレルゲン一覧",
-  "version": "2026-11-25",
-  "version_text": "2026年11月25日更新",
-  "fetched_at": "2026-11-25T17:19:56+09:00"
+  "version": "2026-12-08",
+  "version_text": "2026年12月8日更新",
+  "fetched_at": "2026-12-09T07:36:48+09:00"
  }
 }
