@@ -128,9 +128,9 @@
  "official_url": "https://www.sukiya.jp/menu/in/drink/808000/index.html",
  "first_seen_at": "2026-10-11T14:57:03+09:00",
  "last_seen_at": "2026-12-08",
- "status": "on_sale",
- "ended_observed_at": null,
- "missed_runs": 1,
+ "status": "ended",
+ "ended_observed_at": "2026-12-10",
+ "missed_runs": 2,
  "price_history": [
   {
    "date": "2026-10-11",
@@ -175,5 +175,5 @@
    ]
   }
  ],
- "last_miss_date": "2026-12-09"
+ "last_miss_date": "2026-12-10"
 }

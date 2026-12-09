@@ -85,9 +85,9 @@
  "current_slug": "teishoku-tei_chicken_chili_hp_261020",
  "first_seen_at": "2026-10-21T07:32:07+09:00",
  "last_seen_at": "2026-12-08",
- "status": "on_sale",
- "ended_observed_at": null,
- "missed_runs": 1,
+ "status": "ended",
+ "ended_observed_at": "2026-12-10",
+ "missed_runs": 2,
  "price_history": [
   {
    "date": "2026-10-21",
@@ -128,5 +128,5 @@
   }
  ],
  "price_checked_at": "2026-12-06",
- "last_miss_date": "2026-12-09"
+ "last_miss_date": "2026-12-10"
 }

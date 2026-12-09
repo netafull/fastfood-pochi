@@ -1,0 +1,64 @@
+{
+ "chain": "zetteria",
+ "product_id": "side26",
+ "name": "ミートパイ",
+ "category": "サイド",
+ "price": 260,
+ "price_note": "税込。公式サイトの一覧に表示された価格。一部店舗・デリバリーでは価格が異なります。",
+ "price_variants": null,
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": null,
+ "planned_end_text": null,
+ "news_url": null,
+ "news_title": null,
+ "news_date": null,
+ "description": "完熟トマトの程よい酸味と甘み、ひき肉の旨みが詰まった濃厚な味わいのミートソースを、サクサク食感のパイ生地で包んだ商品です。",
+ "description_full_len": 61,
+ "nutrition": {
+  "kcal": 215.0,
+  "protein_g": 3.8,
+  "fat_g": 14.4,
+  "carbs_g": 17.5,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 0.6,
+  "other": {}
+ },
+ "nutrition_variants": null,
+ "nutrition_note": "検査機関で分析した数値および「日本食品標準成分表」に基づき算出しております。",
+ "nutrition_pdf_url": "https://images.zensho.co.jp/materials/zetteria/allergen/nutrition.pdf",
+ "nutrition_pdf_label": "栄養成分一覧表",
+ "allergen_pdf_url": null,
+ "allergen_pdf_label": null,
+ "allergen_page_url": "https://www.zetteria.jp/allergen/",
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "新規掲載",
+ "badges": [],
+ "official_url": "https://www.zetteria.jp/menu/side26.html",
+ "first_seen_at": "2026-12-10T07:39:04+09:00",
+ "last_seen_at": "2026-12-10",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-10",
+   "price": 260
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null,
+ "price_checked_at": "2026-12-10",
+ "nutrition_source": {
+  "url": "https://images.zensho.co.jp/materials/zetteria/allergen/nutrition.pdf",
+  "label": "栄養成分一覧表",
+  "version": "2026-12-09",
+  "version_text": "2026年12月9日更新",
+  "fetched_at": "2026-12-10T07:39:56+09:00"
+ },
+ "pdf_tried": "2026-12-09"
+}
