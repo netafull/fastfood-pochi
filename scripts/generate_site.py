@@ -1311,9 +1311,9 @@ placeholder="メニュー名で検索（例: 月見、てりやき、フォカ�
 <h2>メニュー名で検索</h2>
 {search_html}
 {SEARCH_JS}
-{render_review_cards("ネタフルの最新レビュー", latest_reviews(None, 6))}
+{ranking_block}{render_review_cards("ネタフルの最新レビュー", latest_reviews(None, 6))}
 {list_section}
-{ranking_block}{archive_link}
+{archive_link}
 {render_about()}"""
     # 検索結果のサイト名。サブドメイン(fastfood.netaful.jp)は何も指定しないと親ドメインの
     # 「ネタフル」と表示されるので、トップページに WebSite 構造化データでサイト名を伝える
