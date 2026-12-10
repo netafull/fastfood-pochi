@@ -10,6 +10,14 @@ on:
   #   fastfood-pochi-update、毎朝1回を想定)。
   #   公式サイトの限定メニュー掲載は日次で十分なので1日1回。
   workflow_dispatch:
+    inputs:
+      pages_only:
+        # 手動実行用。true にすると公式サイトの巡回・ネタフルのレビュー照合・新着の通知を飛ばし、
+        # アクセスランキングの取得とサイトの生成だけを行う(表示の変更をすぐ本番に出したいとき用。数十秒で終わる)。
+        # Cloud Scheduler からの定期実行は inputs を渡さないので false のまま(従来どおり全部やる)
+        description: "ページだけ作り直す（巡回しない）"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -37,6 +45,7 @@ jobs:
           python-version: "3.12"
 
       - name: PDF読み取りの依存をインストール
+        if: ${{ !inputs.pages_only }}
         # 吉野家・すき家の栄養成分は公式PDFから読み取る(pdfminer.six。標準ライブラリだけという方針の例外)。
         # pipが失敗(PyPIの障害など)しても巡回全体は止めない: 入っていなければ crawl.py が警告を出して
         # PDFの読み取りだけを飛ばし、栄養は次回の実行で取り込まれる
@@ -44,9 +53,11 @@ jobs:
         run: pip install -r requirements-pdf.txt
 
       - name: メニューを取得
+        if: ${{ !inputs.pages_only }}
         run: python3 scripts/crawl.py
 
       - name: ネタフルのレビュー記事を取得・照合
+        if: ${{ !inputs.pages_only }}
         # ネタフル側の失敗はサイト更新全体を止めない(スクリプト内でエラーを
         # 記録するだけで常に正常終了する)
         run: python3 scripts/fetch_netaful_reviews.py
@@ -96,7 +107,7 @@ jobs:
       # 新規」だけを送る作りなので、停止中の分は再開しても送られない。
       # 注意: 失敗通知も止まるので、停止中は更新が止まっても鳴らない
       - name: 新メニュー・終了を通知
-        if: success() && vars.NTFY_PAUSED != 'true'
+        if: success() && vars.NTFY_PAUSED != 'true' && !inputs.pages_only
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python3 scripts/notify.py --summary
