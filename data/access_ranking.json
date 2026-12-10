@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "site": "fastfood",
+  "generated_at": "2026-12-10T09:25:05+09:00",
+  "period": {
+    "start": "2026-12-03",
+    "end": "2026-12-09"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "path": "/items/kfc-032116.html"
+    },
+    {
+      "rank": 2,
+      "path": "/items/mcdonalds-2510.html"
+    },
+    {
+      "rank": 3,
+      "path": "/items/matsunoya-moriawase-mori_salmonrare_rosu_hp.html"
+    },
+    {
+      "rank": 4,
+      "path": "/items/matsunoya-moriawase-mori_salmonrare_yumenodaichi_rosu_hp.html"
+    },
+    {
+      "rank": 5,
+      "path": "/items/sukiya-don-213000.html"
+    },
+    {
+      "rank": 6,
+      "path": "/items/matsunoya-teishoku-tei_ikura_salmonrare_hp.html"
+    },
+    {
+      "rank": 7,
+      "path": "/items/mcdonalds-1614.html"
+    },
+    {
+      "rank": 8,
+      "path": "/items/mcdonalds-801160.html"
+    },
+    {
+      "rank": 9,
+      "path": "/items/cocoichi-2048.html"
+    },
+    {
+      "rank": 10,
+      "path": "/items/marugame-udon-kakitamaankakeudon.html"
+    },
+    {
+      "rank": 11,
+      "path": "/items/matsunoya-souzai-souzai_salmonrare_hp.html"
+    },
+    {
+      "rank": 12,
+      "path": "/items/matsuya-sidemenu-sidemenu_minijjigae_hp.html"
+    },
+    {
+      "rank": 13,
+      "path": "/items/mcdonalds-6500.html"
+    },
+    {
+      "rank": 14,
+      "path": "/items/ootoya-1694.html"
+    },
+    {
+      "rank": 15,
+      "path": "/items/burgerking-1000722.html"
+    },
+    {
+      "rank": 16,
+      "path": "/items/hidakaya-801.html"
+    },
+    {
+      "rank": 17,
+      "path": "/items/karayama-2096.html"
+    },
+    {
+      "rank": 18,
+      "path": "/items/kfc-032865.html"
+    },
+    {
+      "rank": 19,
+      "path": "/items/kfc-033581.html"
+    },
+    {
+      "rank": 20,
+      "path": "/items/matsunoya-souzai-souzai_yumenodaichi_ribu_rosu_hp.html"
+    }
+  ]
+}
