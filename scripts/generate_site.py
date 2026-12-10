@@ -1230,6 +1230,8 @@ RANKING_TOP_LIMIT = 5
 RANKING_PAGE_LIMIT = 20
 # 順位表示のCSS。ランキングが有効なときだけ出す(無効時は全ページの出力を従来と完全に一致させる)
 RANKING_CSS = ".item .rank-no { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 2px; }\n"
+# トップのランキング枠で、5件目のカードと「もっと見る」の間を空ける（オーナー要望 2026-12-10）
+RANKING_CSS += ".ranking-more { margin-top: 20px; }\n"
 RANKING: list[tuple[int, dict]] = []   # main() が set_ranking() で設定する [(順位, メニュー), ...]
 RANKING_PERIOD = ""
 
@@ -1256,7 +1258,7 @@ def render_ranking_top() -> str:
 <div class="grid">
 {cards}
 </div>
-<p><a href="/ranking/">ランキングをもっと見る →</a></p>"""
+<p class="ranking-more"><a href="/ranking/">ランキングをもっと見る →</a></p>"""
 
 
 def render_ranking_page() -> str:
