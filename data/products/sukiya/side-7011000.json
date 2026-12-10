@@ -102,9 +102,9 @@
  "official_url": "https://www.sukiya.jp/menu/in/side/7011000/index.html",
  "first_seen_at": "2026-10-28T07:33:15+09:00",
  "last_seen_at": "2026-12-09",
- "status": "on_sale",
- "ended_observed_at": null,
- "missed_runs": 1,
+ "status": "ended",
+ "ended_observed_at": "2026-12-11",
+ "missed_runs": 2,
  "price_history": [
   {
    "date": "2026-10-28",
@@ -135,5 +135,5 @@
   "fetched_at": "2026-11-18T07:36:27+09:00"
  },
  "nutrition_note": "表示した数値には、お好みでお使いいただく調味料（紅生姜・醤油・ドレッシング・七味・カルビ追いダレなど）は含まれていません。",
- "last_miss_date": "2026-12-10"
+ "last_miss_date": "2026-12-11"
 }

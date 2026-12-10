@@ -1112,6 +1112,18 @@
   ],
   "katsuya": [
    {
+    "date": "2026-12-10T13:00:00",
+    "id": 217381,
+    "link": "https://netaful.jp/fast-food/0217381.html",
+    "product_name": "年末感謝祭",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/katsuya-rothkatsu-590-005-485x364.jpg",
+     "width": 485
+    },
+    "title": "【かつや】「年末感謝祭」の「ロースカツ定食」を食べてきた！120gのカツに豚汁まで付いて649円はお得すぎた"
+   },
+   {
     "date": "2026-12-01T12:05:00",
     "id": 216633,
     "link": "https://netaful.jp/fast-food/0216633.html",
@@ -10716,7 +10728,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-10T11:20:56+09:00",
+ "fetched_at": "2026-12-11T07:41:33+09:00",
  "matches": {
   "hidakaya-801": [
    216449
