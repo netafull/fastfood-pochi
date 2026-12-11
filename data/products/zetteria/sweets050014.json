@@ -41,7 +41,7 @@
  "last_seen_at": "2026-12-11",
  "status": "on_sale",
  "ended_observed_at": null,
- "missed_runs": 0,
+ "missed_runs": 1,
  "price_history": [
   {
    "date": "2026-11-25",
@@ -57,9 +57,10 @@
  "nutrition_source": {
   "url": "https://images.zensho.co.jp/materials/zetteria/allergen/nutrition.pdf",
   "label": "栄養成分一覧表",
-  "version": "2026-12-09",
-  "version_text": "2026年12月9日更新",
-  "fetched_at": "2026-12-10T07:39:56+09:00"
+  "version": "2026-12-11",
+  "version_text": "2026年12月11日更新",
+  "fetched_at": "2026-12-12T07:38:50+09:00"
  },
- "pdf_tried": "2026-12-09"
+ "pdf_tried": "2026-12-11",
+ "last_miss_date": "2026-12-12"
 }

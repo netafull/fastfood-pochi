@@ -9,9 +9,9 @@
  },
  "cocoichi": {
   "nutrition": {
-   "fetched_at": "2026-12-11T07:40:19+09:00",
-   "last_get": "2026-12-11",
-   "signature": "\"30f20-6624eb27e26cf\"|Thu, 10 Dec 2026 22:00:01 GMT|200480",
+   "fetched_at": "2026-12-12T07:40:24+09:00",
+   "last_get": "2026-12-12",
+   "signature": "\"30f20-66262d05afc52\"|Fri, 11 Dec 2026 22:00:02 GMT|200480",
    "version": "2026-12-07"
   }
  },
@@ -47,10 +47,10 @@
  },
  "zetteria": {
   "nutrition": {
-   "fetched_at": "2026-12-10T07:39:56+09:00",
-   "last_get": "2026-12-10",
-   "signature": "\"facc0bd9a1f5cdcf0dddcfec2edb4eec\"|Tue, 08 Dec 2026 23:00:05 GMT|704871",
-   "version": "2026-12-09"
+   "fetched_at": "2026-12-12T07:38:50+09:00",
+   "last_get": "2026-12-12",
+   "signature": "\"b2e51b8911cf1f10bff7791882c6be89\"|Fri, 11 Dec 2026 07:30:04 GMT|705657",
+   "version": "2026-12-11"
   }
  }
 }
