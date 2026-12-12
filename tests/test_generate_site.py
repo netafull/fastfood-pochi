@@ -730,5 +730,31 @@ class TestCategoryIcons(unittest.TestCase):
                 self.assertTrue((g.DOCS / "assets" / "icons" / "cat" / f"{ic[0]}.svg").is_file(), it["name"])
 
 
+class TestSafeHttpUrl(unittest.TestCase):
+    """外部URLは http(s):// のときだけリンクにする（javascript: などは出さない）。"""
+
+    def test_unsafe_scheme_rejected(self):
+        for bad in ("javascript:alert(1)", "JavaScript:alert(1)", " javascript:alert(1)", "data:text/html,x", "/relative", "//evil.example/x", "", None):
+            self.assertEqual(g.safe_http_url(bad), "", bad)
+        self.assertEqual(g.safe_http_url("https://example.com/a"), "https://example.com/a")
+
+    def test_sanitize_item_urls(self):
+        it = {"official_url": "javascript:alert(1)", "news_url": "https://example.com/n",
+              "allergen_pdf_url": "data:text/html,x", "nutrition_source": {"url": "javascript:x", "label": "L"},
+              "early_end_notice": {"url": "https://example.com/e"}, "seasons": [{"news_url": "javascript:y"}]}
+        g.sanitize_item_urls(it)
+        self.assertIsNone(it["official_url"])
+        self.assertEqual(it["news_url"], "https://example.com/n")
+        self.assertIsNone(it["allergen_pdf_url"])
+        self.assertIsNone(it["nutrition_source"]["url"])
+        self.assertEqual(it["early_end_notice"]["url"], "https://example.com/e")
+        self.assertIsNone(it["seasons"][0]["news_url"])
+
+    def test_item_page_has_no_javascript_href(self):
+        it = {"chain": "matsuya", "name": "テスト", "official_url": "javascript:alert(1)"}
+        out = g.render_allergens(g.sanitize_item_urls(dict(it, allergens=None)))
+        self.assertNotIn("javascript:", out)
+
+
 if __name__ == "__main__":
     unittest.main()

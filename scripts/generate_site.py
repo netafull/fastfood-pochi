@@ -233,8 +233,32 @@ def esc(s) -> str:
     return html.escape(s or "", quote=True)
 
 
+def safe_http_url(url) -> str:
+    """外部URLを href に入れてよいか検証する。http(s):// で始まる文字列だけ返し、それ以外（javascript: / data: / 相対 / 空）は空文字。"""
+    if not isinstance(url, str):
+        return ""
+    u = url.strip()
+    return u if re.match(r"https?://", u, re.I) and not re.search(r"[\x00-\x20]", u) else ""
+
+
 def has_asset(name: str) -> bool:
     return (DOCS / "assets" / name).is_file()
+
+
+def sanitize_item_urls(obj):
+    """商品データ内の外部URL（`url` / `*_url`）のうち http(s) でないものを None にする（href に入れる前の検証）。
+
+    None にすると、各表示関数の「URLが無いとき」の分岐（リンクなしのテキスト表示）がそのまま使われる。"""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if isinstance(v, str) and (k == "url" or k.endswith("_url")):
+                obj[k] = safe_http_url(v) or None
+            else:
+                sanitize_item_urls(v)
+    elif isinstance(obj, list):
+        for x in obj:
+            sanitize_item_urls(x)
+    return obj
 
 
 def load_all_products() -> list[dict]:
@@ -245,7 +269,7 @@ def load_all_products() -> list[dict]:
             continue
         for f in sorted(d.glob("*.json")):
             try:
-                items.append(json.loads(f.read_text(encoding="utf-8")))
+                items.append(sanitize_item_urls(json.loads(f.read_text(encoding="utf-8"))))
             except json.JSONDecodeError:
                 continue
     return items
