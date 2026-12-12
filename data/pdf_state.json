@@ -9,9 +9,9 @@
  },
  "cocoichi": {
   "nutrition": {
-   "fetched_at": "2026-12-12T07:40:24+09:00",
-   "last_get": "2026-12-12",
-   "signature": "\"30f20-66262d05afc52\"|Fri, 11 Dec 2026 22:00:02 GMT|200480",
+   "fetched_at": "2026-12-13T07:40:29+09:00",
+   "last_get": "2026-12-13",
+   "signature": "\"30f20-66276ee31a253\"|Sat, 12 Dec 2026 22:00:02 GMT|200480",
    "version": "2026-12-07"
   }
  },
@@ -39,8 +39,8 @@
  },
  "yoshinoya": {
   "menu": {
-   "fetched_at": "2026-12-06T07:33:56+09:00",
-   "last_get": "2026-12-06",
+   "fetched_at": "2026-12-13T07:33:57+09:00",
+   "last_get": "2026-12-13",
    "signature": null,
    "version": "265|2026-11-26"
   }

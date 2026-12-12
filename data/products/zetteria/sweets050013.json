@@ -39,9 +39,9 @@
  "official_url": "https://www.zetteria.jp/menu/sweets050013.html",
  "first_seen_at": "2026-11-25T17:21:47+09:00",
  "last_seen_at": "2026-12-11",
- "status": "on_sale",
- "ended_observed_at": null,
- "missed_runs": 1,
+ "status": "ended",
+ "ended_observed_at": "2026-12-13",
+ "missed_runs": 2,
  "price_history": [
   {
    "date": "2026-11-25",
@@ -62,5 +62,5 @@
   "fetched_at": "2026-12-12T07:38:50+09:00"
  },
  "pdf_tried": "2026-12-11",
- "last_miss_date": "2026-12-12"
+ "last_miss_date": "2026-12-13"
 }

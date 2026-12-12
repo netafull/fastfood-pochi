@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "fastfood",
-  "generated_at": "2026-12-12T08:07:46+09:00",
+  "generated_at": "2026-12-13T07:41:50+09:00",
   "period": {
-    "start": "2026-12-05",
-    "end": "2026-12-11"
+    "start": "2026-12-06",
+    "end": "2026-12-12"
   },
   "items": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "rank": 2,
-      "path": "/items/mcdonalds-2510.html"
+      "path": "/items/matsuya-don-don_aburi_kalbi_hp.html"
     },
     {
       "rank": 3,
@@ -21,63 +21,63 @@
     },
     {
       "rank": 4,
-      "path": "/items/matsuya-don-don_aburi_kalbi_hp.html"
-    },
-    {
-      "rank": 5,
-      "path": "/items/mcdonalds-6500.html"
-    },
-    {
-      "rank": 6,
-      "path": "/items/mcdonalds-801160.html"
-    },
-    {
-      "rank": 7,
-      "path": "/items/kfc-032116.html"
-    },
-    {
-      "rank": 8,
-      "path": "/items/matsunoya-moriawase-mori_salmonrare_rosu_hp.html"
-    },
-    {
-      "rank": 9,
-      "path": "/items/mcdonalds-1614.html"
-    },
-    {
-      "rank": 10,
-      "path": "/items/sukiya-gyudon-117300.html"
-    },
-    {
-      "rank": 11,
-      "path": "/items/matsunoya-souzai-souzai_kokuuma_ribu_rosu_hp.html"
-    },
-    {
-      "rank": 12,
-      "path": "/items/ootoya-1694.html"
-    },
-    {
-      "rank": 13,
-      "path": "/items/sukiya-don-213000.html"
-    },
-    {
-      "rank": 14,
-      "path": "/items/cocoichi-2048.html"
-    },
-    {
-      "rank": 15,
-      "path": "/items/karayama-2097.html"
-    },
-    {
-      "rank": 16,
       "path": "/items/matsunoya-donburi-don_kokuuma_rosu_hp.html"
     },
     {
+      "rank": 5,
+      "path": "/items/matsunoya-moriawase-mori_salmonrare_rosu_hp.html"
+    },
+    {
+      "rank": 6,
+      "path": "/items/kfc-032116.html"
+    },
+    {
+      "rank": 7,
+      "path": "/items/mcdonalds-2510.html"
+    },
+    {
+      "rank": 8,
+      "path": "/items/sukiya-gyudon-117300.html"
+    },
+    {
+      "rank": 9,
+      "path": "/items/matsunoya-souzai-souzai_kokuuma_ribu_rosu_hp.html"
+    },
+    {
+      "rank": 10,
+      "path": "/items/mcdonalds-1614.html"
+    },
+    {
+      "rank": 11,
+      "path": "/items/ootoya-1694.html"
+    },
+    {
+      "rank": 12,
+      "path": "/items/sukiya-don-213000.html"
+    },
+    {
+      "rank": 13,
+      "path": "/items/cocoichi-2048.html"
+    },
+    {
+      "rank": 14,
+      "path": "/items/karayama-2097.html"
+    },
+    {
+      "rank": 15,
+      "path": "/items/matsuya-teishoku-tei_chicken_chili_hp.html"
+    },
+    {
+      "rank": 16,
+      "path": "/items/mcdonalds-6500.html"
+    },
+    {
       "rank": 17,
-      "path": "/items/matsuya-sidemenu-sidemenu_minijjigae_hp.html"
+      "path": "/items/mos-710169.html"
     },
     {
       "rank": 18,
-      "path": "/items/mos-710169.html"
+      "path": "/items/sukiya-morning-515400.html"
     },
     {
       "rank": 19,
@@ -85,7 +85,7 @@
     },
     {
       "rank": 20,
-      "path": "/items/hidakaya-379.html"
+      "path": "/items/hidakaya-801.html"
     }
   ]
 }
