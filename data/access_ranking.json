@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "fastfood",
-  "generated_at": "2026-12-13T07:41:50+09:00",
+  "generated_at": "2026-12-14T08:07:06+09:00",
   "period": {
-    "start": "2026-12-06",
-    "end": "2026-12-12"
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "items": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "rank": 5,
-      "path": "/items/matsunoya-moriawase-mori_salmonrare_rosu_hp.html"
+      "path": "/items/mcdonalds-2510.html"
     },
     {
       "rank": 6,
@@ -33,11 +33,11 @@
     },
     {
       "rank": 7,
-      "path": "/items/mcdonalds-2510.html"
+      "path": "/items/sukiya-gyudon-117300.html"
     },
     {
       "rank": 8,
-      "path": "/items/sukiya-gyudon-117300.html"
+      "path": "/items/marugame-udon-kakitamaankakeudon.html"
     },
     {
       "rank": 9,
@@ -45,23 +45,23 @@
     },
     {
       "rank": 10,
-      "path": "/items/mcdonalds-1614.html"
-    },
-    {
-      "rank": 11,
-      "path": "/items/ootoya-1694.html"
-    },
-    {
-      "rank": 12,
-      "path": "/items/sukiya-don-213000.html"
-    },
-    {
-      "rank": 13,
       "path": "/items/cocoichi-2048.html"
     },
     {
+      "rank": 11,
+      "path": "/items/kfc-032865.html"
+    },
+    {
+      "rank": 12,
+      "path": "/items/matsunoya-moriawase-mori_salmonrare_rosu_hp.html"
+    },
+    {
+      "rank": 13,
+      "path": "/items/matsunoya-teishoku-tei_kokuuma_ribu_rosu_hp.html"
+    },
+    {
       "rank": 14,
-      "path": "/items/karayama-2097.html"
+      "path": "/items/matsunoya-teishoku-tei_kokuuma_rosu_hp.html"
     },
     {
       "rank": 15,
@@ -73,19 +73,19 @@
     },
     {
       "rank": 17,
-      "path": "/items/mos-710169.html"
+      "path": "/items/mos-110001.html"
     },
     {
       "rank": 18,
-      "path": "/items/sukiya-morning-515400.html"
+      "path": "/items/ootoya-1694.html"
     },
     {
       "rank": 19,
-      "path": "/items/yayoiken-895.html"
+      "path": "/items/sukiya-morning-515400.html"
     },
     {
       "rank": 20,
-      "path": "/items/hidakaya-801.html"
+      "path": "/items/yayoiken-895.html"
     }
   ]
 }

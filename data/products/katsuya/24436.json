@@ -1,0 +1,42 @@
+{
+ "chain": "katsuya",
+ "product_id": "24436",
+ "name": "タレカツ丼",
+ "category": null,
+ "price": 825,
+ "price_note": "税込。公式サイトの一覧に表示された価格。店舗により価格・取り扱いが異なる場合があります。",
+ "price_variants": null,
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": null,
+ "planned_end_text": null,
+ "news_url": null,
+ "news_title": null,
+ "news_date": null,
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": null,
+ "nutrition_variants": null,
+ "allergen_pdf_url": "https://www.arclandservice.co.jp/katsuya/wp-content/uploads/sites/2/2026/11/20261120_katsuya_black_allergy.pdf",
+ "allergen_pdf_label": "アレルゲン一覧",
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "新規掲載",
+ "badges": [],
+ "official_url": "https://www.arclandservice.co.jp/katsuya/menu/24436/",
+ "first_seen_at": "2026-12-14T07:36:12+09:00",
+ "last_seen_at": "2026-12-14",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-14",
+   "price": 825
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null
+}

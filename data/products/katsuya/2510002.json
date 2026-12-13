@@ -3,7 +3,7 @@
  "product_id": "2510002",
  "name": "カツ丼(竹)",
  "category": "丼",
- "price": 649,
+ "price": 869,
  "price_note": "税込。公式サイトの一覧に表示された価格。店舗により価格・取り扱いが異なる場合があります。",
  "price_variants": null,
  "launch_date": null,
@@ -25,7 +25,7 @@
  "badges": [],
  "official_url": "https://www.arclandservice.co.jp/katsuya/menu/2510002/",
  "first_seen_at": "2026-11-09T07:39:04+09:00",
- "last_seen_at": "2026-12-13",
+ "last_seen_at": "2026-12-14",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -37,6 +37,10 @@
   {
    "date": "2026-12-10",
    "price": 649
+  },
+  {
+   "date": "2026-12-14",
+   "price": 869
   }
  ],
  "source_list": [
