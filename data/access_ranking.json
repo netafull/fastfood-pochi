@@ -1,19 +1,19 @@
 {
   "version": 1,
   "site": "fastfood",
-  "generated_at": "2026-12-14T08:07:06+09:00",
+  "generated_at": "2026-12-15T07:41:41+09:00",
   "period": {
-    "start": "2026-12-07",
-    "end": "2026-12-13"
+    "start": "2026-12-08",
+    "end": "2026-12-14"
   },
   "items": [
     {
       "rank": 1,
-      "path": "/items/sukiya-gyudon-117100.html"
+      "path": "/items/matsuya-don-don_aburi_kalbi_hp.html"
     },
     {
       "rank": 2,
-      "path": "/items/matsuya-don-don_aburi_kalbi_hp.html"
+      "path": "/items/sukiya-gyudon-117100.html"
     },
     {
       "rank": 3,
@@ -25,67 +25,67 @@
     },
     {
       "rank": 5,
-      "path": "/items/mcdonalds-2510.html"
-    },
-    {
-      "rank": 6,
-      "path": "/items/kfc-032116.html"
-    },
-    {
-      "rank": 7,
       "path": "/items/sukiya-gyudon-117300.html"
     },
     {
+      "rank": 6,
+      "path": "/items/mcdonalds-2510.html"
+    },
+    {
+      "rank": 7,
+      "path": "/items/kfc-032116.html"
+    },
+    {
       "rank": 8,
-      "path": "/items/marugame-udon-kakitamaankakeudon.html"
-    },
-    {
-      "rank": 9,
-      "path": "/items/matsunoya-souzai-souzai_kokuuma_ribu_rosu_hp.html"
-    },
-    {
-      "rank": 10,
-      "path": "/items/cocoichi-2048.html"
-    },
-    {
-      "rank": 11,
       "path": "/items/kfc-032865.html"
     },
     {
+      "rank": 9,
+      "path": "/items/marugame-udon-kakitamaankakeudon.html"
+    },
+    {
+      "rank": 10,
+      "path": "/items/matsunoya-souzai-souzai_kokuuma_ribu_rosu_hp.html"
+    },
+    {
+      "rank": 11,
+      "path": "/items/cocoichi-2048.html"
+    },
+    {
       "rank": 12,
-      "path": "/items/matsunoya-moriawase-mori_salmonrare_rosu_hp.html"
+      "path": "/items/hidakaya-801.html"
     },
     {
       "rank": 13,
-      "path": "/items/matsunoya-teishoku-tei_kokuuma_ribu_rosu_hp.html"
+      "path": "/items/matsunoya-moriawase-mori_salmonrare_rosu_hp.html"
     },
     {
       "rank": 14,
-      "path": "/items/matsunoya-teishoku-tei_kokuuma_rosu_hp.html"
+      "path": "/items/matsunoya-teishoku-tei_kokuuma_ribu_rosu_hp.html"
     },
     {
       "rank": 15,
-      "path": "/items/matsuya-teishoku-tei_chicken_chili_hp.html"
+      "path": "/items/matsunoya-teishoku-tei_kokuuma_rosu_hp.html"
     },
     {
       "rank": 16,
-      "path": "/items/mcdonalds-6500.html"
+      "path": "/items/matsunoya-teishoku-tei_kokuuma_rosu_oni_hp.html"
     },
     {
       "rank": 17,
-      "path": "/items/mos-110001.html"
+      "path": "/items/mcdonalds-6500.html"
     },
     {
       "rank": 18,
-      "path": "/items/ootoya-1694.html"
+      "path": "/items/mos-110001.html"
     },
     {
       "rank": 19,
-      "path": "/items/sukiya-morning-515400.html"
+      "path": "/items/yayoiken-895.html"
     },
     {
       "rank": 20,
-      "path": "/items/yayoiken-895.html"
+      "path": "/items/karayama-2097.html"
     }
   ]
 }

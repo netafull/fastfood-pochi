@@ -2040,6 +2040,18 @@
   ],
   "matsunoya": [
    {
+    "date": "2026-12-14T12:25:00",
+    "id": 219153,
+    "link": "https://netaful.jp/fast-food/0219153.html",
+    "product_name": "豚汁",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-tonjiru-002-485x364.jpg",
+     "width": 485
+    },
+    "title": "【松のや】「豚汁」根菜もしっかり入って食べごたえあり！冬に身体も温まった"
+   },
+   {
     "date": "2026-10-21T17:00:00",
     "id": 211286,
     "link": "https://netaful.jp/fast-food/0211286.html",
@@ -10727,22 +10739,8 @@
    }
   ]
  },
- "errors": [
-  "mcdonalds tag=735 page=1: JSON解析失敗 Expecting value [13864バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "mos tag=882 page=1: JSON解析失敗 Expecting value [13822バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "mos tag=882 page=1: JSON解析失敗 Expecting value [13871バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "matsuya tag=729 page=1: JSON解析失敗 Expecting value [13764バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "matsunoya tag=937 page=1: JSON解析失敗 Expecting value [13839バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "yoshinoya tag=765 page=1: JSON解析失敗 Expecting value [13788バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "sukiya tag=869 page=1: JSON解析失敗 Expecting value [13849バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "katsuya tag=874 page=1: JSON解析失敗 Expecting value [13774バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "karayama tag=877 page=1: JSON解析失敗 Expecting value [13809バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "marugame tag=890 page=1: JSON解析失敗 Expecting value [13813バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "marugame tag=890 page=1: JSON解析失敗 Expecting value [13805バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "burgerking tag=1017 page=1: JSON解析失敗 Expecting value [13785バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "hidakaya tag=842 page=1: JSON解析失敗 Expecting value [13804バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)"
- ],
- "fetched_at": "2026-12-14T08:07:05+09:00",
+ "errors": [],
+ "fetched_at": "2026-12-15T07:41:41+09:00",
  "matches": {
   "hidakaya-801": [
    216449

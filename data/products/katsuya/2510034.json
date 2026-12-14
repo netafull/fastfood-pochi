@@ -26,9 +26,9 @@
  "official_url": "https://www.arclandservice.co.jp/katsuya/menu/2510034/",
  "first_seen_at": "2026-11-09T07:39:04+09:00",
  "last_seen_at": "2026-12-09",
- "status": "on_sale",
- "ended_observed_at": null,
- "missed_runs": 1,
+ "status": "ended",
+ "ended_observed_at": "2026-12-15",
+ "missed_runs": 2,
  "price_history": [
   {
    "date": "2026-11-09",
@@ -40,5 +40,5 @@
  ],
  "image": null,
  "is_regular": true,
- "last_miss_date": "2026-12-14"
+ "last_miss_date": "2026-12-15"
 }
