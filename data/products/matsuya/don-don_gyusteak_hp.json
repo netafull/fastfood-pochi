@@ -46,9 +46,9 @@
  "current_slug": "don-don_gyusteak_hp_261117",
  "first_seen_at": "2026-11-25T17:12:46+09:00",
  "last_seen_at": "2026-12-15",
- "status": "on_sale",
- "ended_observed_at": null,
- "missed_runs": 1,
+ "status": "ended",
+ "ended_observed_at": "2026-12-17",
+ "missed_runs": 2,
  "price_history": [
   {
    "date": "2026-11-25",
@@ -61,5 +61,5 @@
  ],
  "image": null,
  "price_checked_at": "2026-11-25",
- "last_miss_date": "2026-12-16"
+ "last_miss_date": "2026-12-17"
 }

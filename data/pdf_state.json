@@ -47,10 +47,10 @@
  },
  "zetteria": {
   "nutrition": {
-   "fetched_at": "2026-12-12T07:38:50+09:00",
-   "last_get": "2026-12-12",
-   "signature": "\"b2e51b8911cf1f10bff7791882c6be89\"|Fri, 11 Dec 2026 07:30:04 GMT|705657",
-   "version": "2026-12-11"
+   "fetched_at": "2026-12-17T07:39:29+09:00",
+   "last_get": "2026-12-17",
+   "signature": "\"6dfd8ea86b7875d911d879e04499479c\"|Tue, 15 Dec 2026 23:00:04 GMT|701175",
+   "version": "2026-12-16"
   }
  }
 }
