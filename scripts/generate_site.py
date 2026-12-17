@@ -357,8 +357,8 @@ def end_date_note(item: dict) -> str | None:
 
 
 # カテゴリ名 -> アイコン（docs/assets/icons/cat/<slug>.svg）。カテゴリ名はチェーンごとに意味が違うので (チェーン, カテゴリ) で引く。
-# カテゴリが無い・未登録の商品は、商品名から推定する(icon_guess.py)。それでも決まらなければアイコンを出さない
-# （「その他」にはフォールバックしない）。推定はアイコンの選択と代替テキストにだけ使い、カテゴリ名としては表示しない
+# カテゴリが無い・未登録の商品は、商品名から推定する(icon_guess.py)。それでも決まらなければ「その他」(other.svg)にする
+# （2026-12-17 オーナー決定。新発売ポチと揃え、アイコンが空のカードをなくす）。推定はアイコンの選択と代替テキストにだけ使い、カテゴリ名としては表示しない
 def _m(slug, *cats):
     return {c: slug for c in cats}
 
@@ -424,7 +424,7 @@ ICON_LABELS = {
 
 
 # 中身が混ざっているカテゴリ（飲み物と食べ物・単品とセットなど）は、商品名の推定を先に使い、
-# 推定できなかったときだけ、ここに書いた種類にする。ここに無いものは商品名で決まらなければアイコンなし
+# 推定できなかったときだけ、ここに書いた種類にする。ここに無いものは商品名で決まらなければ「その他」
 CATEGORY_FALLBACK = {
     ("mcdonalds", "マックカフェ"): "drink",
     ("mos", "ドリンク／スープ"): "drink", ("mos", "朝モス"): "bread",
@@ -434,7 +434,7 @@ CATEGORY_FALLBACK = {
     ("karayama", "単品"): "sozai", ("karayama", "テイクアウト"): "sozai", ("karayama", None): "sozai",
 }
 # 推定の取りこぼし・取り違えを直す商品名の規則（上から順。カテゴリの表に載っていないときだけ使う）。
-# slug が None のものは、アイコンを付けない（ソース・薬味など、料理の絵が合わないもの）
+# slug が None のものは、料理の絵を付けず「その他」にする（ソース・薬味など、料理の絵が合わないもの）
 NAME_RULES = [
     (re.compile(r"^追加ダレ|^おろしダレ|マヨネーズ|ソース小袋|ポン酢|ジャム|すだち"), None),
     (re.compile(r"チャウダー|汁"), "soup"),
@@ -450,7 +450,7 @@ NAME_RULE_CATEGORIES = {("mcdonalds", "マックカフェ"), ("mos", "ドリン�
 
 
 def category_icon(item: dict):
-    """商品のカテゴリアイコン (slug, 代替テキスト) を返す。決められなければ None。
+    """商品のカテゴリアイコン (slug, 代替テキスト) を返す。決められなければ「その他」(other)。
 
     チェーン別のカテゴリ表に載っていればそれを使う。載っていなければ(カテゴリ無し・表に無い・中身が混在する
     カテゴリ)商品名から推定し、混在カテゴリは推定できなかったときだけ CATEGORY_FALLBACK の種類にする。
@@ -464,7 +464,7 @@ def category_icon(item: dict):
                 if rx.search(name):
                     slug = rule_slug
                     if slug is None:
-                        return None
+                        return "other", ICON_LABELS["other"]
                     break
         if not slug:
             slug = guess_icon(name, "fastfood")
@@ -476,7 +476,7 @@ def category_icon(item: dict):
                 slug = "sozai"
     if slug and slug in ICON_LABELS:
         return slug, ICON_LABELS[slug]
-    return None
+    return "other", ICON_LABELS["other"]
 
 
 def render_card(item: dict, rank: int | None = None) -> str:
@@ -2398,7 +2398,7 @@ def render_item_page(item: dict, all_items: list[dict] | None = None) -> str:
         f"<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>" for k, v in fact_rows) + "</table>"
     variant_span = f'<span class="variant">（{esc(variant)}）</span>' if variant else ""
     h1_html = f"<h1>{esc(item['name'])}{variant_span}</h1>"
-    icon = category_icon(item)  # 一覧カードと同じ対応表・推定。決まらなければ出さない
+    icon = category_icon(item)  # 一覧カードと同じ対応表・推定。決まらなければ「その他」
     if icon:
         h1_html = (f'<div class="h1row"><img class="cat-icon" src="/assets/icons/cat/{icon[0]}.svg" width="32" '
                    f'height="32" alt="{esc(icon[1])}" decoding="async">\n{h1_html}</div>')
