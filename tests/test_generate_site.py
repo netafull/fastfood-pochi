@@ -683,11 +683,10 @@ class TestCategoryIcons(unittest.TestCase):
         self.assertIn(f'/assets/icons/cat/{slug}.svg', g.render_card(it))
         self.assertEqual(h.count('class="cat-icon"'), 1)
 
-    def test_item_page_without_icon(self):
+    def test_item_page_other_icon_when_undecided(self):
         it = item(chain="marugame", category="薬味・トッピング", name="すだち")
         h = g.render_item_page(it, [it])
-        self.assertNotIn('class="cat-icon"', h)
-        self.assertNotIn("h1row", h.split("</style>")[-1])
+        self.assertIn('<div class="h1row"><img class="cat-icon" src="/assets/icons/cat/other.svg"', h)
 
     def test_same_category_name_differs_by_chain(self):
         self.assertEqual(g.category_icon(item(chain="matsuya", category="定食", name="x"))[0], "donburi")
@@ -701,17 +700,22 @@ class TestCategoryIcons(unittest.TestCase):
         self.assertEqual(g.category_icon(item(chain="mcdonalds", category="マックカフェ", name="エスプレッソ"))[0], "drink")
         self.assertEqual(g.category_icon(item(chain="mcdonalds", category="マックカフェ", name="マカロン バニラ"))[0], "sweets")
 
-    def test_unguessable_has_no_icon(self):
+    def test_unguessable_gets_other_icon(self):
+        # 推定できない商品も空にせず「その他」を出す（2026-12-17 オーナー決定。新発売ポチと同じ）
         i = item(chain="marugame", category="薬味・トッピング", name="すだち")
-        self.assertIsNone(g.category_icon(i))
+        self.assertEqual(g.category_icon(i), ("other", "その他"))
         h = g.render_card(i)
-        self.assertNotIn("cat-icon", h)
-        self.assertNotIn('class="ib"', h)
+        self.assertIn('<img class="cat-icon" src="/assets/icons/cat/other.svg"', h)
+        self.assertIn('class="ib"', h)
 
-    def test_never_falls_back_to_other(self):
-        for it in [item(category=None, name="zzz"), item(chain="katsuya", category="未知", name="zzz")]:
-            ic = g.category_icon(it)
-            self.assertTrue(ic is None or ic[0] != "other")
+    def test_falls_back_to_other(self):
+        for it in [item(category=None, name="zzz"), item(chain="katsuya", category="未知", name="zzz"),
+                   item(chain="mos", category="ドリンク／スープ", name="ソース小袋")]:  # NAME_RULES で絵を付けないもの
+            self.assertEqual(g.category_icon(it)[0], "other", it["name"])
+
+    def test_every_product_has_icon(self):
+        for it in g.load_all_products():
+            self.assertIn('class="cat-icon"', g.render_card(it), it["name"])
 
     def test_guess_is_not_shown_as_category_text(self):
         h = g.render_card(item(chain="katsuya", category=None, name="海老トリプル丼"))
