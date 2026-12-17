@@ -3,7 +3,7 @@
  "product_id": "1021",
  "name": "油淋鶏定食",
  "category": "定食",
- "price": 979,
+ "price": 759,
  "price_note": "税込。公式サイトの一覧に表示された価格。店舗により価格・取り扱いが異なる場合があります。",
  "price_variants": null,
  "launch_date": null,
@@ -25,7 +25,7 @@
  "badges": [],
  "official_url": "https://www.arclandservice.co.jp/karayama/menu/1021/",
  "first_seen_at": "2026-11-09T07:39:10+09:00",
- "last_seen_at": "2026-12-17",
+ "last_seen_at": "2026-12-18",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -33,6 +33,10 @@
   {
    "date": "2026-11-09",
    "price": 979
+  },
+  {
+   "date": "2026-12-18",
+   "price": 759
   }
  ],
  "source_list": [

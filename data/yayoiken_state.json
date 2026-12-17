@@ -17,7 +17,8 @@
   "https://www.yayoiken.com/contents/news/261130_snscp.html",
   "https://www.yayoiken.com/contents/news/261130_utsunomiya.html",
   "https://www.yayoiken.com/contents/news/261202_tsuchiura.html",
-  "https://www.yayoiken.com/contents/news/261207_snscp.html"
+  "https://www.yayoiken.com/contents/news/261207_snscp.html",
+  "https://www.yayoiken.com/contents/news/261217_ranking.html"
  ],
  "articles": {
   "https://www.yayoiken.com/contents/news/261030_sukiyaki.html": {
@@ -201,7 +202,7 @@
    "title": "「やよい軒」全国の店長が選んだ『コク旨バタービーフ定食』各種のおいしさ調査"
   }
  },
- "checked_at": "2026-12-17",
+ "checked_at": "2026-12-18",
  "menu_count": 151,
  "nutrition_count": 146
 }

@@ -1,0 +1,67 @@
+{
+ "chain": "freshness",
+ "product_id": "kobe_beef_burger",
+ "name": "神戸牛バーガー",
+ "category": "Kobe Beef Burger",
+ "price": 1080,
+ "price_note": "税込。店舗により販売メニューや価格が異なる場合があります。",
+ "price_variants": null,
+ "launch_date": "2026-12-02",
+ "launch_date_source": "press_pdf",
+ "announced_at": "2026-11-26",
+ "planned_end_text": "2027年1月12日（火）",
+ "news_url": "https://www.freshnessburger.co.jp/brandnews/5201/",
+ "news_title": "神戸牛100％パティ×トリュフ香る赤ワインソースの贅沢バーガー3種が登場",
+ "news_date": "2026-11-26",
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": {
+  "kcal": 544.0,
+  "protein_g": 14.4,
+  "fat_g": 33.0,
+  "carbs_g": 48.8,
+  "sugar_g": null,
+  "fiber_g": 0.2,
+  "salt_g": 1.4,
+  "other": {
+   "糖質": "48.6g"
+  }
+ },
+ "nutrition_variants": null,
+ "nutrition_note": "栄養成分値は検査機関で分析した数値をもとに算出した値です。",
+ "nutrition_pdf_url": null,
+ "nutrition_pdf_label": null,
+ "allergen_pdf_url": null,
+ "allergen_pdf_label": null,
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "期間限定",
+ "badges": [
+  "期間限定"
+ ],
+ "official_url": "https://www.freshnessburger.co.jp/menu/hamburger/kobe_beef_burger",
+ "first_seen_at": "2026-12-18T07:41:10+09:00",
+ "last_seen_at": "2026-12-18",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-18",
+   "price": 1080
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null,
+ "price_checked_at": "2026-12-18",
+ "nutrition_source": {
+  "url": "https://www.freshnessburger.co.jp/pdf/seibun.pdf",
+  "label": "栄養成分表",
+  "version": "2026-12-02|2026-12-02",
+  "version_text": "2026年12月2日更新",
+  "fetched_at": "2026-12-18T07:41:36+09:00"
+ },
+ "pdf_tried": "2026-12-02|2026-12-02"
+}

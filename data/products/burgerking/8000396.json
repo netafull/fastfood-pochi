@@ -1,0 +1,58 @@
+{
+ "chain": "burgerking",
+ "product_id": "8000396",
+ "name": "ザ・ワンパウンダー 26／27",
+ "category": "バーガー他",
+ "category_cd": "X000000006",
+ "price": 2490,
+ "price_note": "税込。公式サイトのメニューに表示された価格。",
+ "price_variants": [
+  {
+   "label": "単品",
+   "price": 2490
+  },
+  {
+   "label": "セット",
+   "price": 2790
+  },
+  {
+   "label": "LL セット",
+   "price": 2940
+  }
+ ],
+ "has_sets": true,
+ "detail_checked": true,
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": "2026-12-17",
+ "planned_end_text": null,
+ "official_end_date": null,
+ "official_end_title": null,
+ "official_end_url": null,
+ "news_url": "https://www.burgerking.co.jp/notice/217",
+ "news_title": "年末年始に4枚肉を使用した紅白カラーの超大型バーガー登場！直火焼きビーフにタルタルソース、スパイシーソースとケチャップを合わせた『ザ・ワンパウンダー 26/27』発売！",
+ "news_date": "2026-12-17",
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": null,
+ "allergens": null,
+ "origin": null,
+ "limited_kind": "期間限定",
+ "official_url": "https://www.burgerking.co.jp/menu/X000000006/8000396",
+ "first_seen_at": "2026-12-18T07:37:05+09:00",
+ "last_seen_at": "2026-12-18",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-18",
+   "price": 2490
+  }
+ ],
+ "source_list": [
+  "menu"
+ ],
+ "image": null,
+ "pdf_tried": "2026-11-06"
+}

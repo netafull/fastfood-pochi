@@ -1,25 +1,25 @@
 {
  "burgerking": {
   "nutrition": {
-   "fetched_at": "2026-11-28T14:20:55+09:00",
-   "last_get": "2026-11-28",
+   "fetched_at": "2026-12-18T07:37:21+09:00",
+   "last_get": "2026-12-18",
    "signature": "\"ba90b5cb68cf400c14c55d3abe4abb91\"|Thu, 05 Nov 2026 00:25:03 GMT|180733",
    "version": "2026-11-06"
   }
  },
  "cocoichi": {
   "nutrition": {
-   "fetched_at": "2026-12-16T07:40:36+09:00",
-   "last_get": "2026-12-16",
-   "signature": "\"31b60-662a1ad8e427b\"|Tue, 15 Dec 2026 01:00:01 GMT|203616",
-   "version": "2026-12-15"
+   "fetched_at": "2026-12-18T07:40:49+09:00",
+   "last_get": "2026-12-18",
+   "signature": "\"32597-662db83621ec3\"|Thu, 17 Dec 2026 22:00:01 GMT|206231",
+   "version": "2026-12-17"
   }
  },
  "freshness": {
   "nutrition": {
-   "fetched_at": "2026-12-02T07:42:04+09:00",
-   "last_get": "2026-12-02",
-   "signature": "\"99d19-6618bbab7c7d0;6618717752561|Tue, 01 Dec 2026 05:23:41 GMT|630041",
+   "fetched_at": "2026-12-18T07:41:36+09:00",
+   "last_get": "2026-12-18",
+   "signature": "\"99d0d-661a5b94a20eb;662ce215d1e75|Wed, 02 Dec 2026 12:24:26 GMT|630029",
    "version": "2026-12-02|2026-12-02"
   }
  },
