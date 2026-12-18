@@ -25,7 +25,7 @@
  "launch_date": null,
  "launch_date_source": "not_found",
  "announced_at": "2026-11-05",
- "planned_end_text": "2026-12-17（公式イベントの終了日。その後も公式の一覧には載っています）",
+ "planned_end_text": "2026-12-17（公式イベントの終了日）",
  "official_end_date": "2026-12-17",
  "official_end_title": "直火焼きのビーフとにんにくのガツンとした味わいがクセになる超大型バーガー『ギルティ ザ・ワンパウンダー』新発売！4枚肉の圧倒的ボリュームに「特製ガーリックソース」が極限の旨さ！",
  "official_end_url": "https://www.burgerking.co.jp/event/detail/115",
@@ -53,9 +53,9 @@
  "official_url": "https://www.burgerking.co.jp/menu/X000000006/8000391",
  "first_seen_at": "2026-11-08T13:37:41+09:00",
  "last_seen_at": "2026-12-17",
- "status": "on_sale",
- "ended_observed_at": null,
- "missed_runs": 1,
+ "status": "ended",
+ "ended_observed_at": "2026-12-19",
+ "missed_runs": 2,
  "price_history": [
   {
    "date": "2026-11-08",
@@ -76,5 +76,5 @@
  },
  "nutrition_note": "栄養成分表の数値は配合に基づいた標準値です。",
  "pdf_tried": "2026-11-06",
- "last_miss_date": "2026-12-18"
+ "last_miss_date": "2026-12-19"
 }
