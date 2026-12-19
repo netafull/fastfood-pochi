@@ -29,10 +29,10 @@
  "description": null,
  "description_full_len": 0,
  "nutrition": {
-  "kcal": 1427.0,
-  "protein_g": 45.2,
-  "fat_g": 83.5,
-  "carbs_g": 126.7,
+  "kcal": 1432.0,
+  "protein_g": 45.3,
+  "fat_g": 84.6,
+  "carbs_g": 125.3,
   "sugar_g": null,
   "fiber_g": null,
   "salt_g": 6.6,
@@ -42,10 +42,10 @@
   {
    "label": "並盛",
    "nutrition": {
-    "kcal": 1427.0,
-    "protein_g": 45.2,
-    "fat_g": 83.5,
-    "carbs_g": 126.7,
+    "kcal": 1432.0,
+    "protein_g": 45.3,
+    "fat_g": 84.6,
+    "carbs_g": 125.3,
     "sugar_g": null,
     "fiber_g": null,
     "salt_g": 6.6,
@@ -55,26 +55,26 @@
   {
    "label": "大盛",
    "nutrition": {
-    "kcal": 1618.0,
-    "protein_g": 54.1,
-    "fat_g": 97.6,
-    "carbs_g": 133.6,
+    "kcal": 1622.0,
+    "protein_g": 54.2,
+    "fat_g": 98.7,
+    "carbs_g": 132.2,
     "sugar_g": null,
     "fiber_g": null,
-    "salt_g": 7.4,
+    "salt_g": 7.3,
     "other": {}
    }
   },
   {
    "label": "特盛",
    "nutrition": {
-    "kcal": 1808.0,
-    "protein_g": 62.9,
-    "fat_g": 111.7,
-    "carbs_g": 140.5,
+    "kcal": 1812.0,
+    "protein_g": 63.0,
+    "fat_g": 112.8,
+    "carbs_g": 139.1,
     "sugar_g": null,
     "fiber_g": null,
-    "salt_g": 8.2,
+    "salt_g": 8.1,
     "other": {}
    }
   }
@@ -108,7 +108,7 @@
  "in_limited_list": false,
  "official_url": "https://www.yoshinoya.com/menu/karaage/tarutarukaraage_tei/",
  "first_seen_at": "2026-11-10T07:33:40+09:00",
- "last_seen_at": "2026-12-19",
+ "last_seen_at": "2026-12-20",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -123,7 +123,7 @@
   "set"
  ],
  "image": null,
- "price_checked_at": "2026-12-07",
+ "price_checked_at": "2026-12-20",
  "price_variants_history": [
   {
    "date": "2026-11-10",
@@ -147,10 +147,10 @@
  "nutrition_source": {
   "url": "https://www.yoshinoya.com/pdf/allergy/",
   "label": "吉野家メニュー情報",
-  "version": "265|2026-11-26",
-  "version_text": "265号・2026年11月26日現在",
-  "fetched_at": "2026-11-29T07:34:00+09:00",
-  "issue": 265
+  "version": "266|2026-12-16",
+  "version_text": "266号・2026年12月16日現在",
+  "fetched_at": "2026-12-20T07:34:04+09:00",
+  "issue": 266
  },
  "nutrition_note": "栄養成分の数値は配合に基づく推定値で、お好みでお使いいただく調味料類は含まれていません。",
  "allergens_conditional": {
