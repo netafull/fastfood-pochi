@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "fastfood",
-  "generated_at": "2026-12-20T07:41:42+09:00",
+  "generated_at": "2026-12-21T08:11:19+09:00",
   "period": {
-    "start": "2026-12-13",
-    "end": "2026-12-19"
+    "start": "2026-12-14",
+    "end": "2026-12-20"
   },
   "items": [
     {
@@ -25,15 +25,15 @@
     },
     {
       "rank": 5,
-      "path": "/items/matsuya-limited-tei_uatoma_basil_chickin_hp.html"
+      "path": "/items/mcdonalds-1614.html"
     },
     {
       "rank": 6,
-      "path": "/items/mcdonalds-1110.html"
+      "path": "/items/sukiya-gyudon-117300.html"
     },
     {
       "rank": 7,
-      "path": "/items/sukiya-gyudon-117300.html"
+      "path": "/items/matsuya-limited-tei_uatoma_basil_chickin_hp.html"
     },
     {
       "rank": 8,
@@ -41,7 +41,7 @@
     },
     {
       "rank": 9,
-      "path": "/items/karayama-1086.html"
+      "path": "/items/kfc-029151.html"
     },
     {
       "rank": 10,
@@ -49,43 +49,43 @@
     },
     {
       "rank": 11,
-      "path": "/items/kfc-032116.html"
-    },
-    {
-      "rank": 12,
       "path": "/items/kfc-032863.html"
     },
     {
+      "rank": 12,
+      "path": "/items/kfc-032864.html"
+    },
+    {
       "rank": 13,
-      "path": "/items/marugame-udon-kakitamaankakeudon.html"
+      "path": "/items/mcdonalds-1110.html"
     },
     {
       "rank": 14,
-      "path": "/items/mcdonalds-1510.html"
+      "path": "/items/mcdonalds-801160.html"
     },
     {
       "rank": 15,
-      "path": "/items/mcdonalds-1614.html"
-    },
-    {
-      "rank": 16,
       "path": "/items/sukiya-don-213000.html"
     },
     {
-      "rank": 17,
-      "path": "/items/sukiya-gyudon-117900.html"
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "path": "/items/sukiya-gyusuki-1007600.html"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "path": "/items/yoshinoya-gyudon-gyu-don.html"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "path": "/items/yoshinoya-set-gyushake_tei.html"
+    },
+    {
+      "rank": 19,
+      "path": "/items/zetteria-burger020099.html"
+    },
+    {
+      "rank": 20,
+      "path": "/items/zetteria-side03.html"
     }
   ]
 }
