@@ -55,7 +55,7 @@
  "limited_kind": "定番",
  "official_url": "https://www.mcdonalds.co.jp/products/8641/",
  "first_seen_at": "2026-11-09T07:30:17+09:00",
- "last_seen_at": "2026-12-21",
+ "last_seen_at": "2026-12-22",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -70,5 +70,7 @@
   "/menu/morning/"
  ],
  "image": null,
- "is_regular": true
+ "is_regular": true,
+ "morning_seen_at": "2026-12-22",
+ "morning_daypart": "朝マック"
 }
