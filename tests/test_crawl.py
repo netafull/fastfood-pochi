@@ -359,5 +359,61 @@ class TestMos(unittest.TestCase):
             self.assertEqual(data["ended"]["mcdonalds"], 1)
 
 
+def daypart_card(code, name, price, daypart, limited=False):
+    """朝マックのページのカード(カートボタンに data-daypart が付く)。"""
+    return card(code, name, price, limited).replace(
+        "</div>\n", f"<a href='/shop/mobileorder/' data-daypart='{daypart}'></a></div>\n")
+
+
+class SynthMcdMorning(SynthMcd):
+    """朝マックのページ(/menu/morning/)だけ別のカードを返す。morning=None なら朝マックのページは失敗。"""
+
+    def __init__(self, cards, morning):
+        super().__init__(cards)
+        self.morning = morning
+
+    def __call__(self, chain, url):
+        if url.replace(crawl.MCD_BASE, "") == "/menu/morning/":
+            self.calls.append(url)
+            if self.morning is None:
+                raise OSError("boom")
+            return "<html>" + "".join(self.morning) + "</html>"
+        return super().__call__(chain, url)
+
+
+class TestMcdMorningSeen(unittest.TestCase):
+    """朝マックのページに「今」載っているかを morning_seen_at / morning_daypart で記録する(2026-12-21から)。"""
+
+    BASE = [card("1410", "エッグマックマフィン", 200), card("1110", "フィレオフィッシュ", 400),
+            card("6520", "グラコロ", 500, limited=True)]
+    MORNING = [daypart_card("1410", "エッグマックマフィン", 200, "朝マック"),
+               daypart_card("1110", "フィレオフィッシュ", 400, "24時間")]
+
+    def test_parser_reads_daypart(self):
+        es = crawl.parsers.parse_mcd_list("<html>" + "".join(self.MORNING) + card("9", "x", 1) + "</html>")
+        self.assertEqual([e["daypart"] for e in es], ["朝マック", "24時間", None])
+
+    def test_morning_seen_recorded_only_for_items_on_morning_page(self):
+        with TempData(regular=True):
+            run_mcd(SynthMcdMorning(self.BASE, self.MORNING), "2026-12-21")
+            self.assertEqual((prod("mcdonalds", "1410")["morning_seen_at"], prod("mcdonalds", "1410")["morning_daypart"]),
+                             ("2026-12-21", "朝マック"))
+            self.assertEqual(prod("mcdonalds", "1110")["morning_daypart"], "24時間")
+            self.assertNotIn("morning_seen_at", prod("mcdonalds", "6520"))
+            # 翌日、フィレオフィッシュが朝マックのページから外れる → morning_seen_at は古いまま(=今は載っていない)
+            run_mcd(SynthMcdMorning(self.BASE, self.MORNING[:1]), "2026-12-22")
+            f = prod("mcdonalds", "1110")
+            self.assertEqual((f["last_seen_at"], f["morning_seen_at"]), ("2026-12-22", "2026-12-21"))
+            self.assertEqual(prod("mcdonalds", "1410")["morning_seen_at"], "2026-12-22")
+
+    def test_morning_page_failure_carries_over(self):
+        with TempData(regular=True):
+            run_mcd(SynthMcdMorning(self.BASE, self.MORNING), "2026-12-21")
+            run_mcd(SynthMcdMorning(self.BASE, None), "2026-12-22")
+            e = prod("mcdonalds", "1410")
+            self.assertEqual((e["last_seen_at"], e["morning_seen_at"]), ("2026-12-22", "2026-12-22"))
+            self.assertNotIn("morning_seen_at", prod("mcdonalds", "6520"))
+
+
 if __name__ == "__main__":
     unittest.main()

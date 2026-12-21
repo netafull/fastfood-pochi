@@ -760,5 +760,125 @@ class TestSafeHttpUrl(unittest.TestCase):
         self.assertNotIn("javascript:", out)
 
 
+
+def m_item(chain, pid, name, price, **kw):
+    base = item(chain=chain, product_id=pid, name=name, price=price, limited_kind="定番", is_regular=True,
+                nutrition=None, allergens=None, origin=None, launch_date=None, planned_end_text=None,
+                last_seen_at="2026-12-21", official_url=f"https://example.invalid/{pid}")
+    base.update(kw)
+    return base
+
+
+class TestMorningPages(unittest.TestCase):
+    """朝食(モーニング)のページ(2026-12-21から)。判定は config の chains[].morning.match。"""
+
+    def setUp(self):
+        self.sukiya = m_item("sukiya", "s1", "たまかけ朝食", 330, category="朝食", source_list=["morning"])
+        self.sukiya2 = m_item("sukiya", "s2", "牛丼", 450, category="牛丼", source_list=["gyudon"])
+        self.zet_url = m_item("zetteria", "morning01", "ソーセージマフィン", 290, category="バーガー",
+                              source_list=["menu"], official_url="https://www.zetteria.jp/menu/morning01.html")
+        self.zet_cat = m_item("zetteria", "wakuwaku06", "わくわくセット", 490, category="わくわくセット モーニング",
+                              source_list=["menu"], official_url="https://www.zetteria.jp/menu/wakuwaku06.html")
+        self.zet_no = m_item("zetteria", "burger01", "バーガー", 390, category="バーガー", source_list=["menu"],
+                             official_url="https://www.zetteria.jp/menu/burger01.html")
+        self.mos = m_item("mos", "m1", "トースト", 200, category="朝モス", source_list=["menu_category/12"])
+        self.yayoi = m_item("yayoiken", "702", "納豆朝食", 440, category="朝食", source_list=["menu"])
+        # マクドナルド: 今の朝マックに載っている(morning_seen_at == last_seen_at)ものだけ
+        self.mcd_on = m_item("mcdonalds", "1410", "エッグマックマフィン", 200, source_list=["/menu/morning/"],
+                             morning_seen_at="2026-12-21", morning_daypart="朝マック")
+        self.mcd_allday = m_item("mcdonalds", "1110", "フィレオフィッシュ", 400, source_list=["/menu/morning/"],
+                                 morning_seen_at="2026-12-21", morning_daypart="24時間")
+        self.mcd_stale = m_item("mcdonalds", "6520", "グラコロ", 500, source_list=["/menu/burger/", "/menu/morning/"])
+        self.mcd_old = m_item("mcdonalds", "9", "外れた商品", 300, source_list=["/menu/morning/"],
+                              morning_seen_at="2026-12-20", morning_daypart="朝マック")
+        self.mcd_other_dp = m_item("mcdonalds", "8", "夜の商品", 300, morning_seen_at="2026-12-21",
+                                   morning_daypart="夜マック")
+        self.all = [self.sukiya, self.sukiya2, self.zet_url, self.zet_cat, self.zet_no, self.mos, self.yayoi,
+                    self.mcd_on, self.mcd_allday, self.mcd_stale, self.mcd_old, self.mcd_other_dp]
+
+    def test_match_rules(self):
+        yes = [self.sukiya, self.zet_url, self.zet_cat, self.mos, self.yayoi, self.mcd_on, self.mcd_allday]
+        no = [self.sukiya2, self.zet_no, self.mcd_stale, self.mcd_old, self.mcd_other_dp]
+        for it in yes:
+            self.assertTrue(g.is_morning(it), it["name"])
+        for it in no:
+            self.assertFalse(g.is_morning(it), it["name"])
+        self.assertFalse(g.is_morning(m_item("kfc", "k", "x", 1, category="朝食", source_list=["morning"])))
+
+    def test_chain_page_title_and_contents(self):
+        c = g.CHAIN_BY_SLUG["sukiya"]
+        h = g.render_morning_page(c, g.morning_items_of("sukiya", self.all))
+        self.assertIn("<title>すき家の朝食（モーニング）メニューと価格一覧｜ファストフードポチ</title>", h)
+        self.assertIn("すき家の朝食（モーニング）（1品）", h)
+        self.assertIn("店舗により異なります", h)
+        self.assertNotIn("牛丼", h)
+        self.assertIn('<link rel="canonical" href="https://fastfood.netaful.jp/chains/sukiya/morning/">', h)
+        self.assertEqual(len(re.findall(r"<h1[ >]", h)), 1)
+        self.assertIn("午前5時〜午前11時", g.render_morning_page(g.CHAIN_BY_SLUG["matsuya"], [
+            m_item("matsuya", "x", "朝定食", 400, source_list=["morning"])]))
+
+    def test_mcd_groups_by_daypart(self):
+        h = g.render_morning_page(g.CHAIN_BY_SLUG["mcdonalds"], g.morning_items_of("mcdonalds", self.all))
+        self.assertIn("<h3>朝マック（1品）</h3>", h)
+        self.assertIn("<h3>朝マックの時間帯にも頼める終日メニュー（1品）</h3>", h)
+        self.assertNotIn("グラコロ", h)
+        self.assertLess(h.index("<h3>朝マック（1品）"), h.index("終日メニュー（1品）"))
+
+    def test_ended_section(self):
+        ended = m_item("sukiya", "s3", "終わった朝食", 400, category="朝食", source_list=["morning"],
+                       status="ended", ended_observed_at="2026-12-20")
+        h = g.render_morning_page(g.CHAIN_BY_SLUG["sukiya"], [self.sukiya, ended])
+        self.assertIn("終了した朝食メニュー（1品）", h)
+        self.assertIn("330円（税込）", h)  # 価格帯は販売中だけ
+
+    def test_hub_and_links(self):
+        h = g.render_morning_hub(self.all)
+        self.assertIn('href="/chains/sukiya/morning/"', h)
+        self.assertIn('href="/chains/mcdonalds/morning/"', h)
+        self.assertNotIn('href="/chains/matsuya/morning/"', h)  # 記録の無いチェーンは載せない
+        self.assertIn('href="/chains/sukiya/morning/"', g.render_morning_item_link(self.sukiya))
+        self.assertEqual(g.render_morning_item_link(self.sukiya2), "")
+        self.assertIn('href="/chains/sukiya/morning/"', g.render_item_page(self.sukiya, self.all))
+        self.assertNotIn("/morning/", g.render_item_page(self.sukiya2, self.all))
+        link = g.render_morning_chain_link(g.CHAIN_BY_SLUG["zetteria"], [self.zet_url])
+        self.assertIn("ゼッテリアの朝食（モーニング）（1品・提供時間 〜午前10時30分）", link)
+        self.assertEqual(g.render_morning_chain_link(g.CHAIN_BY_SLUG["kfc"], []), "")
+
+    def test_main_writes_pages_and_sitemap(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            saved = (g.PRODUCTS, g.DOCS)
+            g.PRODUCTS, g.DOCS = tmp / "products", tmp / "docs"
+            try:
+                for it in self.all:
+                    d = g.PRODUCTS / it["chain"]
+                    d.mkdir(parents=True, exist_ok=True)
+                    (d / f"{it['product_id']}.json").write_text(json.dumps(it, ensure_ascii=False), encoding="utf-8")
+                (g.DOCS / "chains/matsuya/morning").mkdir(parents=True)  # 前回の残り(0品になった)
+                g.main()
+                for slug in ("sukiya", "zetteria", "mos", "yayoiken", "mcdonalds"):
+                    self.assertTrue((g.DOCS / f"chains/{slug}/morning/index.html").exists(), slug)
+                self.assertFalse((g.DOCS / "chains/matsuya/morning").exists())
+                self.assertFalse((g.DOCS / "chains/kfc/morning").exists())
+                self.assertTrue((g.DOCS / "morning/index.html").exists())
+                sm = (g.DOCS / "sitemap.xml").read_text(encoding="utf-8")
+                self.assertIn("https://fastfood.netaful.jp/morning/</loc>", sm)
+                self.assertIn("https://fastfood.netaful.jp/chains/sukiya/morning/</loc>", sm)
+                self.assertNotIn("chains/matsuya/morning/", sm)
+                self.assertIn('href="/chains/sukiya/morning/"',
+                              (g.DOCS / "chains/sukiya/index.html").read_text(encoding="utf-8"))
+                self.assertIn('href="/morning/"', (g.DOCS / "index.html").read_text(encoding="utf-8"))
+                self.assertIn('href="/morning/"', (g.DOCS / "chains/index.html").read_text(encoding="utf-8"))
+            finally:
+                g.PRODUCTS, g.DOCS = saved
+
+    def test_config_is_complete(self):
+        for slug in ("mcdonalds", "mos", "matsuya", "matsunoya", "yoshinoya", "sukiya", "zetteria", "yayoiken"):
+            conf = g.morning_conf(slug)
+            self.assertTrue(conf.get("match"), slug)
+            self.assertTrue(g.safe_http_url(conf.get("source_url")), slug)
+            self.assertRegex(conf.get("checked") or "", r"^\d{4}-\d{2}-\d{2}$")
+
+
 if __name__ == "__main__":
     unittest.main()

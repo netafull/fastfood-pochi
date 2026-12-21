@@ -13,37 +13,99 @@
       "slug": "mcdonalds",
       "name": "マクドナルド",
       "base_url": "https://www.mcdonalds.co.jp",
-      "color": "#DA291C"
+      "color": "#DA291C",
+      "morning": {
+        "source_url": "https://www.mcdonalds.co.jp/menu/morning/",
+        "checked": "2026-12-21",
+        "lead": "朝マックのページに載っているメニューです。「朝マック」は朝の時間帯だけのメニュー、「朝マックの時間帯にも頼める終日メニュー」は一日中販売しているメニューです。",
+        "match": {
+          "mcd_dayparts": [
+            "朝マック",
+            "24時間"
+          ]
+        },
+        "group_labels": {
+          "朝マック": "朝マック",
+          "24時間": "朝マックの時間帯にも頼める終日メニュー"
+        }
+      }
     },
     {
       "slug": "mos",
       "name": "モスバーガー",
       "base_url": "https://www.mos.jp",
-      "color": "#B3262D"
+      "color": "#B3262D",
+      "morning": {
+        "source_url": "https://www.mos.jp/menu/",
+        "checked": "2026-12-21",
+        "match": {
+          "categories": [
+            "朝モス"
+          ]
+        }
+      }
     },
     {
       "slug": "matsuya",
       "name": "松屋",
       "base_url": "https://www.matsuyafoods.co.jp",
-      "color": "#A34A00"
+      "color": "#A34A00",
+      "morning": {
+        "hours_text": "午前5時〜午前11時",
+        "source_url": "https://www.matsuyafoods.co.jp/matsuya/menu/morning/index.html",
+        "checked": "2026-12-21",
+        "match": {
+          "source_list": [
+            "morning"
+          ]
+        }
+      }
     },
     {
       "slug": "matsunoya",
       "name": "松のや",
       "base_url": "https://www.matsuyafoods.co.jp",
-      "color": "#7A1F5C"
+      "color": "#7A1F5C",
+      "morning": {
+        "hours_text": "午前4時〜午前11時（松屋併設店は午前5時〜午前11時）",
+        "source_url": "https://www.matsuyafoods.co.jp/matsunoya/menu/morning/index.html",
+        "checked": "2026-12-21",
+        "match": {
+          "source_list": [
+            "morning"
+          ]
+        }
+      }
     },
     {
       "slug": "yoshinoya",
       "name": "吉野家",
       "base_url": "https://www.yoshinoya.com",
-      "color": "#1F5FAD"
+      "color": "#1F5FAD",
+      "morning": {
+        "source_url": "https://www.yoshinoya.com/menu/morningset/",
+        "checked": "2026-12-21",
+        "match": {
+          "source_list": [
+            "morningset"
+          ]
+        }
+      }
     },
     {
       "slug": "sukiya",
       "name": "すき家",
       "base_url": "https://www.sukiya.jp",
-      "color": "#8A6A00"
+      "color": "#8A6A00",
+      "morning": {
+        "source_url": "https://www.sukiya.jp/menu/in/morning/",
+        "checked": "2026-12-21",
+        "match": {
+          "source_list": [
+            "morning"
+          ]
+        }
+      }
     },
     {
       "slug": "katsuya",
@@ -85,7 +147,18 @@
       "slug": "zetteria",
       "name": "ゼッテリア",
       "base_url": "https://www.zetteria.jp",
-      "color": "#33691E"
+      "color": "#33691E",
+      "morning": {
+        "hours_text": "〜午前10時30分",
+        "source_url": "https://www.zetteria.jp/menu/morning.html",
+        "checked": "2026-12-21",
+        "match": {
+          "url_regex": "/menu/morning\\d+\\.html$",
+          "category_contains": [
+            "モーニング"
+          ]
+        }
+      }
     },
     {
       "slug": "kfc",
@@ -97,7 +170,18 @@
       "slug": "yayoiken",
       "name": "やよい軒",
       "base_url": "https://www.yayoiken.com",
-      "color": "#1B2F63"
+      "color": "#1B2F63",
+      "morning": {
+        "hours_text": "24時間営業の店舗は5時〜11時（その他の店舗は店舗にお問い合わせください）",
+        "note": "朝食は一部店舗の限定メニューです。",
+        "source_url": "https://www.yayoiken.com/menu_list/index/13",
+        "checked": "2026-12-21",
+        "match": {
+          "categories": [
+            "朝食"
+          ]
+        }
+      }
     },
     {
       "slug": "cocoichi",

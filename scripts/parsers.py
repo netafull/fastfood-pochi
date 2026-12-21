@@ -162,6 +162,10 @@ def parse_mcd_list(page: str) -> list[dict]:
             dm2 = re.search(r"mcdonaldsjp://product\?[^']*?price=(\d+)", card)
             if dm2:
                 price = int(dm2.group(1))
+        # 時間帯(2026-12-21から): カードのカートボタンの data-daypart(「朝マック」「24時間」等)。
+        # 朝マックのページ(/menu/morning/)には、朝マック専用の商品と、朝の時間帯にも頼める終日の商品
+        # (24時間)が並ぶ。無ければ None
+        dp = re.search(r"data-daypart='([^']*)'", card)
         entries.append({
             "product_id": code,
             "name": name,
@@ -169,6 +173,7 @@ def parse_mcd_list(page: str) -> list[dict]:
             "limited": limited,
             "list_started_at": started_date,
             "detail_url": f"/products/{code}/",
+            "daypart": clean_text(dp.group(1)) if dp else None,
         })
     return entries
 
