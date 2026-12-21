@@ -525,6 +525,25 @@ def build_mcd_product(entry: dict, detail: dict, today: str, now: str, source_pa
     }
 
 
+MCD_MORNING_PATH = "/menu/morning/"
+
+
+def mark_mcd_morning(product: dict, pid: str, morning_ok: bool, morning_daypart: dict,
+                     today: str, prev_seen: str | None) -> None:
+    """朝マックのページでの見え方を記録する(2026-12-21から)。
+    ・朝マックのページが読めた回: そこに載っていれば morning_seen_at=今日・morning_daypart=時間帯。
+      載っていなければ触らない(morning_seen_at が last_seen_at より古くなり、「今は載っていない」と分かる)。
+    ・読めなかった回: 前回見えた日に朝マックにも載っていた商品は、morning_seen_at を今日へ引き継ぐ
+      (1回の取得失敗で朝マックのページから外れたように見えないため)。
+    サイト生成側は morning_seen_at == last_seen_at の商品だけを「朝マックに載っている」とみなす。"""
+    if morning_ok:
+        if pid in morning_daypart:
+            product["morning_seen_at"] = today
+            product["morning_daypart"] = morning_daypart[pid]
+    elif prev_seen and product.get("morning_seen_at") == prev_seen:
+        product["morning_seen_at"] = today
+
+
 def crawl_mcdonalds(getter, pending: dict, stats: dict, today: str | None = None) -> None:
     chain = "mcdonalds"
     today = today or today_jst()
@@ -550,6 +569,10 @@ def crawl_mcdonalds(getter, pending: dict, stats: dict, today: str | None = None
     page_labels = {p["path"]: p.get("label") for p in CONFIG["mcdonalds_pages"]}
     entries: dict[str, dict] = {}
     sources: dict[str, list[str]] = {}
+    # 朝マック(2026-12-21から): source_list は和集合で残り続け「今も朝マックのページに載っているか」が
+    # 分からないため、その回に朝マックのページで見えた商品と時間帯(data-daypart)を別に記録する
+    morning_daypart: dict[str, str | None] = {}
+    morning_ok = False
     all_ok = True
     for path in pages:
         if not allowed(path):
@@ -573,6 +596,10 @@ def crawl_mcdonalds(getter, pending: dict, stats: dict, today: str | None = None
             print(f"[warn] mcdonalds list {path}: 商品カードが0件(構造変更の疑い)", file=sys.stderr)
             all_ok = False
             continue
+        if path == MCD_MORNING_PATH:
+            morning_ok = True
+            for e in page_entries:
+                morning_daypart.setdefault(e["product_id"], e.get("daypart"))
         for e in page_entries:
             sources.setdefault(e["product_id"], []).append(path)
             cur = entries.get(e["product_id"])
@@ -597,8 +624,10 @@ def crawl_mcdonalds(getter, pending: dict, stats: dict, today: str | None = None
     for pid, e in singles.items():
         existing = load_product(chain, pid)
         if existing is not None:
+            prev_seen = existing.get("last_seen_at")
             if touch_seen(existing, list_price_for_history(st, e.get("price")), today, now, st):
                 existing["source_list"] = sorted(set(existing.get("source_list") or []) | set(sources[pid]))
+                mark_mcd_morning(existing, pid, morning_ok, morning_daypart, today, prev_seen)
                 if e["limited"]:
                     upgrade_regular(existing, "期間限定")
                 save_product(chain, existing)
@@ -639,6 +668,7 @@ def crawl_mcdonalds(getter, pending: dict, stats: dict, today: str | None = None
         if is_regular:
             mark_regular(product)
             use_list_price(product, e.get("price"), today)
+        mark_mcd_morning(product, pid, morning_ok, morning_daypart, today, None)
         save_product(chain, product)
         st["regular_created" if is_regular else "new_products"] += 1
         pending[chain].pop(pid, None)
