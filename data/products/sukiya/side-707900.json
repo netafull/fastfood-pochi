@@ -6,7 +6,7 @@
  "price": 230,
  "price_note": "税込・店内の価格。店舗により価格・取り扱いが異なる場合があります。",
  "price_variants": null,
- "price_checked_at": "2026-12-17",
+ "price_checked_at": "2026-12-23",
  "launch_date": null,
  "launch_date_source": "not_found",
  "announced_at": null,
@@ -28,7 +28,7 @@
  "badges": [],
  "official_url": "https://www.sukiya.jp/menu/in/side/707900/index.html",
  "first_seen_at": "2026-11-13T07:35:01+09:00",
- "last_seen_at": "2026-12-22",
+ "last_seen_at": "2026-12-23",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -43,5 +43,5 @@
  ],
  "image": null,
  "is_regular": true,
- "pdf_tried": "2026-12-08|2026-12-08"
+ "pdf_tried": "2026-12-22|2026-12-22"
 }

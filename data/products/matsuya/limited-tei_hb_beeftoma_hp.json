@@ -1,0 +1,117 @@
+{
+ "chain": "matsuya",
+ "product_id": "limited-tei_hb_beeftoma_hp",
+ "name": "100%うまトマビーフハンバーグ定食",
+ "category": "定食",
+ "price": 1280,
+ "price_note": "税込。表示は「セット（みそ汁を含む）」の価格。店舗により価格・取り扱いが異なる場合があります。",
+ "price_variants": [
+  {
+   "label": "セット（みそ汁を含む）",
+   "price": 1280
+  },
+  {
+   "label": "単品",
+   "price": 940
+  }
+ ],
+ "launch_date": "2026-12-22",
+ "launch_date_source": "news_article_body",
+ "planned_end_text": null,
+ "news_url": "https://www.matsuyafoods.co.jp/matsuya/whatsnew/menu/200449.html",
+ "news_title": "迫力の200gから弾ける牛の旨味と肉汁！「100％ビーフハンバーグ」発売",
+ "news_date": "2026-12-17",
+ "description": "牛肉本来の美味しさを追求した肉厚ハンバーグを豪快に喰らう！「濃厚コク旨トマトソース」と「うまトマソース」食欲そそる2種の味わいが登場。",
+ "description_full_len": 67,
+ "nutrition": {
+  "kcal": 1334.0,
+  "protein_g": 40.8,
+  "fat_g": 77.4,
+  "carbs_g": 107.0,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 6.0,
+  "other": {}
+ },
+ "nutrition_variants": [
+  {
+   "label": "セット（みそ汁を含む）",
+   "nutrition": {
+    "kcal": 1334.0,
+    "protein_g": 40.8,
+    "fat_g": 77.4,
+    "carbs_g": 107.0,
+    "sugar_g": null,
+    "fiber_g": null,
+    "salt_g": 6.0,
+    "other": {}
+   }
+  },
+  {
+   "label": "単品",
+   "nutrition": {
+    "kcal": 930.0,
+    "protein_g": 32.7,
+    "fat_g": 75.3,
+    "carbs_g": 22.1,
+    "sugar_g": null,
+    "fiber_g": null,
+    "salt_g": 4.4,
+    "other": {}
+   }
+  }
+ ],
+ "nutrition_as_of": "2026-12-22",
+ "nutrition_note": "特定原材料・栄養成分の数値には、みそ汁も含まれております。",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳",
+   "牛肉",
+   "大豆",
+   "鶏肉",
+   "豚肉",
+   "ゼラチン",
+   "ごま"
+  ],
+  "partial": []
+ },
+ "origin": null,
+ "limited_kind": "新メニュー",
+ "in_recommended": true,
+ "official_url": "https://www.matsuyafoods.co.jp/matsuya/menu/limited/tei_hb_beeftoma_hp_261222.html",
+ "current_slug": "limited-tei_hb_beeftoma_hp_261222",
+ "first_seen_at": "2026-12-23T07:31:27+09:00",
+ "last_seen_at": "2026-12-23",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-23",
+   "price": 1280
+  }
+ ],
+ "source_list": [
+  "limited",
+  "teishoku"
+ ],
+ "image": null,
+ "price_checked_at": "2026-12-23",
+ "price_variants_history": [
+  {
+   "date": "2026-12-23",
+   "variants": [
+    {
+     "label": "セット（みそ汁を含む）",
+     "price": 1280
+    },
+    {
+     "label": "単品",
+     "price": 940
+    }
+   ]
+  }
+ ]
+}

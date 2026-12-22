@@ -16,7 +16,16 @@
  "news_date": null,
  "description": null,
  "description_full_len": 0,
- "nutrition": null,
+ "nutrition": {
+  "kcal": 198.0,
+  "protein_g": 3.1,
+  "fat_g": 11.8,
+  "carbs_g": 20.1,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 0.1,
+  "other": {}
+ },
  "nutrition_variants": null,
  "nutrition_pdf_url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
  "nutrition_pdf_label": "栄養成分一覧",
@@ -49,7 +58,7 @@
  "badges": [],
  "official_url": "https://www.sukiya.jp/menu/in/drink/806600/index.html",
  "first_seen_at": "2026-11-15T07:33:54+09:00",
- "last_seen_at": "2026-12-22",
+ "last_seen_at": "2026-12-23",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -71,9 +80,17 @@
  "allergen_source": {
   "url": "https://images.zensho.co.jp/materials/sukiya/allergen/allergen.pdf",
   "label": "アレルゲン一覧",
-  "version": "2026-12-08",
-  "version_text": "2026年12月8日更新",
-  "fetched_at": "2026-12-09T07:36:48+09:00"
+  "version": "2026-12-22",
+  "version_text": "2026年12月22日更新",
+  "fetched_at": "2026-12-23T07:36:58+09:00"
  },
- "pdf_tried": "2026-12-08|2026-12-08"
+ "pdf_tried": "2026-12-08|2026-12-08",
+ "nutrition_source": {
+  "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
+  "label": "栄養成分一覧",
+  "version": "2026-12-22",
+  "version_text": "2026年12月22日更新",
+  "fetched_at": "2026-12-23T07:36:58+09:00"
+ },
+ "nutrition_note": "表示した数値には、お好みでお使いいただく調味料（紅生姜・醤油・ドレッシング・七味・カルビ追いダレなど）は含まれていません。"
 }

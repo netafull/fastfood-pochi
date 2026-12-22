@@ -29,8 +29,44 @@
  "news_date": "2026-11-16",
  "description": null,
  "description_full_len": 0,
- "nutrition": null,
- "nutrition_variants": null,
+ "nutrition": {
+  "kcal": 215.0,
+  "protein_g": 3.8,
+  "fat_g": 7.4,
+  "carbs_g": 33.4,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 0.3,
+  "other": {}
+ },
+ "nutrition_variants": [
+  {
+   "label": "S",
+   "nutrition": {
+    "kcal": 215.0,
+    "protein_g": 3.8,
+    "fat_g": 7.4,
+    "carbs_g": 33.4,
+    "sugar_g": null,
+    "fiber_g": null,
+    "salt_g": 0.3,
+    "other": {}
+   }
+  },
+  {
+   "label": "M",
+   "nutrition": {
+    "kcal": 299.0,
+    "protein_g": 5.3,
+    "fat_g": 10.4,
+    "carbs_g": 46.2,
+    "sugar_g": null,
+    "fiber_g": null,
+    "salt_g": 0.5,
+    "other": {}
+   }
+  }
+ ],
  "nutrition_pdf_url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
  "nutrition_pdf_label": "栄養成分一覧",
  "allergen_pdf_url": "https://images.zensho.co.jp/materials/sukiya/allergen/allergen.pdf",
@@ -90,7 +126,7 @@
  ],
  "official_url": "https://www.sukiya.jp/menu/in/drink/809200/index.html",
  "first_seen_at": "2026-11-18T07:33:44+09:00",
- "last_seen_at": "2026-12-22",
+ "last_seen_at": "2026-12-23",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -130,9 +166,17 @@
  "allergen_source": {
   "url": "https://images.zensho.co.jp/materials/sukiya/allergen/allergen.pdf",
   "label": "アレルゲン一覧",
-  "version": "2026-12-08",
-  "version_text": "2026年12月8日更新",
-  "fetched_at": "2026-12-09T07:36:48+09:00"
+  "version": "2026-12-22",
+  "version_text": "2026年12月22日更新",
+  "fetched_at": "2026-12-23T07:36:58+09:00"
  },
- "pdf_tried": "2026-12-08|2026-12-08"
+ "pdf_tried": "2026-12-08|2026-12-08",
+ "nutrition_source": {
+  "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
+  "label": "栄養成分一覧",
+  "version": "2026-12-22",
+  "version_text": "2026年12月22日更新",
+  "fetched_at": "2026-12-23T07:36:58+09:00"
+ },
+ "nutrition_note": "表示した数値には、お好みでお使いいただく調味料（紅生姜・醤油・ドレッシング・七味・カルビ追いダレなど）は含まれていません。"
 }

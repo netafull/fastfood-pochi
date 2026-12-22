@@ -76,7 +76,7 @@
  "last_seen_at": "2026-12-22",
  "status": "on_sale",
  "ended_observed_at": null,
- "missed_runs": 0,
+ "missed_runs": 1,
  "price_history": [
   {
    "date": "2026-11-25",
@@ -88,5 +88,6 @@
  ],
  "image": null,
  "price_checked_at": "2026-11-25",
- "is_regular": true
+ "is_regular": true,
+ "last_miss_date": "2026-12-23"
 }

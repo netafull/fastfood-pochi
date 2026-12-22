@@ -1,0 +1,222 @@
+{
+ "chain": "sukiya",
+ "product_id": "don-213500",
+ "name": "おんたま霜降り和牛丼",
+ "category": "こだわり丼",
+ "price": 1390,
+ "price_note": "税込・店内の価格。サイズや組み合わせにより価格が異なります（内訳は下の表）。表示は「並盛」の価格。店舗により価格・取り扱いが異なる場合があります。",
+ "price_variants": [
+  {
+   "label": "ごはん少なめ",
+   "price": 1390
+  },
+  {
+   "label": "並盛",
+   "price": 1390
+  },
+  {
+   "label": "ごはん大盛",
+   "price": 1440
+  },
+  {
+   "label": "特盛（肉2倍ごはん大盛）",
+   "price": 2290
+  },
+  {
+   "label": "メガ（肉3倍ごはん大盛）",
+   "price": 3090
+  }
+ ],
+ "price_checked_at": "2026-12-23",
+ "launch_date": null,
+ "launch_date_source": "not_found",
+ "announced_at": null,
+ "planned_end_text": null,
+ "news_url": null,
+ "news_title": null,
+ "news_date": null,
+ "description": null,
+ "description_full_len": 0,
+ "nutrition": {
+  "kcal": 735.0,
+  "protein_g": 20.6,
+  "fat_g": 28.9,
+  "carbs_g": 96.8,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 2.0,
+  "other": {}
+ },
+ "nutrition_variants": [
+  {
+   "label": "並盛",
+   "nutrition": {
+    "kcal": 735.0,
+    "protein_g": 20.6,
+    "fat_g": 28.9,
+    "carbs_g": 96.8,
+    "sugar_g": null,
+    "fiber_g": null,
+    "salt_g": 2.0,
+    "other": {}
+   }
+  },
+  {
+   "label": "ごはん少なめ",
+   "nutrition": {
+    "kcal": 666.0,
+    "protein_g": 19.4,
+    "fat_g": 28.6,
+    "carbs_g": 81.2,
+    "sugar_g": null,
+    "fiber_g": null,
+    "salt_g": 2.0,
+    "other": {}
+   }
+  },
+  {
+   "label": "大盛",
+   "nutrition": {
+    "kcal": 863.0,
+    "protein_g": 22.8,
+    "fat_g": 29.4,
+    "carbs_g": 125.6,
+    "sugar_g": null,
+    "fiber_g": null,
+    "salt_g": 2.3,
+    "other": {}
+   }
+  },
+  {
+   "label": "特盛",
+   "nutrition": {
+    "kcal": 1099.0,
+    "protein_g": 29.5,
+    "fat_g": 51.0,
+    "carbs_g": 129.0,
+    "sugar_g": null,
+    "fiber_g": null,
+    "salt_g": 3.4,
+    "other": {}
+   }
+  },
+  {
+   "label": "メガ",
+   "nutrition": {
+    "kcal": 1330.0,
+    "protein_g": 36.1,
+    "fat_g": 72.4,
+    "carbs_g": 131.7,
+    "sugar_g": null,
+    "fiber_g": null,
+    "salt_g": 4.5,
+    "other": {}
+   }
+  }
+ ],
+ "nutrition_pdf_url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
+ "nutrition_pdf_label": "栄養成分一覧",
+ "allergen_pdf_url": "https://images.zensho.co.jp/materials/sukiya/allergen/allergen.pdf",
+ "allergen_pdf_label": "アレルゲン一覧",
+ "allergens": {
+  "contains": [
+   "小麦",
+   "卵",
+   "乳",
+   "牛肉",
+   "大豆",
+   "りんご",
+   "ゼラチン"
+  ],
+  "partial": [
+   {
+    "name": "えび",
+    "mark": "△"
+   },
+   {
+    "name": "鶏肉",
+    "mark": "△"
+   },
+   {
+    "name": "豚肉",
+    "mark": "△"
+   },
+   {
+    "name": "バナナ",
+    "mark": "△"
+   },
+   {
+    "name": "ごま",
+    "mark": "△"
+   }
+  ]
+ },
+ "origin": null,
+ "limited_kind": "期間限定",
+ "badges": [
+  "NEW",
+  "期間限定"
+ ],
+ "official_url": "https://www.sukiya.jp/menu/in/don/213500/index.html",
+ "first_seen_at": "2026-12-23T07:34:33+09:00",
+ "last_seen_at": "2026-12-23",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "missed_runs": 0,
+ "price_history": [
+  {
+   "date": "2026-12-23",
+   "price": 1390
+  }
+ ],
+ "source_list": [
+  "don"
+ ],
+ "image": null,
+ "price_variants_history": [
+  {
+   "date": "2026-12-23",
+   "variants": [
+    {
+     "label": "ごはん少なめ",
+     "price": 1390
+    },
+    {
+     "label": "並盛",
+     "price": 1390
+    },
+    {
+     "label": "ごはん大盛",
+     "price": 1440
+    },
+    {
+     "label": "特盛（肉2倍ごはん大盛）",
+     "price": 2290
+    },
+    {
+     "label": "メガ（肉3倍ごはん大盛）",
+     "price": 3090
+    }
+   ]
+  }
+ ],
+ "nutrition_source": {
+  "url": "https://images.zensho.co.jp/materials/sukiya/allergen/nutrition.pdf",
+  "label": "栄養成分一覧",
+  "version": "2026-12-22",
+  "version_text": "2026年12月22日更新",
+  "fetched_at": "2026-12-23T07:36:58+09:00"
+ },
+ "nutrition_note": "表示した数値には、お好みでお使いいただく調味料（紅生姜・醤油・ドレッシング・七味・カルビ追いダレなど）は含まれていません。",
+ "allergens_conditional": {
+  "mark": "△",
+  "meaning": "原材料由来および原材料の製造工場において、そのアレルゲン物質を含む製品を同じライン等で製造しております"
+ },
+ "allergen_source": {
+  "url": "https://images.zensho.co.jp/materials/sukiya/allergen/allergen.pdf",
+  "label": "アレルゲン一覧",
+  "version": "2026-12-22",
+  "version_text": "2026年12月22日更新",
+  "fetched_at": "2026-12-23T07:36:58+09:00"
+ }
+}
