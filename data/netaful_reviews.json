@@ -8718,6 +8718,18 @@
   ],
   "mos": [
    {
+    "date": "2026-12-23T12:30:00",
+    "id": 220311,
+    "link": "https://netaful.jp/neta-eat/0220311.html",
+    "product_name": "ボックスポテト ～ホワイト＆ミートソース～",
+    "thumb": {
+     "height": 289,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/mos-box-potato-white-meat-sauce-001-485x289.jpg",
+     "width": 485
+    },
+    "title": "【モスバーガー】ホワイト＆ミートソースをかけた「ボックスポテト ～ホワイト＆ミートソース～」660円で期間限定発売（12/28から）"
+   },
+   {
     "date": "2026-12-18T12:00:00",
     "id": 219541,
     "link": "https://netaful.jp/neta-eat/0219541.html",
@@ -11028,7 +11040,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-23T07:42:14+09:00",
+ "fetched_at": "2026-12-24T07:42:47+09:00",
  "matches": {
   "hidakaya-801": [
    216449
