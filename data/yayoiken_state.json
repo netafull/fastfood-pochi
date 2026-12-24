@@ -20,6 +20,8 @@
   "https://www.yayoiken.com/contents/news/261207_snscp.html",
   "https://www.yayoiken.com/contents/news/261217_ranking.html",
   "https://www.yayoiken.com/contents/news/261222_playlist.html",
+  "https://www.yayoiken.com/contents/news/261224_snscp.html",
+  "https://www.yayoiken.com/contents/news/261224_snscp_2.html",
   "https://www.yayoiken.com/contents/news/app_guidance_3.html"
  ],
  "articles": {
@@ -202,9 +204,32 @@
    ],
    "launch_date": "2026-12-02",
    "title": "「やよい軒」全国の店長が選んだ『コク旨バタービーフ定食』各種のおいしさ調査"
+  },
+  "https://www.yayoiken.com/contents/news/261224_mizutaki.html": {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "name": "つくば鶏もも肉の水炊き定食",
+     "price": 1090
+    },
+    {
+     "name": "【アジフライ付】つくば鶏もも肉の水炊き定食",
+     "price": 1330
+    },
+    {
+     "name": "つくば鶏もも肉のしょうが鍋定食",
+     "price": 1090
+    },
+    {
+     "name": "【アジフライ付】つくば鶏もも肉のしょうが鍋定食",
+     "price": 1330
+    }
+   ],
+   "launch_date": "2027-01-07",
+   "title": "「やよい軒」『つくば鶏もも肉の水炊き定食』『つくば鶏もも肉のしょうが鍋定食』発売お知らせ"
   }
  },
- "checked_at": "2026-12-24",
+ "checked_at": "2026-12-25",
  "menu_count": 149,
  "nutrition_count": 144
 }

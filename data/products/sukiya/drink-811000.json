@@ -15,7 +15,7 @@
    "price": 420
   }
  ],
- "price_checked_at": "2026-12-19",
+ "price_checked_at": "2026-12-25",
  "launch_date": "2026-12-08",
  "launch_date_source": "news_headline",
  "announced_at": "2026-12-03",
@@ -127,7 +127,7 @@
  ],
  "official_url": "https://www.sukiya.jp/menu/in/drink/811000/index.html",
  "first_seen_at": "2026-12-09T07:34:08+09:00",
- "last_seen_at": "2026-12-24",
+ "last_seen_at": "2026-12-25",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,

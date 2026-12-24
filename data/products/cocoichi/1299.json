@@ -16,13 +16,13 @@
  "description": null,
  "description_full_len": 0,
  "nutrition": {
-  "kcal": 1115.0,
+  "kcal": 1118.0,
   "protein_g": 32.3,
   "fat_g": 43.7,
-  "carbs_g": 151.6,
+  "carbs_g": 150.6,
   "sugar_g": null,
   "fiber_g": null,
-  "salt_g": 4.8,
+  "salt_g": 4.6,
   "other": {}
  },
  "nutrition_variants": null,
@@ -37,7 +37,7 @@
  "badges": [],
  "official_url": "https://www.ichibanya.co.jp/menu/detail.html?id=1299",
  "first_seen_at": "2026-11-27T13:57:41+09:00",
- "last_seen_at": "2026-12-24",
+ "last_seen_at": "2026-12-25",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -55,9 +55,9 @@
  "nutrition_source": {
   "url": "https://www.ichibanya.co.jp/menu/pdf/nutrition.pdf",
   "label": "栄養成分情報",
-  "version": "2026-12-17",
-  "version_text": "2026年12月17日現在",
-  "fetched_at": "2026-12-18T07:40:49+09:00"
+  "version": "2026-12-24",
+  "version_text": "2026年12月24日現在",
+  "fetched_at": "2026-12-25T07:40:10+09:00"
  },
- "pdf_tried": "2026-12-17"
+ "pdf_tried": "2026-12-24"
 }
