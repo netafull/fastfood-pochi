@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://fastfood.netaful.jp/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/archive/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/chains/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/archive/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/chains/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/ranking/</loc></url>
 <url><loc>https://fastfood.netaful.jp/chains/mcdonalds/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/mos/</loc><lastmod>2026-11-12</lastmod></url>
@@ -13,11 +13,11 @@
 <url><loc>https://fastfood.netaful.jp/chains/katsuya/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/karayama/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/marugame/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/chains/burgerking/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/chains/burgerking/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/kourakuen/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/hidakaya/</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/zetteria/</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/chains/kfc/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/chains/kfc/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/yayoiken/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/cocoichi/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/hanamaru/</loc><lastmod>2026-12-05</lastmod></url>
@@ -29,7 +29,7 @@
 <url><loc>https://fastfood.netaful.jp/archive/2026-09/</loc><lastmod>2026-12-10</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/archive/2026-10/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/archive/2026-11/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/archive/2026-12/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/archive/2026-12/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/prices/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/prices/mcdonalds/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/prices/mos/</loc></url>
@@ -489,7 +489,7 @@
 <url><loc>https://fastfood.netaful.jp/items/burgerking-8000394.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/burgerking-8000395.html</loc><lastmod>2026-11-27</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/burgerking-8000396.html</loc><lastmod>2026-12-18</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/items/burgerking-8000397.html</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/burgerking-8000397.html</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kourakuen-15726.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kourakuen-15868.html</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kourakuen-17167.html</loc><lastmod>2026-12-16</lastmod></url>
@@ -528,7 +528,9 @@
 <url><loc>https://fastfood.netaful.jp/items/zetteria-sweets050017.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/zetteria-sweets050018.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-029151.html</loc><lastmod>2026-11-25</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-029453.html</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-031249.html</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-031595.html</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-032114.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-032119.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-032743.html</loc><lastmod>2026-11-25</lastmod></url>
@@ -540,11 +542,21 @@
 <url><loc>https://fastfood.netaful.jp/items/kfc-032783.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-032784.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-032785.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/items/kfc-032810.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-032810.html</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-032870.html</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-032871.html</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-032872.html</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-032873.html</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-032937.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-032938.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-032939.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-032943.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-032944.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-032945.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-032968.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-033052.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-033053.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/kfc-033054.html</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/kfc-033581.html</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/yayoiken-828.html</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/yayoiken-829.html</loc><lastmod>2026-12-02</lastmod></url>
