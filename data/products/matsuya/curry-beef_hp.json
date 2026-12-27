@@ -12,7 +12,7 @@
   },
   {
    "label": "単品",
-   "price": 560
+   "price": 490
   }
  ],
  "launch_date": null,
@@ -83,7 +83,7 @@
  "official_url": "https://www.matsuyafoods.co.jp/matsuya/menu/curry/beef_hp_260728.html",
  "current_slug": "curry-beef_hp_260728",
  "first_seen_at": "2026-11-25T17:12:46+09:00",
- "last_seen_at": "2026-12-27",
+ "last_seen_at": "2026-12-28",
  "status": "on_sale",
  "ended_observed_at": null,
  "missed_runs": 0,
@@ -97,7 +97,7 @@
   "curry"
  ],
  "image": null,
- "price_checked_at": "2026-12-23",
+ "price_checked_at": "2026-12-28",
  "price_variants_history": [
   {
    "date": "2026-11-25",
@@ -109,6 +109,19 @@
     {
      "label": "単品",
      "price": 560
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "variants": [
+    {
+     "label": "セット（みそ汁・福神漬を含む）",
+     "price": 680
+    },
+    {
+     "label": "単品",
+     "price": 490
     }
    ]
   }

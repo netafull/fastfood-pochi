@@ -2064,6 +2064,18 @@
   ],
   "matsunoya": [
    {
+    "date": "2026-12-26T20:00:00",
+    "id": 220675,
+    "link": "https://netaful.jp/fast-food/0220675.html",
+    "product_name": "国産黒豚ロースかつ＆有頭大海老フライ1尾定食",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/matsunoya-coupon-secret1-001-485x364.jpg",
+     "width": 485
+    },
+    "title": "【松のや】「国産黒豚ロースかつ＆有頭大海老フライ1尾定食」塩で食べると脂が旨い！太い海老も味が濃い！"
+   },
+   {
     "date": "2026-12-14T12:25:00",
     "id": 219153,
     "link": "https://netaful.jp/fast-food/0219153.html",
@@ -10346,6 +10358,18 @@
   ],
   "yoshinoya": [
    {
+    "date": "2026-12-25T12:45:00",
+    "id": 220548,
+    "link": "https://netaful.jp/fast-food/0220548.html",
+    "product_name": "鰻ひつまぶし",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/yoshinoya-hitsumabushi-030-485x364.jpg",
+     "width": 485
+    },
+    "title": "【吉野家】「鰻ひつまぶし」大盛602g！3通りの食べ方で最後の特製牛だしが特に絶品だった！"
+   },
+   {
     "date": "2026-11-28T14:00:33",
     "id": 216366,
     "link": "https://netaful.jp/fast-food/0216366.html",
@@ -11039,22 +11063,8 @@
    }
   ]
  },
- "errors": [
-  "mcdonalds tag=735 page=1: JSON解析失敗 Expecting value [13750バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "mos tag=882 page=1: JSON解析失敗 Expecting value [13820バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "mos tag=882 page=1: JSON解析失敗 Expecting value [13939バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "matsuya tag=729 page=1: JSON解析失敗 Expecting value [13871バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "matsunoya tag=937 page=1: JSON解析失敗 Expecting value [13851バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "yoshinoya tag=765 page=1: JSON解析失敗 Expecting value [13756バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "sukiya tag=869 page=1: JSON解析失敗 Expecting value [13810バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "katsuya tag=874 page=1: JSON解析失敗 Expecting value [13781バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "karayama tag=877 page=1: JSON解析失敗 Expecting value [13769バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "marugame tag=890 page=1: JSON解析失敗 Expecting value [13840バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "marugame tag=890 page=1: JSON解析失敗 Expecting value [13844バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "burgerking tag=1017 page=1: JSON解析失敗 Expecting value [13786バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "hidakaya tag=842 page=1: JSON解析失敗 Expecting value [13801バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)"
- ],
- "fetched_at": "2026-12-27T08:07:22+09:00",
+ "errors": [],
+ "fetched_at": "2026-12-28T07:41:25+09:00",
  "matches": {
   "hidakaya-801": [
    216449
@@ -11095,6 +11105,12 @@
   "katsuya-24438": [
    219345
   ],
+  "matsunoya-moriawase-mori_kurobuta_rosu_yuutouebi1_hp": [
+   220675
+  ],
+  "matsunoya-moriawase-mori_rosu_ooebi1_hp": [
+   220675
+  ],
   "matsuya-curry-kashmir_hp": [
    210463
   ],
@@ -11130,6 +11146,9 @@
   ],
   "mcdonalds-6500": [
    216746
+  ],
+  "mos-211307": [
+   220311
   ],
   "sukiya-curry-314800": [
    210077
@@ -11208,6 +11227,9 @@
   ],
   "yoshinoya-set-gyusundubuchige-nabe-zen": [
    216366
+  ],
+  "yoshinoya-unajyu-unagi_hitsumabushi": [
+   220548
   ],
   "yoshinoya-yoshinoyanodon-gyunikudofu-don": [
    211730
