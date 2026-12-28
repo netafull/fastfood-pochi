@@ -31,7 +31,7 @@
  "last_seen_at": "2026-12-28",
  "status": "on_sale",
  "ended_observed_at": null,
- "missed_runs": 0,
+ "missed_runs": 1,
  "price_history": [
   {
    "date": "2026-11-25",
@@ -42,7 +42,7 @@
   "menu"
  ],
  "image": null,
- "last_miss_date": null,
+ "last_miss_date": "2026-12-29",
  "relaunches": [
   {
    "ended_observed_at": "2026-12-03",
