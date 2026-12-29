@@ -2918,6 +2918,18 @@
   ],
   "matsuya": [
    {
+    "date": "2026-12-29T17:30:00",
+    "id": 220895,
+    "link": "https://netaful.jp/fast-food/0220895.html",
+    "product_name": "どっさり牛皿定食",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/matsuya-niku-dossari-028-485x364.jpg",
+     "width": 485
+    },
+    "title": "【松屋】「どっさり牛皿定食」牛皿300gが本当にどっさり！特盛ライスが受け止める肉の日1日限定定食"
+   },
+   {
     "date": "2026-12-28T11:00:00",
     "id": 220796,
     "link": "https://netaful.jp/fast-food/0220796.html",
@@ -11076,7 +11088,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-29T07:41:07+09:00",
+ "fetched_at": "2026-12-30T07:41:10+09:00",
  "matches": {
   "hidakaya-801": [
    216449
