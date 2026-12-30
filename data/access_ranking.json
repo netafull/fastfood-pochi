@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "fastfood",
-  "generated_at": "2026-12-30T07:41:10+09:00",
+  "generated_at": "2026-12-31T07:42:49+09:00",
   "period": {
-    "start": "2026-12-23",
-    "end": "2026-12-29"
+    "start": "2026-12-24",
+    "end": "2026-12-30"
   },
   "items": [
     {
@@ -17,15 +17,15 @@
     },
     {
       "rank": 3,
-      "path": "/items/karayama-2097.html"
+      "path": "/items/mcdonalds-801856.html"
     },
     {
       "rank": 4,
-      "path": "/items/marugame-tempura-neduko.html"
+      "path": "/items/karayama-2097.html"
     },
     {
       "rank": 5,
-      "path": "/items/mcdonalds-801856.html"
+      "path": "/items/marugame-tempura-neduko.html"
     },
     {
       "rank": 6,
@@ -33,31 +33,31 @@
     },
     {
       "rank": 7,
-      "path": "/items/karayama-2096.html"
-    },
-    {
-      "rank": 8,
       "path": "/items/sukiya-gyusuki-1006700.html"
     },
     {
+      "rank": 8,
+      "path": "/items/karayama-2096.html"
+    },
+    {
       "rank": 9,
-      "path": "/items/kourakuen-15868.html"
+      "path": "/items/mcdonalds-801857.html"
     },
     {
       "rank": 10,
-      "path": "/items/matsunoya-teishoku-tei_kurobuta_rosu_hp.html"
+      "path": "/items/kourakuen-15868.html"
     },
     {
       "rank": 11,
-      "path": "/items/mcdonalds-2520.html"
+      "path": "/items/matsunoya-teishoku-tei_kurobuta_rosu_hp.html"
     },
     {
       "rank": 12,
-      "path": "/items/mcdonalds-801160.html"
+      "path": "/items/mcdonalds-2520.html"
     },
     {
       "rank": 13,
-      "path": "/items/mcdonalds-801857.html"
+      "path": "/items/mcdonalds-801160.html"
     },
     {
       "rank": 14,
@@ -65,27 +65,27 @@
     },
     {
       "rank": 15,
-      "path": "/items/katsuya-2607011.html"
+      "path": "/items/hidakaya-10.html"
     },
     {
       "rank": 16,
-      "path": "/items/kfc-032115.html"
+      "path": "/items/katsuya-2607011.html"
     },
     {
       "rank": 17,
-      "path": "/items/kfc-032116.html"
-    },
-    {
-      "rank": 18,
-      "path": "/items/kfc-032865.html"
-    },
-    {
-      "rank": 19,
       "path": "/items/matsunoya-moriawase-mori_kurobuta_ribu_rosu_yuutouebi1_hp.html"
     },
     {
+      "rank": 18,
+      "path": "/items/matsunoya-teishoku-tei_chige_kurobuta_ribu_rosu_hp.html"
+    },
+    {
+      "rank": 19,
+      "path": "/items/mcdonalds-1070.html"
+    },
+    {
       "rank": 20,
-      "path": "/items/matsuya-limited-tei_hb_beefhb_hp.html"
+      "path": "/items/mcdonalds-801783.html"
     }
   ]
 }

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://fastfood.netaful.jp/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/archive/</loc><lastmod>2026-12-30</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/chains/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/archive/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/chains/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/ranking/</loc></url>
-<url><loc>https://fastfood.netaful.jp/chains/mcdonalds/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/chains/mcdonalds/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/mos/</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/chains/matsuya/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/chains/matsuya/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/matsunoya/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/yoshinoya/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/sukiya/</loc><lastmod>2026-12-24</lastmod></url>
@@ -21,15 +21,15 @@
 <url><loc>https://fastfood.netaful.jp/chains/yayoiken/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/cocoichi/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/hanamaru/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/chains/ootoya/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/chains/ootoya/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/chains/freshness/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/archive/2026-05/</loc><lastmod>2026-11-12</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/archive/2026-07/</loc><lastmod>2026-11-12</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/archive/2026-08/</loc><lastmod>2026-11-12</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/archive/2026-09/</loc><lastmod>2026-12-10</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/archive/2026-10/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/archive/2026-10/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/archive/2026-11/</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/archive/2026-12/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/archive/2026-12/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/prices/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/prices/mcdonalds/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/prices/mos/</loc></url>
@@ -75,7 +75,7 @@
 <url><loc>https://fastfood.netaful.jp/items/mcdonalds-2050.html</loc><lastmod>2026-11-18</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/mcdonalds-2500.html</loc><lastmod>2026-10-29</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/mcdonalds-2510.html</loc><lastmod>2026-12-02</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/items/mcdonalds-2520.html</loc><lastmod>2026-10-07</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/mcdonalds-2520.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/mcdonalds-2530.html</loc><lastmod>2026-10-29</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/mcdonalds-2540.html</loc><lastmod>2026-11-18</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/mcdonalds-4113.html</loc><lastmod>2026-12-02</lastmod></url>
@@ -647,7 +647,7 @@
 <url><loc>https://fastfood.netaful.jp/items/ootoya-1695.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/ootoya-1696.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/ootoya-1697.html</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/items/ootoya-1698.html</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/ootoya-1698.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/ootoya-1702.html</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/freshness-kobe_beef_burger.html</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/freshness-kobe_beef_cheese_burger.html</loc><lastmod>2026-12-18</lastmod></url>
@@ -846,7 +846,7 @@
 <url><loc>https://fastfood.netaful.jp/items/matsuya-curry-beef_rosu_hp.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/matsuya-currylunch-lunch_beefcurry_cheese_hp.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/matsuya-currylunch-lunch_beefcurry_gyu_hp.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://fastfood.netaful.jp/items/matsuya-currylunch-lunch_beefcurry_hb_hp.html</loc><lastmod>2026-11-25</lastmod></url>
+<url><loc>https://fastfood.netaful.jp/items/matsuya-currylunch-lunch_beefcurry_hb_hp.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/matsuya-currylunch-lunch_beefcurry_hp.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/matsuya-don-don_gyu_bibin_hp.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://fastfood.netaful.jp/items/matsuya-don-don_kimukaru_hp.html</loc><lastmod>2026-11-25</lastmod></url>
