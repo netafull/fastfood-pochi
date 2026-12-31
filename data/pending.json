@@ -1,22 +1,16 @@
 {
- "_health": {
-  "freshness": {
-   "days": 13,
-   "last_date": "2026-12-31"
-  }
- },
  "burgerking": {},
  "cocoichi": {},
  "freshness": {},
  "hanamaru": {},
  "hidakaya": {
   "375": {
-   "checked_at": "2026-12-31T07:37:29+09:00",
+   "checked_at": "2027-01-01T07:37:11+09:00",
    "reason": "empty_detail",
    "url": "https://hidakaya.hiday.co.jp/hits/ja/menu/1/detail/375.html"
   },
   "376": {
-   "checked_at": "2026-12-31T07:37:29+09:00",
+   "checked_at": "2027-01-01T07:37:11+09:00",
    "reason": "empty_detail",
    "url": "https://hidakaya.hiday.co.jp/hits/ja/menu/1/detail/376.html"
   }
@@ -26,7 +20,24 @@
  "kfc": {},
  "kourakuen": {},
  "marugame": {},
- "matsunoya": {},
+ "matsunoya": {
+  "_suspected_restructure": {
+   "consecutive_days": 1,
+   "count": 100,
+   "date": "2027-01-01",
+   "first_date": "2027-01-01",
+   "list_size": 102,
+   "reason": "suspected_restructure",
+   "sample": [
+    "donburi-don_kaki_hp_ny",
+    "donburi-don_kurobuta_rosu_hp_ny",
+    "donburi-don_rosu_hp_ny",
+    "donburi-don_rosu_miso_hp_ny",
+    "moriawase-mori_ebiebi_kurobuta_ribu_rosu_ebi2_hp"
+   ],
+   "threshold": 25
+  }
+ },
  "matsuya": {},
  "mcdonalds": {},
  "mos": {},
@@ -56,7 +67,7 @@
  "yayoiken": {},
  "yoshinoya": {
   "yoshinomi-gyu-yakinikusara": {
-   "checked_at": "2026-12-31T07:33:14+09:00",
+   "checked_at": "2027-01-01T07:32:53+09:00",
    "reason": "empty_detail",
    "url": "/menu/yoshinomi/gyu-yakinikusara/"
   }

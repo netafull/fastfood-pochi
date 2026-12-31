@@ -17,9 +17,9 @@
  },
  "freshness": {
   "nutrition": {
-   "fetched_at": "2026-12-18T07:41:36+09:00",
-   "last_get": "2026-12-18",
-   "signature": "\"99d0d-661a5b94a20eb;662ce215d1e75|Wed, 02 Dec 2026 12:24:26 GMT|630029",
+   "fetched_at": "2027-01-01T07:40:06+09:00",
+   "last_get": "2027-01-01",
+   "signature": "\"99d0d-661a5b94a20eb;6636b428a7457|Wed, 02 Dec 2026 12:24:26 GMT|630029",
    "version": "2026-12-02|2026-12-02"
   }
  },
