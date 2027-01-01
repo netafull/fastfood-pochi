@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "fastfood",
-  "generated_at": "2027-01-01T07:42:19+09:00",
+  "generated_at": "2027-01-02T07:40:39+09:00",
   "period": {
-    "start": "2026-12-25",
-    "end": "2026-12-31"
+    "start": "2026-12-26",
+    "end": "2027-01-01"
   },
   "items": [
     {
@@ -17,11 +17,11 @@
     },
     {
       "rank": 3,
-      "path": "/items/karayama-2097.html"
+      "path": "/items/mcdonalds-801856.html"
     },
     {
       "rank": 4,
-      "path": "/items/mcdonalds-801856.html"
+      "path": "/items/mcdonalds-801857.html"
     },
     {
       "rank": 5,
@@ -29,7 +29,7 @@
     },
     {
       "rank": 6,
-      "path": "/items/mcdonalds-801857.html"
+      "path": "/items/karayama-2097.html"
     },
     {
       "rank": 7,
@@ -41,11 +41,11 @@
     },
     {
       "rank": 9,
-      "path": "/items/karayama-2096.html"
+      "path": "/items/kfc-032116.html"
     },
     {
       "rank": 10,
-      "path": "/items/matsunoya-teishoku-tei_kurobuta_rosu_hp.html"
+      "path": "/items/matsunoya-moriawase-mori_kurobuta_ribu_rosu_yuutouebi1_hp.html"
     },
     {
       "rank": 11,
@@ -57,35 +57,35 @@
     },
     {
       "rank": 13,
-      "path": "/items/kfc-033581.html"
-    },
-    {
-      "rank": 14,
-      "path": "/items/matsunoya-moriawase-mori_kurobuta_ribu_rosu_yuutouebi1_hp.html"
-    },
-    {
-      "rank": 15,
       "path": "/items/matsunoya-teishoku-tei_kurobuta_ribu_rosu_hp.html"
     },
     {
-      "rank": 16,
-      "path": "/items/matsuya-limited-tei_hb_beefhb_hp.html"
-    },
-    {
-      "rank": 17,
+      "rank": 14,
       "path": "/items/mcdonalds-1070.html"
     },
     {
-      "rank": 18,
-      "path": "/items/mcdonalds-2520.html"
-    },
-    {
-      "rank": 19,
+      "rank": 15,
       "path": "/items/mcdonalds-2888.html"
     },
     {
+      "rank": 16,
+      "path": "/items/sukiya-unagi-900100.html"
+    },
+    {
+      "rank": 17,
+      "path": "/items/yoshinoya-set-gyusuki-nabe-zen.html"
+    },
+    {
+      "rank": 18,
+      "path": "/items/burgerking-4000131.html"
+    },
+    {
+      "rank": 19,
+      "path": "/items/cocoichi-108.html"
+    },
+    {
       "rank": 20,
-      "path": "/items/mcdonalds-801160.html"
+      "path": "/items/cocoichi-2042.html"
     }
   ]
 }

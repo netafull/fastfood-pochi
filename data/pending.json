@@ -5,12 +5,12 @@
  "hanamaru": {},
  "hidakaya": {
   "375": {
-   "checked_at": "2027-01-01T07:37:11+09:00",
+   "checked_at": "2027-01-02T07:37:07+09:00",
    "reason": "empty_detail",
    "url": "https://hidakaya.hiday.co.jp/hits/ja/menu/1/detail/375.html"
   },
   "376": {
-   "checked_at": "2027-01-01T07:37:11+09:00",
+   "checked_at": "2027-01-02T07:37:07+09:00",
    "reason": "empty_detail",
    "url": "https://hidakaya.hiday.co.jp/hits/ja/menu/1/detail/376.html"
   }
@@ -22,9 +22,9 @@
  "marugame": {},
  "matsunoya": {
   "_suspected_restructure": {
-   "consecutive_days": 1,
+   "consecutive_days": 2,
    "count": 100,
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "first_date": "2027-01-01",
    "list_size": 102,
    "reason": "suspected_restructure",
@@ -67,7 +67,7 @@
  "yayoiken": {},
  "yoshinoya": {
   "yoshinomi-gyu-yakinikusara": {
-   "checked_at": "2027-01-01T07:32:53+09:00",
+   "checked_at": "2027-01-02T07:32:49+09:00",
    "reason": "empty_detail",
    "url": "/menu/yoshinomi/gyu-yakinikusara/"
   }

@@ -594,6 +594,18 @@
   ],
   "karayama": [
    {
+    "date": "2026-12-30T14:30:00",
+    "id": 220963,
+    "link": "https://netaful.jp/fast-food/0220963.html",
+    "product_name": "特選醤油からあげの牛すきやき定食",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/karayama-sukiyaki-010-485x364.jpg",
+     "width": 485
+    },
+    "title": "【からやま】「特選醤油からあげの牛すきやき定食」割り下しみしみの唐揚げが新鮮！つゆだく唐揚げをたまごに絡める"
+   },
+   {
     "date": "2026-12-19T20:00:00",
     "id": 219939,
     "link": "https://netaful.jp/fast-food/0219939.html",
@@ -11087,22 +11099,8 @@
    }
   ]
  },
- "errors": [
-  "mcdonalds tag=735 page=1: JSON解析失敗 Expecting value [13829バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "mos tag=882 page=1: JSON解析失敗 Expecting value [13829バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "mos tag=882 page=1: JSON解析失敗 Expecting value [13848バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "matsuya tag=729 page=1: JSON解析失敗 Expecting value [13759バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "matsunoya tag=937 page=1: JSON解析失敗 Expecting value [13776バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "yoshinoya tag=765 page=1: JSON解析失敗 Expecting value [13776バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "sukiya tag=869 page=1: JSON解析失敗 Expecting value [13776バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "katsuya tag=874 page=1: JSON解析失敗 Expecting value [13776バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "karayama tag=877 page=1: JSON解析失敗 Expecting value [13860バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "marugame tag=890 page=1: JSON解析失敗 Expecting value [13860バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "marugame tag=890 page=1: JSON解析失敗 Expecting value [13812バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "burgerking tag=1017 page=1: JSON解析失敗 Expecting value [13754バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "hidakaya tag=842 page=1: JSON解析失敗 Expecting value [13753バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)"
- ],
- "fetched_at": "2027-01-01T07:42:19+09:00",
+ "errors": [],
+ "fetched_at": "2027-01-02T07:40:38+09:00",
  "matches": {
   "hidakaya-801": [
    216449
